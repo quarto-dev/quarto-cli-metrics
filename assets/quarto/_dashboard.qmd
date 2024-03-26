@@ -1,0 +1,225 @@
+```{python}
+#| include: false
+issues_df_counts = issues_df_period \
+    .group_by('state') \
+    .agg(pl.col('number').n_unique().alias('unique_count'))
+
+io_counts = issues_df_counts.filter(pl.col("state") == "open").select(["unique_count"])
+if io_counts.shape[0] == 0:
+    io_counts = 0
+else:
+    io_counts = "{:,}".format(io_counts.item())
+
+ic_counts = issues_df_counts.filter(pl.col("state") == "closed").select(["unique_count"])
+
+if ic_counts.shape[0] == 0:
+    ic_counts = 0
+else:
+    ic_counts = "{:,}".format(ic_counts.item())
+
+discussions_df_counts = discussions_df_period \
+    .group_by('state') \
+    .agg(pl.col('number').n_unique().alias('unique_count'))
+
+do_df = discussions_df_period \
+    .with_columns(
+        (pl.col("repliedAt") - pl.col("createdAt")).alias("date_diff")
+    )
+
+do_counts_df = do_df \
+    .group_by('category') \
+    .agg(
+        pl.col('number').n_unique().alias('unique_count'),
+        pl.col("date_diff").mean().alias("mean"),
+        pl.col("date_diff").median().alias("median"),
+        pl.col("date_diff").quantile(0.25).alias("p25"),
+        pl.col("date_diff").quantile(0.75).alias("p75")
+    )
+
+do_counts = do_counts_df.select(["unique_count"])
+
+if do_counts.shape[0] == 0:
+    do_counts = 0
+    time_replied = ""
+else:
+    do_counts = "{:,}".format(do_counts.item())
+    time_replied = "Average time to reply (days): " \
+        + str(round(do_counts_df.select(["mean"]).item().total_seconds() / 86400, 2))
+
+da_df = discussions_df_period \
+    .filter(pl.col("state") == "answered") \
+    .with_columns(
+        (pl.col("answerChosenAt") - pl.col("createdAt")).alias("date_diff")
+    )
+
+da_counts_df = da_df \
+    .group_by('state') \
+    .agg(
+        pl.col('number').n_unique().alias('unique_count'),
+        pl.col("date_diff").mean().alias("mean"),
+        pl.col("date_diff").median().alias("median"),
+        pl.col("date_diff").quantile(0.25).alias("p25"),
+        pl.col("date_diff").quantile(0.75).alias("p75")
+    )
+
+da_counts = da_counts_df.select(["unique_count"])
+
+if da_counts.shape[0] == 0:
+    da_counts = 0
+    time_answered = ""
+else:
+    da_counts = "{:,}".format(da_counts.item())
+    time_answered = "Average time to answer (days): " \
+        + str(round(da_counts_df.select(["mean"]).item().total_seconds() / 86400, 2))
+```
+
+## Row {height=20%}
+
+::: {.valuebox icon="crosshair" color="#3fb618" .open-issues}
+
+Opened Issues
+
+`{python} io_counts`
+
+:::
+
+::: {.valuebox icon="check2-circle" color="#9954bb" .closed-issues}
+
+Closed Issues
+
+`{python} ic_counts`
+
+:::
+
+::: {.valuebox icon="check-circle" color="#373a3c" .open-discussions}
+Opened Discussions (Q&A)
+
+`{python} do_counts`
+
+:::: {style='font-size: 0.8em;'}
+`{python} time_replied` 
+::::
+:::
+
+::: {.valuebox icon="check-circle-fill" color="#2780e3" .answered-discussions}
+Answered Discussions (Q&A)
+
+`{python} da_counts`
+
+:::: {style='font-size: 0.8em;'}
+`{python} time_answered` 
+::::
+:::
+
+## Row {height=80%}
+
+### Column {width=60%}
+
+::: {.card title="Counts by State"}
+
+```{python}
+import plotly.express as px
+
+i_grouped_df = issues_df_period \
+    .with_columns(pl.col("created").dt.date().alias("date")) \
+    .group_by(["date", "state"]) \
+    .agg(
+        pl.col('number').n_unique().alias('unique_count'),
+        pl.lit("issue").alias("type")
+    )
+
+d_grouped_df = discussions_df_period \
+    .with_columns(pl.col("createdAt").dt.date().alias("date")) \
+    .group_by(["date", "state"]) \
+    .agg(
+        pl.col('number').n_unique().alias('unique_count'),
+        pl.lit("discussion").alias("type")
+    )
+
+id_df = pl \
+    .concat([d_grouped_df, i_grouped_df]) \
+    .with_columns(
+        pl.col("state") + "<br>" + pl.col("type").alias("state")
+    )
+
+fig = px \
+    .bar(
+        id_df,
+        x="date",
+        y="unique_count",
+        color="state",
+        barmode='group',
+        color_discrete_map={
+            "open<br>issue": "#3fb618",
+            "closed<br>issue": "#9954bb",
+            "answered<br>discussion": "#2780e3",
+            "unanswered<br>discussion": "#ff7518"
+        },
+        category_orders={
+            "state": [
+                "open<br>issue",
+                "closed<br>issue",
+                "answered<br>discussion",
+                "unanswered<br>discussion"
+            ]
+        }
+    ) \
+    .for_each_trace(lambda trace: trace.update(name=trace.name.title())) \
+    .update_xaxes(
+        tickformat = "%Y<br>%m-%d",
+        minor_ticks="outside"
+    ) \
+    .update_yaxes(range=[0, id_df['unique_count'].max() * 1.10]) \
+    .update_layout(
+        xaxis_title=None,
+        yaxis_title="Count",
+        legend_title=None,
+        legend=dict(
+            orientation="h",
+            yanchor="top",
+            y=1.15,
+            xanchor="left",
+            x=0
+        )
+    )
+
+fig.show()
+```
+
+:::
+
+### Column {width=40%}
+
+:::: {.card title="Top 10 Labels (Issues)"}
+
+```{python}
+labels_to_exclude = [
+    'bug', 'enhancement', 'duplicate',
+    'triaged-to', 'needs-repro', 'documentation',
+    'support', 'backport', 'third-party',
+    'stale', 'none'
+]
+excluded_labels_string = 'The following labels were excluded: "' \
+    + '", "'.join(labels_to_exclude[:-1]) \
+    + '", and "' + labels_to_exclude[-1] \
+    + '".'
+
+issues_df_period_labels = issues_df_period \
+    .filter(
+        pl.col('label').is_in(labels_to_exclude).not_()
+    ) \
+    .with_columns(pl.col("label").str.to_uppercase()) \
+    .group_by('label') \
+    .agg(pl.col('number').n_unique().alias('unique_count')) \
+    .sort("unique_count", descending=True) \
+    .limit(10)
+
+gt.GT(data=issues_df_period_labels) \
+    .fmt_number(columns="unique_count", compact=True, decimals=0) \
+    .cols_label(unique_count="Count") \
+    .opt_all_caps() \
+    .tab_options(table_width="100%") \
+    .tab_source_note(source_note = excluded_labels_string)
+```
+
+::::

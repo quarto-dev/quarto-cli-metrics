@@ -1,0 +1,76 @@
+---
+title: "Quarto CLI"
+format: dashboard
+---
+
+```{python}
+#| include: false
+import datetime
+import polars as pl
+import great_tables as gt
+
+now = datetime.datetime.now()
+
+issues_df = pl \
+    .read_csv(source="data/issues.csv") \
+    .with_columns(
+        pl.col("created").str.to_datetime("%Y-%m-%dt%H:%M:%Sz")
+    )
+
+discussions_df = pl \
+    .read_csv(source="data/discussions.csv") \
+    .filter(pl.col("category") == "Q&A") \
+    .with_columns(
+        pl.col("createdAt").str.to_datetime("%Y-%m-%dT%H:%M:%SZ"),
+        pl.col("answerChosenAt").str.to_datetime("%Y-%m-%dT%H:%M:%SZ", strict=False),
+        pl.col("repliedAt").str.to_datetime("%Y-%m-%dT%H:%M:%SZ", strict=False),
+        (pl.col("isAnswered") == "true").alias("isAnswered"),
+        # pl.col("closed").cast(pl.String).replace("false", "open").replace("true", "closed").alias("state")
+    ) \
+    .with_columns(
+        pl.when(pl.col("isAnswered")) \
+            .then(pl.lit("answered")) \
+            .otherwise(pl.lit("unanswered")) \
+            .alias("state")
+    )
+```
+
+# All
+
+```{python}
+#| include: false
+issues_df_period = issues_df
+discussions_df_period = discussions_df
+```
+
+{{< include assets/quarto/_dashboard.qmd >}}
+
+# Last week
+
+```{python}
+#| include: false
+issues_df_period = issues_df.filter(pl.col('created') >= now - datetime.timedelta(days=7))
+discussions_df_period = discussions_df.filter(pl.col('createdAt') >= now - datetime.timedelta(days=7))
+```
+
+{{< include assets/quarto/_dashboard.qmd >}}
+
+# Last month
+
+```{python}
+#| include: false
+issues_df_period = issues_df.filter(pl.col('created') >= now - datetime.timedelta(days=30))
+discussions_df_period = discussions_df.filter(pl.col('createdAt') >= now - datetime.timedelta(days=30))
+```
+
+{{< include assets/quarto/_dashboard.qmd >}}
+
+# Last year
+
+```{python}
+#| include: false
+issues_df_period = issues_df.filter(pl.col('created') >= now - datetime.timedelta(days=365))
+discussions_df_period = discussions_df.filter(pl.col('createdAt') >= now - datetime.timedelta(days=365))
+```
+
+{{< include assets/quarto/_dashboard.qmd >}}

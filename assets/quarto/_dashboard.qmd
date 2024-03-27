@@ -197,7 +197,8 @@ labels_to_exclude = [
     'bug', 'enhancement', 'duplicate',
     'triaged-to', 'needs-repro', 'documentation',
     'support', 'backport', 'third-party',
-    'stale', 'none'
+    'stale', 'none', 'regression',
+    'upstream'
 ]
 excluded_labels_string = 'The following labels were excluded: "' \
     + '", "'.join(labels_to_exclude[:-1]) \

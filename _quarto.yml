@@ -4,6 +4,7 @@ project:
   pre-render:
     - assets/scripts/issues.sh
     - assets/scripts/discussions.sh
+    - assets/scripts/releases.sh
 
 theme:
   - cosmo

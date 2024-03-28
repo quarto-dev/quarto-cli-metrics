@@ -33,6 +33,12 @@ discussions_df = pl \
             .otherwise(pl.lit("unanswered")) \
             .alias("state")
     )
+
+releases_df = pl \
+    .read_csv(source="data/releases.csv") \
+    .with_columns(
+        pl.col("created").str.to_datetime("%Y-%m-%dT%H:%M:%SZ")
+    )
 ```
 
 # All
@@ -74,3 +80,9 @@ discussions_df_period = discussions_df.filter(pl.col('createdAt') >= now - datet
 ```
 
 {{< include assets/quarto/_dashboard.qmd >}}
+
+# Download
+
+```{python}
+
+```

@@ -10,6 +10,7 @@ query ($owner: String!, $repo: String!, $cursor: String) {
   repository(name: $repo, owner: $owner) {
     releases(first: 100, after: $cursor) {
       nodes {
+        createdAt
         releaseAssets(first: 100) {
           nodes {
             name
@@ -45,5 +46,5 @@ while true; do
   fi
 done
 
-echo "name,download_count" > "${OUTPUT_FILE}"
-echo "${RESULTS}" | jq -r '.[].releaseAssets.nodes[] | [.name, .downloadCount] | @csv' >> "${OUTPUT_FILE}"
+echo "created,name,download_count" > "${OUTPUT_FILE}"
+echo "${RESULTS}" | jq -r '.[] | .createdAt as $date | .releaseAssets.nodes[] | [$date, .name, .downloadCount] | @csv' >> "${OUTPUT_FILE}"

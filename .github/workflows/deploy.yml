@@ -40,7 +40,7 @@ jobs:
           pip install -r requirements.txt
           quarto render index.qmd
 
-      - uses: actions/configure-pages@v4
+      - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
         with:

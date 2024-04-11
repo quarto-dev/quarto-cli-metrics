@@ -200,12 +200,11 @@ labels_to_exclude = [
     "stale", "none", "regression",
     "upstream"
 ]
-excluded_labels_string = 'The following labels were excluded: "' \
-    + '", "'.join(labels_to_exclude[:-1]) \
-    + '", and "' + labels_to_exclude[-1] \
-    + '".'
 
 issues_df_period_labels = issues_df_period \
+    .filter(pl.col("label").is_in(["bug", "enhancement"])) \
+    .select("number") \
+    .join(issues_df_period, on="number", how="left") \
     .filter(
         pl.col("label").is_in(labels_to_exclude).not_()
     ) \
@@ -220,7 +219,7 @@ gt.GT(data=issues_df_period_labels) \
     .cols_label(unique_count="Count") \
     .opt_all_caps() \
     .tab_options(table_width="100%") \
-    .tab_source_note(source_note = excluded_labels_string)
+    .tab_source_note(source_note = 'Only issues with labels "bug" and "enhancement" are included.')
 ```
 
 ::::

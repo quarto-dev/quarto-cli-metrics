@@ -24,8 +24,7 @@ discussions_df = pl \
         pl.col("createdAt").str.to_datetime("%Y-%m-%dT%H:%M:%SZ"),
         pl.col("answerChosenAt").str.to_datetime("%Y-%m-%dT%H:%M:%SZ", strict=False),
         pl.col("repliedAt").str.to_datetime("%Y-%m-%dT%H:%M:%SZ", strict=False),
-        (pl.col("isAnswered") == "true").alias("isAnswered"),
-        # pl.col("closed").cast(pl.String).replace("false", "open").replace("true", "closed").alias("state")
+        (pl.col("isAnswered") == "true").alias("isAnswered")
     ) \
     .with_columns(
         pl.when(pl.col("isAnswered")) \
@@ -36,10 +35,47 @@ discussions_df = pl \
 
 releases_df = pl \
     .read_csv(source="data/releases.csv") \
+    .filter(pl.col("name") != "changelog.md") \
     .with_columns(
-        pl.col("created").str.to_datetime("%Y-%m-%dT%H:%M:%SZ")
+        pl.col("created").str.to_datetime("%Y-%m-%dT%H:%M:%SZ"),
+        pl.col("name").str.extract("quarto-([0-9]+.[0-9]+.[0-9]+).*").alias("version"),
+        pl.col("name").str.extract("quarto-[0-9]+.[0-9]+.[0-9]+[-.]*(.*)").alias("assets"),
+    ) \
+    .filter(pl.col("assets") != "checksums.txt") \
+    .with_columns(
+        pl.col("version").str.extract("([0-9]+.[0-9]+)").alias("major_minor"),
     )
 ```
+
+# Last week
+
+```{python}
+#| include: false
+issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=7))
+discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=7))
+```
+
+{{< include assets/quarto/_dashboard.qmd >}}
+
+# Last month
+
+```{python}
+#| include: false
+issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=30))
+discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=30))
+```
+
+{{< include assets/quarto/_dashboard.qmd >}}
+
+# Last year
+
+```{python}
+#| include: false
+issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=365))
+discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=365))
+```
+
+{{< include assets/quarto/_dashboard.qmd >}}
 
 # All
 
@@ -51,38 +87,106 @@ discussions_df_period = discussions_df
 
 {{< include assets/quarto/_dashboard.qmd >}}
 
-# Last week
-
-```{python}
-#| include: false
-issues_df_period = issues_df.filter(pl.col('created') >= now - datetime.timedelta(days=7))
-discussions_df_period = discussions_df.filter(pl.col('createdAt') >= now - datetime.timedelta(days=7))
-```
-
-{{< include assets/quarto/_dashboard.qmd >}}
-
-# Last month
-
-```{python}
-#| include: false
-issues_df_period = issues_df.filter(pl.col('created') >= now - datetime.timedelta(days=30))
-discussions_df_period = discussions_df.filter(pl.col('createdAt') >= now - datetime.timedelta(days=30))
-```
-
-{{< include assets/quarto/_dashboard.qmd >}}
-
-# Last year
-
-```{python}
-#| include: false
-issues_df_period = issues_df.filter(pl.col('created') >= now - datetime.timedelta(days=365))
-discussions_df_period = discussions_df.filter(pl.col('createdAt') >= now - datetime.timedelta(days=365))
-```
-
-{{< include assets/quarto/_dashboard.qmd >}}
-
 # Download
 
 ```{python}
+#| include: false
+import altair as alt
 
+minor_releases_df = releases_df \
+    .group_by(["major_minor", "created"]) \
+    .agg(pl.col("download_count").sum().alias("download_count"))
+
+release_counts = minor_releases_df \
+    .group_by("major_minor") \
+    .agg(pl.col("download_count").sum().alias("download_count")) \
+    .with_columns(pl.col("major_minor").cast(pl.Float64).alias("major_minor")) \
+    .sort("major_minor", descending=True) \
+    .slice(0, 3)
+
+assets_releases_df = releases_df \
+    .group_by(["major_minor", "assets"]) \
+    .agg(pl.col("download_count").sum().alias("download_count"))
+```
+
+## Row {height=20%}
+
+::: {.valuebox icon="arrow-return-left" color="info"}
+
+Previous Release (`{python} release_counts["major_minor"][2]`)
+
+`{python} "{:,}".format(release_counts["download_count"][2])`
+
+:::
+
+::: {.valuebox icon="crosshair" color="success"}
+
+Stable Release (`{python} release_counts["major_minor"][1]`)
+
+`{python} "{:,}".format(release_counts["download_count"][1])`
+
+:::
+
+::: {.valuebox icon="arrow-return-right" color="warning"}
+
+Pre-Release (`{python} release_counts["major_minor"][0]`)
+
+`{python} "{:,}".format(release_counts["download_count"][0])`
+
+:::
+
+## Row {height=40%}
+
+### Column {width=50%}
+
+```{python}
+alt.Chart(minor_releases_df) \
+    .mark_area() \
+    .encode(
+        alt.X("yearmonth(created):T").axis(title="Date", format="%m-%Y", domain=False, tickSize=0),
+        alt.Y("sum(download_count):Q").axis(None, title="Download").stack("center"),
+        alt.Color("major_minor:N", title="Version")
+    ) \
+    .interactive()
+```
+
+### Column {width=50%}
+
+```{python}
+alt.Chart(minor_releases_df) \
+    .mark_area() \
+    .encode(
+        alt.X("yearmonth(created):T").axis(title="Date", format="%m-%Y", domain=False, tickSize=0),
+        alt.Y("sum(download_count):Q").axis(title="Download"),
+        alt.Color("major_minor:N", title="Version")
+    ) \
+    .interactive()
+```
+
+## Row {height=40%}
+
+### Column {width=50%}
+
+```{python}
+alt.Chart(assets_releases_df) \
+    .mark_area() \
+    .encode(
+        alt.X("major_minor:N").axis(title="Version", domain=False, tickSize=0),
+        alt.Y("sum(download_count):Q").axis(None, title="Download").stack("center"),
+        alt.Color("assets:N", title="Assets")
+    ) \
+    .interactive()
+```
+
+### Column {width=50%}
+
+```{python}
+alt.Chart(assets_releases_df) \
+    .mark_area() \
+    .encode(
+        alt.X("major_minor:N").axis(title="Version", domain=False, tickSize=0),
+        alt.Y("sum(download_count):Q").axis(title="Download"),
+        alt.Color("assets:N", title="Assets")
+    ) \
+    .interactive()
 ```

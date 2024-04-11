@@ -1,8 +1,8 @@
 ```{python}
 #| include: false
 issues_df_counts = issues_df_period \
-    .group_by('state') \
-    .agg(pl.col('number').n_unique().alias('unique_count'))
+    .group_by("state") \
+    .agg(pl.col("number").n_unique().alias("unique_count"))
 
 io_counts = issues_df_counts.filter(pl.col("state") == "open").select(["unique_count"])
 if io_counts.shape[0] == 0:
@@ -18,8 +18,8 @@ else:
     ic_counts = "{:,}".format(ic_counts.item())
 
 discussions_df_counts = discussions_df_period \
-    .group_by('state') \
-    .agg(pl.col('number').n_unique().alias('unique_count'))
+    .group_by("state") \
+    .agg(pl.col("number").n_unique().alias("unique_count"))
 
 do_df = discussions_df_period \
     .with_columns(
@@ -27,9 +27,9 @@ do_df = discussions_df_period \
     )
 
 do_counts_df = do_df \
-    .group_by('category') \
+    .group_by("category") \
     .agg(
-        pl.col('number').n_unique().alias('unique_count'),
+        pl.col("number").n_unique().alias("unique_count"),
         pl.col("date_diff").mean().alias("mean"),
         pl.col("date_diff").median().alias("median"),
         pl.col("date_diff").quantile(0.25).alias("p25"),
@@ -53,9 +53,9 @@ da_df = discussions_df_period \
     )
 
 da_counts_df = da_df \
-    .group_by('state') \
+    .group_by("state") \
     .agg(
-        pl.col('number').n_unique().alias('unique_count'),
+        pl.col("number").n_unique().alias("unique_count"),
         pl.col("date_diff").mean().alias("mean"),
         pl.col("date_diff").median().alias("median"),
         pl.col("date_diff").quantile(0.25).alias("p25"),
@@ -96,7 +96,7 @@ Opened Discussions (Q&A)
 
 `{python} do_counts`
 
-:::: {style='font-size: 0.8em;'}
+:::: {style="font-size: 0.8em;"}
 `{python} time_replied` 
 ::::
 :::
@@ -106,7 +106,7 @@ Answered Discussions (Q&A)
 
 `{python} da_counts`
 
-:::: {style='font-size: 0.8em;'}
+:::: {style="font-size: 0.8em;"}
 `{python} time_answered` 
 ::::
 :::
@@ -124,7 +124,7 @@ i_grouped_df = issues_df_period \
     .with_columns(pl.col("created").dt.date().alias("date")) \
     .group_by(["date", "state"]) \
     .agg(
-        pl.col('number').n_unique().alias('unique_count'),
+        pl.col("number").n_unique().alias("unique_count"),
         pl.lit("issue").alias("type")
     )
 
@@ -132,7 +132,7 @@ d_grouped_df = discussions_df_period \
     .with_columns(pl.col("createdAt").dt.date().alias("date")) \
     .group_by(["date", "state"]) \
     .agg(
-        pl.col('number').n_unique().alias('unique_count'),
+        pl.col("number").n_unique().alias("unique_count"),
         pl.lit("discussion").alias("type")
     )
 
@@ -148,7 +148,7 @@ fig = px \
         x="date",
         y="unique_count",
         color="state",
-        barmode='group',
+        barmode="group",
         color_discrete_map={
             "open<br>issue": "#3fb618",
             "closed<br>issue": "#9954bb",
@@ -169,7 +169,7 @@ fig = px \
         tickformat = "%Y<br>%m-%d",
         minor_ticks="outside"
     ) \
-    .update_yaxes(range=[0, id_df['unique_count'].max() * 1.10]) \
+    .update_yaxes(range=[0, id_df["unique_count"].max() * 1.10]) \
     .update_layout(
         xaxis_title=None,
         yaxis_title="Count",
@@ -194,11 +194,11 @@ fig.show()
 
 ```{python}
 labels_to_exclude = [
-    'bug', 'enhancement', 'duplicate',
-    'triaged-to', 'needs-repro', 'documentation',
-    'support', 'backport', 'third-party',
-    'stale', 'none', 'regression',
-    'upstream'
+    "bug", "enhancement", "duplicate",
+    "triaged-to", "needs-repro", "documentation",
+    "support", "backport", "third-party",
+    "stale", "none", "regression",
+    "upstream"
 ]
 excluded_labels_string = 'The following labels were excluded: "' \
     + '", "'.join(labels_to_exclude[:-1]) \
@@ -207,11 +207,11 @@ excluded_labels_string = 'The following labels were excluded: "' \
 
 issues_df_period_labels = issues_df_period \
     .filter(
-        pl.col('label').is_in(labels_to_exclude).not_()
+        pl.col("label").is_in(labels_to_exclude).not_()
     ) \
     .with_columns(pl.col("label").str.to_uppercase()) \
-    .group_by('label') \
-    .agg(pl.col('number').n_unique().alias('unique_count')) \
+    .group_by("label") \
+    .agg(pl.col("number").n_unique().alias("unique_count")) \
     .sort("unique_count", descending=True) \
     .limit(10)
 

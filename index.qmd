@@ -51,6 +51,7 @@ releases_df = pl \
 
 ```{python}
 #| include: false
+is_year = False
 issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=7))
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=7))
 ```
@@ -61,6 +62,7 @@ discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datet
 
 ```{python}
 #| include: false
+is_year = False
 issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=30))
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=30))
 ```
@@ -71,6 +73,7 @@ discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datet
 
 ```{python}
 #| include: false
+is_year = True
 issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=365))
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=365))
 ```
@@ -81,6 +84,7 @@ discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datet
 
 ```{python}
 #| include: false
+is_year = True
 issues_df_period = issues_df
 discussions_df_period = discussions_df
 ```

@@ -120,21 +120,36 @@ Answered Discussions (Q&A)
 ```{python}
 import plotly.express as px
 
-i_grouped_df = issues_df_period \
-    .with_columns(pl.col("created").dt.date().alias("date")) \
-    .group_by(["date", "state"]) \
-    .agg(
-        pl.col("number").n_unique().alias("unique_count"),
-        pl.lit("issue").alias("type")
-    )
-
-d_grouped_df = discussions_df_period \
-    .with_columns(pl.col("createdAt").dt.date().alias("date")) \
-    .group_by(["date", "state"]) \
-    .agg(
-        pl.col("number").n_unique().alias("unique_count"),
-        pl.lit("discussion").alias("type")
-    )
+if is_year:
+    i_grouped_df = issues_df_period \
+        .with_columns(pl.col("created").dt.strftime("%Y-%m").str.to_date(format="%Y-%m").alias("date")) \
+        .group_by(["date", "state"]) \
+        .agg(
+            pl.col("number").n_unique().alias("unique_count"),
+            pl.lit("issue").alias("type")
+        )
+    d_grouped_df = discussions_df_period \
+        .with_columns(pl.col("createdAt").dt.strftime("%Y-%m").str.to_date(format="%Y-%m").alias("date")) \
+        .group_by(["date", "state"]) \
+        .agg(
+            pl.col("number").n_unique().alias("unique_count"),
+            pl.lit("discussion").alias("type")
+        )
+else:
+    i_grouped_df = issues_df_period \
+        .with_columns(pl.col("created").dt.date().alias("date")) \
+        .group_by(["date", "state"]) \
+        .agg(
+            pl.col("number").n_unique().alias("unique_count"),
+            pl.lit("issue").alias("type")
+        )
+    d_grouped_df = discussions_df_period \
+        .with_columns(pl.col("createdAt").dt.date().alias("date")) \
+        .group_by(["date", "state"]) \
+        .agg(
+            pl.col("number").n_unique().alias("unique_count"),
+            pl.lit("discussion").alias("type")
+        )
 
 id_df = pl \
     .concat([d_grouped_df, i_grouped_df]) \
@@ -166,7 +181,7 @@ fig = px \
     ) \
     .for_each_trace(lambda trace: trace.update(name=trace.name.title())) \
     .update_xaxes(
-        tickformat = "%Y<br>%m-%d",
+        tickformat = "%Y-%m" if is_year else "%Y<br>%m-%d",
         minor_ticks="outside"
     ) \
     .update_yaxes(range=[0, id_df["unique_count"].max() * 1.10]) \

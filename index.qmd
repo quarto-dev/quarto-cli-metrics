@@ -8,6 +8,8 @@ format: dashboard
 import datetime
 import polars as pl
 import great_tables as gt
+from dateutil.relativedelta import relativedelta
+from IPython.display import display, Markdown
 
 now = datetime.datetime.now()
 
@@ -54,6 +56,15 @@ releases_df = pl \
 is_year = False
 issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=7))
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=7))
+
+issues_df_period_prev = issues_df.filter(
+    pl.col("created") >= issues_df_period["created"].min() - relativedelta(years=1),
+    pl.col("created") <= issues_df_period["created"].max() - relativedelta(years=1)
+)
+discussions_df_period_prev = discussions_df.filter(
+    pl.col("createdAt") >= discussions_df_period["createdAt"].min() - relativedelta(years=1),
+    pl.col("createdAt") <= discussions_df_period["createdAt"].max() - relativedelta(years=1)
+)
 ```
 
 {{< include assets/quarto/_dashboard.qmd >}}
@@ -65,6 +76,15 @@ discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datet
 is_year = False
 issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=30))
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=30))
+
+issues_df_period_prev = issues_df.filter(
+    pl.col("created") >= issues_df_period["created"].min() - relativedelta(years=1),
+    pl.col("created") <= issues_df_period["created"].max() - relativedelta(years=1)
+)
+discussions_df_period_prev = discussions_df.filter(
+    pl.col("createdAt") >= discussions_df_period["createdAt"].min() - relativedelta(years=1),
+    pl.col("createdAt") <= discussions_df_period["createdAt"].max() - relativedelta(years=1)
+)
 ```
 
 {{< include assets/quarto/_dashboard.qmd >}}
@@ -76,6 +96,16 @@ discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datet
 is_year = True
 issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=365))
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=365))
+
+issues_df_period_prev = issues_df.filter(
+    pl.col("created") >= issues_df_period["created"].min() - relativedelta(years=1),
+    pl.col("created") <= issues_df_period["created"].max() - relativedelta(years=1)
+)
+
+discussions_df_period_prev = discussions_df.filter(
+    pl.col("createdAt") >= discussions_df_period["createdAt"].min() - relativedelta(years=1),
+    pl.col("createdAt") <= discussions_df_period["createdAt"].max() - relativedelta(years=1)
+)
 ```
 
 {{< include assets/quarto/_dashboard.qmd >}}
@@ -87,6 +117,9 @@ discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datet
 is_year = True
 issues_df_period = issues_df
 discussions_df_period = discussions_df
+
+issues_df_period_prev = issues_df
+discussions_df_period_prev = discussions_df_period
 ```
 
 {{< include assets/quarto/_dashboard.qmd >}}

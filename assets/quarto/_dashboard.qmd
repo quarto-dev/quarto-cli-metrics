@@ -1,85 +1,115 @@
 ```{python}
-#| include: false
-issues_df_counts = issues_df_period \
-    .group_by("state") \
-    .agg(pl.col("number").n_unique().alias("unique_count"))
+def get_issues_counts(df):
+    df_counts = df \
+        .group_by("state") \
+        .agg(pl.col("number").n_unique().alias("unique_count"))
 
-io_counts = issues_df_counts.filter(pl.col("state") == "open").select(["unique_count"])
-if io_counts.shape[0] == 0:
-    io_counts = 0
-else:
-    io_counts = "{:,}".format(io_counts.item())
+    io_counts = df_counts.filter(pl.col("state") == "open").select(["unique_count"])
+    if io_counts.shape[0] == 0:
+        io_counts = 0
+    else:
+        io_counts = io_counts.item()
 
-ic_counts = issues_df_counts.filter(pl.col("state") == "closed").select(["unique_count"])
+    ic_counts = df_counts.filter(pl.col("state") == "closed").select(["unique_count"])
 
-if ic_counts.shape[0] == 0:
-    ic_counts = 0
-else:
-    ic_counts = "{:,}".format(ic_counts.item())
+    if ic_counts.shape[0] == 0:
+        ic_counts = 0
+    else:
+        ic_counts = ic_counts.item()
 
-discussions_df_counts = discussions_df_period \
-    .group_by("state") \
-    .agg(pl.col("number").n_unique().alias("unique_count"))
+    return io_counts, ic_counts
 
-do_df = discussions_df_period \
-    .with_columns(
-        (pl.col("repliedAt") - pl.col("createdAt")).alias("date_diff")
-    )
+def get_discussions_counts(df):
+    discussions_df_counts = df \
+        .group_by("state") \
+        .agg(pl.col("number").n_unique().alias("unique_count"))
 
-do_counts_df = do_df \
-    .group_by("category") \
-    .agg(
-        pl.col("number").n_unique().alias("unique_count"),
-        pl.col("date_diff").mean().alias("mean"),
-        pl.col("date_diff").median().alias("median"),
-        pl.col("date_diff").quantile(0.25).alias("p25"),
-        pl.col("date_diff").quantile(0.75).alias("p75")
-    )
+    do_df = df \
+        .with_columns(
+            (pl.col("repliedAt") - pl.col("createdAt")).alias("date_diff")
+        )
 
-do_counts = do_counts_df.select(["unique_count"])
+    do_counts_df = do_df \
+        .group_by("category") \
+        .agg(
+            pl.col("number").n_unique().alias("unique_count"),
+            pl.col("date_diff").mean().alias("mean")
+        )
 
-if do_counts.shape[0] == 0:
-    do_counts = 0
-    time_replied = ""
-else:
-    do_counts = "{:,}".format(do_counts.item())
-    time_replied = "Average time to reply (days): " \
-        + str(round(do_counts_df.select(["mean"]).item().total_seconds() / 86400, 2))
+    do_counts = do_counts_df.select(["unique_count"])
 
-da_df = discussions_df_period \
-    .filter(pl.col("state") == "answered") \
-    .with_columns(
-        (pl.col("answerChosenAt") - pl.col("createdAt")).alias("date_diff")
-    )
+    if do_counts.shape[0] == 0:
+        do_counts = 0
+        time_replied = ""
+    else:
+        do_counts = do_counts.item()
+        time_replied = "Average time to reply (days): " \
+            + str(round(do_counts_df.select(["mean"]).item().total_seconds() / 86400, 2))
 
-da_counts_df = da_df \
-    .group_by("state") \
-    .agg(
-        pl.col("number").n_unique().alias("unique_count"),
-        pl.col("date_diff").mean().alias("mean"),
-        pl.col("date_diff").median().alias("median"),
-        pl.col("date_diff").quantile(0.25).alias("p25"),
-        pl.col("date_diff").quantile(0.75).alias("p75")
-    )
+    da_df = df \
+        .filter(pl.col("state") == "answered") \
+        .with_columns(
+            (pl.col("answerChosenAt") - pl.col("createdAt")).alias("date_diff")
+        )
 
-da_counts = da_counts_df.select(["unique_count"])
+    da_counts_df = da_df \
+        .group_by("state") \
+        .agg(
+            pl.col("number").n_unique().alias("unique_count"),
+            pl.col("date_diff").mean().alias("mean")
+        )
 
-if da_counts.shape[0] == 0:
-    da_counts = 0
-    time_answered = ""
-else:
-    da_counts = "{:,}".format(da_counts.item())
-    time_answered = "Average time to answer (days): " \
-        + str(round(da_counts_df.select(["mean"]).item().total_seconds() / 86400, 2))
+    da_counts = da_counts_df.select(["unique_count"])
+
+    if da_counts.shape[0] == 0:
+        da_counts = 0
+        time_answered = ""
+    else:
+        da_counts = da_counts.item()
+        time_answered = "Average time to answer (days): " \
+            + str(round(da_counts_df.select(["mean"]).item().total_seconds() / 86400, 2))
+
+    return do_counts, da_counts, time_replied, time_answered
+
+def number(x):
+    return "{:,}".format(x)
 ```
 
-## Row {height=20%}
+```{python}
+#| include: false
+(io_counts, ic_counts) = get_issues_counts(issues_df_period)
+
+(do_counts, da_counts, time_replied, time_answered) = get_discussions_counts(discussions_df_period)
+
+is_prev = (issues_df_period_prev is issues_df_period) & (discussions_df_period_prev is discussions_df_period)
+
+if is_prev:
+    issues_evolution = " "
+    discussions_evolution = " "
+else:
+    (io_counts_prev, ic_counts_prev) = get_issues_counts(issues_df_period_prev)
+    (do_counts_prev, da_counts_prev, time_replied_prev, time_answered_prev) = get_discussions_counts(discussions_df_period_prev)
+    issues_prev_year = issues_df_period_prev["created"].max().strftime("%Y")
+    discussions_prev_year = discussions_df_period_prev["createdAt"].max().strftime("%Y")
+    issues_evolution = round(io_counts / io_counts_prev * 100 - 100)
+    issues_evolution = "+" + number(issues_evolution) if int(issues_evolution) >= 0 else number(issues_evolution)
+    issues_evolution = "*" + issues_evolution + " % vs. " + issues_prev_year + "*"
+    discussions_evolution = round(do_counts / do_counts_prev * 100 - 100)
+    discussions_evolution = "+" + number(discussions_evolution) if int(discussions_evolution) >= 0 else number(discussions_evolution)
+    discussions_evolution = "*" + discussions_evolution + " % vs. " + discussions_prev_year + "*"
+```
+
+## Row {height=25%}
 
 ::: {.valuebox icon="crosshair" color="#3fb618" .open-issues}
 
 Opened Issues
 
-`{python} io_counts`
+`{python} number(io_counts)`
+
+:::: {style="font-size: 0.8em;"}
+`{python} Markdown(issues_evolution)`
+::::
 
 :::
 
@@ -87,31 +117,32 @@ Opened Issues
 
 Closed Issues
 
-`{python} ic_counts`
+`{python} number(ic_counts)`
 
 :::
 
 ::: {.valuebox icon="check-circle" color="#373a3c" .open-discussions}
 Opened Discussions (Q&A)
 
-`{python} do_counts`
+`{python} number(do_counts)`
 
 :::: {style="font-size: 0.8em;"}
-`{python} time_replied` 
+`{python} Markdown(discussions_evolution)`  
+`{python} time_replied`
 ::::
 :::
 
 ::: {.valuebox icon="check-circle-fill" color="#2780e3" .answered-discussions}
 Answered Discussions (Q&A)
 
-`{python} da_counts`
+`{python} number(da_counts)`
 
 :::: {style="font-size: 0.8em;"}
-`{python} time_answered` 
+`{python} time_answered`
 ::::
 :::
 
-## Row {height=80%}
+## Row {height=75%}
 
 ### Column {width=60%}
 

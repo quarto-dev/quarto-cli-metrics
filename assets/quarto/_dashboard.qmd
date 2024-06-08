@@ -73,6 +73,20 @@ def get_discussions_counts(df):
 
 def number(x):
     return "{:,}".format(x)
+
+def to_title_case(arr):
+    return list(map(lambda s: s.title(), arr))
+
+def count_days(date):
+    num_days = (date.max() - date.min()).days
+    if num_days <= 7:
+        return "1 day"
+    elif 8 <= num_days <= 31:
+        return "1 week"
+    elif 32 <= num_days <= 366:
+        return "1 month"
+    else:
+        return "3 months"
 ```
 
 ```{python}
@@ -121,7 +135,7 @@ Closed Issues
 
 :::
 
-::: {.valuebox icon="check-circle" color="#373a3c" .open-discussions}
+::: {.valuebox icon="check-circle" color="#2780e3" .open-discussions}
 Opened Discussions (Q&A)
 
 `{python} number(do_counts)`
@@ -132,16 +146,6 @@ Opened Discussions (Q&A)
 ::::
 :::
 
-::: {.valuebox icon="check-circle-fill" color="#2780e3" .answered-discussions}
-Answered Discussions (Q&A)
-
-`{python} number(da_counts)`
-
-:::: {style="font-size: 0.8em;"}
-`{python} time_answered`
-::::
-:::
-
 ## Row {height=75%}
 
 ### Column {width=60%}
@@ -149,87 +153,63 @@ Answered Discussions (Q&A)
 ::: {.card title="Counts by State"}
 
 ```{python}
-import plotly.express as px
-
-if is_year:
-    i_grouped_df = issues_df_period \
-        .with_columns(pl.col("created").dt.strftime("%Y-%m").str.to_date(format="%Y-%m").alias("date")) \
-        .group_by(["date", "state"]) \
-        .agg(
-            pl.col("number").n_unique().alias("unique_count"),
+counts_data = pl.concat([
+    issues_df_period \
+        .with_columns(
+            pl.when(is_year) \
+                .then(pl.col("created").dt.strftime("%Y-%m").str.to_date(format="%Y-%m")) \
+                .otherwise(pl.col("created").dt.date()) \
+                .alias("date"),
             pl.lit("issue").alias("type")
-        )
-    d_grouped_df = discussions_df_period \
-        .with_columns(pl.col("createdAt").dt.strftime("%Y-%m").str.to_date(format="%Y-%m").alias("date")) \
-        .group_by(["date", "state"]) \
-        .agg(
-            pl.col("number").n_unique().alias("unique_count"),
-            pl.lit("discussion").alias("type")
-        )
-else:
-    i_grouped_df = issues_df_period \
-        .with_columns(pl.col("created").dt.date().alias("date")) \
-        .group_by(["date", "state"]) \
-        .agg(
-            pl.col("number").n_unique().alias("unique_count"),
-            pl.lit("issue").alias("type")
-        )
-    d_grouped_df = discussions_df_period \
-        .with_columns(pl.col("createdAt").dt.date().alias("date")) \
-        .group_by(["date", "state"]) \
-        .agg(
-            pl.col("number").n_unique().alias("unique_count"),
-            pl.lit("discussion").alias("type")
-        )
-
-id_df = pl \
-    .concat([d_grouped_df, i_grouped_df]) \
+        ) \
+        .select(["date", "state", "type", "number"]),
+    discussions_df_period \
+        .with_columns(
+            pl.when(is_year) \
+                .then(pl.col("createdAt").dt.strftime("%Y-%m").str.to_date(format="%Y-%m")) \
+                .otherwise(pl.col("createdAt").dt.date()) \
+                .alias("date"),
+            pl.lit("discussion").alias("type"),
+            pl.lit("open").alias("state")
+        ) \
+        .select(["date", "state", "type", "number"])
+]) \
     .with_columns(
-        pl.col("state") + "<br>" + pl.col("type").alias("state")
-    )
-
-fig = px \
-    .bar(
-        id_df,
-        x="date",
-        y="unique_count",
-        color="state",
-        barmode="group",
-        color_discrete_map={
-            "open<br>issue": "#3fb618",
-            "closed<br>issue": "#9954bb",
-            "answered<br>discussion": "#2780e3",
-            "unanswered<br>discussion": "#ff7518"
-        },
-        category_orders={
-            "state": [
-                "open<br>issue",
-                "closed<br>issue",
-                "answered<br>discussion",
-                "unanswered<br>discussion"
-            ]
-        }
+        pl.col("state") + "\n" + pl.col("type").alias("state")
     ) \
-    .for_each_trace(lambda trace: trace.update(name=trace.name.title())) \
-    .update_xaxes(
-        tickformat = "%Y-%m" if is_year else "%Y<br>%m-%d",
-        minor_ticks="outside"
-    ) \
-    .update_yaxes(range=[0, id_df["unique_count"].max() * 1.10]) \
-    .update_layout(
-        xaxis_title=None,
-        yaxis_title="Count",
-        legend_title=None,
-        legend=dict(
-            orientation="h",
-            yanchor="top",
-            y=1.15,
-            xanchor="left",
-            x=0
-        )
-    )
+    .group_by(["date", "state"]) \
+    .agg(pl.col("number").n_unique().alias("unique_count"))
 
-fig.show()
+(
+    ggplot(
+        data = pl.DataFrame({"date": counts_data["date"].unique()}).join(
+            pl.DataFrame({"state": counts_data["state"].unique()}),
+            how="cross"
+        ) \
+            .join(counts_data, on=["date", "state"], how="left") \
+            .with_columns(
+                pl.col("unique_count").fill_null(pl.lit(0)),
+            )
+    ) +
+    aes(x="date", y="unique_count", colour="state") +
+    geom_line() +
+    geom_point() +
+    scale_x_date(
+        date_breaks=count_days(counts_data["date"]),
+        date_labels=("%b-%Y" if is_year else "%d-%m-%Y")
+    ) +
+    scale_y_continuous(
+        breaks=(range(0, int(counts_data["unique_count"].max()) + 1, 10) if is_year else range(0, int(counts_data["unique_count"].max()) + 1, 1)),
+        limits=[0, None]
+    ) +
+    scale_colour_manual(
+        labels=to_title_case,
+        values=["#3fb618", "#9954bb", "#2780e3"],
+        breaks=["open\nissue", "closed\nissue", "open\ndiscussion"]
+    ) +
+    labs(x="", y="Count", colour="") +
+    theme(panel_grid_minor_x=element_blank(), figure_size=(10, 5))
+)
 ```
 
 :::

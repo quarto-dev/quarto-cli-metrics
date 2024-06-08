@@ -8,6 +8,7 @@ format: dashboard
 import datetime
 import polars as pl
 import great_tables as gt
+from plotnine import *
 from dateutil.relativedelta import relativedelta
 from IPython.display import display, Markdown
 

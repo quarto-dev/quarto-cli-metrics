@@ -5,6 +5,9 @@ format: dashboard
 
 ```{python}
 #| include: false
+
+# pip install python-dateutil great-tables plotnine polars jupyter pyarrow ipython
+
 import datetime
 import polars as pl
 import great_tables as gt

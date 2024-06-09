@@ -18,7 +18,17 @@ from IPython.display import display, Markdown
 def number_formatter(x):
     return [f"{val:,.0f}" for val in x]
 
-theme_set(theme_minimal() + theme(legend_position="top", panel_grid_minor_x=element_blank()))
+theme_set(
+    theme_minimal() +
+    theme(
+        legend_position="top",
+        panel_grid_major_x=element_blank(),
+        panel_grid_minor_x=element_blank(),
+        axis_line=element_line(),
+        axis_ticks=element_line(),
+        axis_ticks_minor=element_blank()
+    )
+)
 
 now = datetime.datetime.now()
 
@@ -133,7 +143,7 @@ discussions_df_period_prev = discussions_df_period
 
 {{< include assets/quarto/_dashboard.qmd >}}
 
-# Download
+# Downloads
 
 ```{python}
 #| include: false
@@ -193,8 +203,9 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
         date_labels="%b-%Y",
         expand=(0, 0)
     ) +
+    scale_y_continuous(labels=number_formatter, expand=(0, 0.1)) +
     labs(x="Date", y="Downloads (x 1,000)", fill="Version") +
-    theme(legend_position="right", panel_grid_major_x=element_blank()) +
+    theme(legend_position="right") +
     guides(fill=guide_legend(byrow=True))
 )
 ```
@@ -210,8 +221,8 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
     ) +
     aes(x="major_minor", y="download_count / 1000", fill="assets") +
     geom_bar(position="stack", stat="identity") +
-    scale_y_continuous(labels=number_formatter) +
+    scale_y_continuous(labels=number_formatter, expand=(0, 0.1)) +
     labs(x="Version", y="Downloads (x 1,000)", fill="Assets") +
-    theme(legend_position="right", panel_grid_major_x=element_blank())
+    theme(legend_position="right")
 )
 ```

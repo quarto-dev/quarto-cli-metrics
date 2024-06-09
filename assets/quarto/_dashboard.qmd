@@ -150,7 +150,7 @@ Opened Discussions (Q&A)
 
 ### Column {width=60%}
 
-::: {.card title="Counts by State"}
+::: {.card title="Counts Over Time"}
 
 ```{python}
 counts_data = pl.concat([
@@ -191,24 +191,31 @@ counts_data = pl.concat([
                 pl.col("unique_count").fill_null(pl.lit(0)),
             )
     ) +
-    aes(x="date", y="unique_count", colour="state") +
-    geom_line() +
-    geom_point() +
+    aes(x="date", y="unique_count", colour="state", fill="state") +
+    geom_line(size=1.5) +
+    geom_point(size=1.5, colour="#ffffff", show_legend=False) +
+    geom_smooth(linetype="dashed", size = 0.5, se=False, show_legend=False) +
     scale_x_date(
         date_breaks=count_days(counts_data["date"]),
         date_labels=("%b-%Y" if is_year else "%d-%m-%Y")
     ) +
     scale_y_continuous(
-        breaks=(range(0, int(counts_data["unique_count"].max()) + 1, 10) if is_year else range(0, int(counts_data["unique_count"].max()) + 1, 1)),
-        limits=[0, None]
+        breaks=(range(0, int(counts_data["unique_count"].max()) + 1, 25) if is_year else range(0, int(counts_data["unique_count"].max()) + 1, 1)),
+        limits=[0, None],
+        expand=(0, 0.1)
     ) +
     scale_colour_manual(
         labels=to_title_case,
         values=["#3fb618", "#9954bb", "#2780e3"],
         breaks=["open\nissue", "closed\nissue", "open\ndiscussion"]
     ) +
+    scale_fill_manual(
+        labels=to_title_case,
+        values=["#3fb618", "#9954bb", "#2780e3"],
+        breaks=["open\nissue", "closed\nissue", "open\ndiscussion"]
+    ) +
     labs(x="", y="Count", colour="") +
-    theme(panel_grid_minor_x=element_blank(), figure_size=(10, 5))
+    theme(figure_size=(10, 5))
 )
 ```
 

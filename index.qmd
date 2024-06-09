@@ -238,11 +238,14 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
 ```{python}
 (
     ggplot(
-        data=issues_df.filter(
-            (pl.col("milestone") == "none") |
-            (pl.col("milestone") == "future") |
-            (pl.col("milestone").str.starts_with("v"))
-        )
+        data=issues_df \
+            .filter(
+                (pl.col("milestone").is_in(["none", "future"])) |
+                (pl.col("milestone").str.starts_with("v"))
+            ) \
+            .filter(
+                pl.col("label").is_in(["bug", "enhancement"])
+            )
     ) +
     aes(x="milestone") +
     geom_bar(mapping=aes(fill="state"), position="stack") +
@@ -262,6 +265,11 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
         values=["#3fb618", "#9954bb"],
         breaks=["open", "closed"]
     ) +
-    labs(x="Milestones", y="Number of Issues", fill="")
+    labs(
+        x="Milestones", 
+        y="Number of Issues",
+        fill="",
+        caption='Only issues with labels "bug" and "enhancement" are included.'
+    )
 )
 ```

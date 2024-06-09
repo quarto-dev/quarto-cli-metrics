@@ -235,6 +235,12 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
 
 # Milestones
 
+## Row
+
+### Column {width=50%}
+
+:::: {.card title="Issues by Milestone and State"}
+
 ```{python}
 (
     ggplot(
@@ -255,7 +261,6 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
             y=stage(after_stat="count", after_scale="y+.25"),
         ),
         stat="count",
-        position=position_dodge2(width=0.9),
         format_string="{:,}",
         size=9,
     ) +
@@ -273,3 +278,83 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
     )
 )
 ```
+
+::::
+
+### Column {width=50%}
+
+:::: {.card title="Top Labels"}
+
+```{python}
+labels_to_exclude = [
+    "bug", "enhancement", "duplicate",
+    "triaged-to", "needs-repro", "documentation",
+    "support", "backport", "third-party",
+    "stale", "none", "regression",
+    "upstream"
+]
+(
+    ggplot(
+        data=issues_df \
+            .filter(
+                (pl.col("milestone").is_in(["none", "future"])) & (pl.col("state").is_in(["open"]))
+            ) \
+            .group_by("number") \
+            .agg(
+                pl.when(pl.col("label").is_in(["bug"])).then(pl.lit(True)).otherwise(pl.lit(False)).any().alias("bug"),
+                pl.when(pl.col("label").is_in(["enhancement"])).then(pl.lit(True)).otherwise(pl.lit(False)).any().alias("enhancement"),
+                pl.col("label").alias("label"),
+                pl.col("milestone").alias("milestone")
+            ) \
+            .explode(["label", "milestone"]) \
+            .filter(pl.col("label").is_in(labels_to_exclude).not_()) \
+            .melt(
+                id_vars=["number", "label", "milestone"],
+                value_vars=["bug", "enhancement"],
+                variable_name="type",
+                value_name="value"
+            ) \
+            .filter(pl.col("value")) \
+            .group_by(["label", "type"]) \
+            .agg(pl.col("number").count().alias("count")) \
+            .group_by(["label"]) \
+            .agg(
+                pl.col("count").sum().alias("count_label"),
+                pl.col("type").alias("type"),
+                pl.col("count").alias("count")
+            ) \
+            .explode(["type", "count"]) \
+            .sort(["count_label", "label"], descending=[False, True]) \
+            .with_columns(pl.col("label").str.to_uppercase().cast(pl.datatypes.Categorical)) \
+            .filter(pl.col("label").is_in(pl.col("label").cat.get_categories().tail(25)))
+    ) +
+    aes(x="label", y="count") +
+    geom_bar(mapping=aes(fill="type"), position="stack", stat="identity") +
+    geom_text(
+        mapping=aes(label="count_label", y="count_label+1"),
+        format_string="{:,}",
+        size=8,
+    ) +
+    scale_x_discrete() +
+    scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
+    scale_fill_manual(
+        labels=to_title_case,
+        values=["#a2eeef", "#d73a4a"],
+        breaks=["enhancement", "bug"]
+    ) +
+    labs(
+        x="", 
+        y="Number of Issues",
+        fill="",
+        caption='Only opened issues with milestone "future" or no milestone are included.'
+    ) +
+    coord_flip() +
+    theme(
+        panel_grid_major_y=element_blank(),
+        panel_grid_major_x=element_line(),
+        panel_grid_minor_x=element_blank()
+    )
+)
+```
+
+::::

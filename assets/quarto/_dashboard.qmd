@@ -71,12 +71,6 @@ def get_discussions_counts(df):
 
     return do_counts, da_counts, time_replied, time_answered
 
-def number(x):
-    return "{:,}".format(x)
-
-def to_title_case(arr):
-    return list(map(lambda s: s.title(), arr))
-
 def count_days(date):
     num_days = (date.max() - date.min()).days
     if num_days <= 7:
@@ -202,7 +196,7 @@ counts_data = pl.concat([
     scale_y_continuous(
         breaks=(range(0, int(counts_data["unique_count"].max()) + 1, 25) if is_year else range(0, int(counts_data["unique_count"].max()) + 1, 1)),
         limits=[0, None],
-        expand=(0, 0.1)
+        expand=(0, 0, 0.05, 0)
     ) +
     scale_colour_manual(
         labels=to_title_case,

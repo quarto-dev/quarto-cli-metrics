@@ -246,7 +246,7 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
     ggplot(
         data=issues_df \
             .filter(
-                (pl.col("milestone").is_in(["none", "future"])) |
+                ((pl.col("milestone").is_in(["none", "future"])) & pl.col("state").is_in(["open"])) |
                 (pl.col("milestone").str.starts_with("v"))
             ) \
             .filter(

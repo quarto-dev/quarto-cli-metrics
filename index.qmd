@@ -271,7 +271,7 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
         breaks=["open", "closed"]
     ) +
     labs(
-        x="Milestones", 
+        x="Milestones",
         y="Number of Issues",
         fill="",
         caption='Only issues with labels "bug" and "enhancement" are included.'
@@ -293,47 +293,64 @@ labels_to_exclude = [
     "stale", "none", "regression",
     "upstream"
 ]
+
+milestones_labels_df = issues_df \
+    .filter(
+        (pl.col("milestone").is_in(["none", "future"])) & (pl.col("state").is_in(["open"]))
+    ) \
+    .group_by("number") \
+    .agg(
+        pl.when(pl.col("label").is_in(["bug"])).then(pl.lit(True)).otherwise(pl.lit(False)).any().alias("bug"),
+        pl.when(pl.col("label").is_in(["enhancement"])).then(pl.lit(True)).otherwise(pl.lit(False)).any().alias("enhancement"),
+        pl.col("label").alias("label"),
+        pl.col("milestone").alias("milestone")
+    ) \
+    .explode(["label", "milestone"]) \
+    .filter(pl.col("label").is_in(labels_to_exclude).not_()) \
+    .melt(
+        id_vars=["number", "label", "milestone"],
+        value_vars=["bug", "enhancement"],
+        variable_name="type",
+        value_name="value"
+    ) \
+    .filter(pl.col("value")) \
+    .group_by(["label", "type"]) \
+    .agg(pl.col("number").count().alias("count")) \
+    .group_by(["label"]) \
+    .agg(
+        pl.col("count").sum().alias("count_label"),
+        pl.col("type").alias("type"),
+        pl.col("count").alias("count")
+    ) \
+    .explode(["type", "count"]) \
+    .sort(["count_label", "label"], descending=[False, True]) \
+    .with_columns(pl.col("label").str.to_uppercase().cast(pl.datatypes.Categorical)) \
+    .filter(pl.col("label").is_in(pl.col("label").cat.get_categories().tail(25)))
+
 (
-    ggplot(
-        data=issues_df \
-            .filter(
-                (pl.col("milestone").is_in(["none", "future"])) & (pl.col("state").is_in(["open"]))
-            ) \
-            .group_by("number") \
-            .agg(
-                pl.when(pl.col("label").is_in(["bug"])).then(pl.lit(True)).otherwise(pl.lit(False)).any().alias("bug"),
-                pl.when(pl.col("label").is_in(["enhancement"])).then(pl.lit(True)).otherwise(pl.lit(False)).any().alias("enhancement"),
-                pl.col("label").alias("label"),
-                pl.col("milestone").alias("milestone")
-            ) \
-            .explode(["label", "milestone"]) \
-            .filter(pl.col("label").is_in(labels_to_exclude).not_()) \
-            .melt(
-                id_vars=["number", "label", "milestone"],
-                value_vars=["bug", "enhancement"],
-                variable_name="type",
-                value_name="value"
-            ) \
-            .filter(pl.col("value")) \
-            .group_by(["label", "type"]) \
-            .agg(pl.col("number").count().alias("count")) \
-            .group_by(["label"]) \
-            .agg(
-                pl.col("count").sum().alias("count_label"),
-                pl.col("type").alias("type"),
-                pl.col("count").alias("count")
-            ) \
-            .explode(["type", "count"]) \
-            .sort(["count_label", "label"], descending=[False, True]) \
-            .with_columns(pl.col("label").str.to_uppercase().cast(pl.datatypes.Categorical)) \
-            .filter(pl.col("label").is_in(pl.col("label").cat.get_categories().tail(25)))
-    ) +
+    ggplot(data=milestones_labels_df) +
     aes(x="label", y="count") +
-    geom_bar(mapping=aes(fill="type"), position="stack", stat="identity") +
+    geom_bar(
+        position="stack",
+        stat="identity",
+        fill="#333333",
+        alpha=0.5
+    ) +
     geom_text(
         mapping=aes(label="count_label", y="count_label+1"),
         format_string="{:,}",
         size=8,
+    ) +
+    geom_bar(
+        mapping=aes(fill="type"),
+        position="dodge",
+        stat="identity"
+    ) +
+    geom_text(
+        mapping=aes(label="count", y="count-0.5", fill="type"),
+        position=position_dodge(width = 0.85),
+        format_string="{:,}",
+        size=4
     ) +
     scale_x_discrete() +
     scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
@@ -343,7 +360,7 @@ labels_to_exclude = [
         breaks=["enhancement", "bug"]
     ) +
     labs(
-        x="", 
+        x="",
         y="Number of Issues",
         fill="",
         caption='Only opened issues with milestone "future" or no milestone are included.'
@@ -352,7 +369,8 @@ labels_to_exclude = [
     theme(
         panel_grid_major_y=element_blank(),
         panel_grid_major_x=element_line(),
-        panel_grid_minor_x=element_blank()
+        panel_grid_minor_x=element_blank(),
+        legend_title=element_blank()
     )
 )
 ```

@@ -258,13 +258,13 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
     geom_label(
         mapping=aes(
             label=after_stat("count"),
-            y=stage(after_stat="count", after_scale="y+.25"),
+            y=stage(after_stat="count", after_scale="y + max(y) * 0.03"),
         ),
         stat="count",
         format_string="{:,}",
         size=9,
     ) +
-    scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
+    scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.06, 0)) +
     scale_fill_manual(
         labels=to_title_case,
         values=["#3fb618", "#9954bb"],

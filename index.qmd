@@ -283,7 +283,7 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
 
 ### Column {width=50%}
 
-:::: {.card title="Top Labels"}
+:::: {.card title="Top Labels by Number of Issues"}
 
 ```{python}
 labels_to_exclude = [
@@ -340,17 +340,17 @@ milestones_labels_df = issues_df \
             .unique() \
             .with_columns(pl.lit(0).alias("count")),
         mapping=aes(label="label"),
-        size=4,
+        size=5,
         nudge_x=0.45
     ) +
     geom_text(
         data=milestones_labels_df \
             .with_columns(
-                pl.when(pl.col("type").is_in(["bug"])).then((pl.col("count")) - 0.5).otherwise(pl.col("count") + 0.5).alias("count_type")
+                pl.when(pl.col("type").is_in(["bug"])).then((pl.col("count")) - 0.75).otherwise(pl.col("count") + 0.75).alias("count_type")
             ),
         mapping=aes(label="count", y="count_type", fill="type"),
         format_string="{:,}",
-        size=4
+        size=5
     ) +
     scale_x_discrete(expand=(0, 0, 0.05, 0)) +
     scale_y_continuous(
@@ -366,9 +366,8 @@ milestones_labels_df = issues_df \
     labs(
         x="",
         y="",
-        title="Number of Issues by Label",
         fill="",
-        subtitle='Only opened issues with milestone "future" or no milestone are included.'
+        caption='Only opened issues with milestone "future" or no milestone are included.'
     ) +
     coord_flip() +
     theme(
@@ -376,9 +375,7 @@ milestones_labels_df = issues_df \
         axis_ticks=element_blank(),
         axis_text=element_blank(),
         panel_grid=element_blank(),
-        legend_title=element_blank(),
-        legend_position="bottom",
-        plot_subtitle=element_text(style="italic")
+        legend_title=element_blank()
     )
 )
 ```

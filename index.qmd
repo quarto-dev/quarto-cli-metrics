@@ -283,7 +283,7 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
 
 ### Column {width=50%}
 
-:::: {.card title="Top Labels"}
+:::: {.card title="Top Labels by Number of Issues"}
 
 ```{python}
 labels_to_exclude = [
@@ -324,52 +324,57 @@ milestones_labels_df = issues_df \
     ) \
     .explode(["type", "count"]) \
     .sort(["count_label", "label"], descending=[False, True]) \
-    .with_columns(pl.col("label").str.to_uppercase().cast(pl.datatypes.Categorical)) \
-    .filter(pl.col("label").is_in(pl.col("label").cat.get_categories().tail(25)))
+    .with_columns((pl.col("label") + " (" + pl.col("count_label").cast(pl.String) + ")").str.to_uppercase().cast(pl.datatypes.Categorical)) \
+    .filter(pl.col("label").is_in(pl.col("label").cat.get_categories().tail(25))) \
+    .with_columns(
+        pl.when(pl.col("type").is_in(["bug"])).then((pl.col("count")) * -1).otherwise(pl.col("count")).alias("count")
+    )
 
 (
     ggplot(data=milestones_labels_df) +
     aes(x="label", y="count") +
-    geom_bar(
-        position="stack",
-        stat="identity",
-        fill="#333333",
-        alpha=0.5
+    geom_col(mapping=aes(fill="type"), width=0.5) +
+    geom_text(
+        data=milestones_labels_df \
+            .select(["label", "count_label"]) \
+            .unique() \
+            .with_columns(pl.lit(0).alias("count")),
+        mapping=aes(label="label"),
+        size=5,
+        nudge_x=0.45
     ) +
     geom_text(
-        mapping=aes(label="count_label", y="count_label+1"),
+        data=milestones_labels_df \
+            .with_columns(
+                pl.when(pl.col("type").is_in(["bug"])).then((pl.col("count")) - 0.75).otherwise(pl.col("count") + 0.75).alias("count_type")
+            ),
+        mapping=aes(label="count", y="count_type", fill="type"),
         format_string="{:,}",
-        size=8,
+        size=5
     ) +
-    geom_bar(
-        mapping=aes(fill="type"),
-        position="dodge",
-        stat="identity"
+    scale_x_discrete(expand=(0, 0, 0.05, 0)) +
+    scale_y_continuous(
+        labels=number_formatter,
+        expand=(0, 2, 0, 2),
+        limits=[-milestones_labels_df['count'].abs().max() + 1, milestones_labels_df['count'].abs().max() + 1]
     ) +
-    geom_text(
-        mapping=aes(label="count", y="count-0.5", fill="type"),
-        position=position_dodge(width = 0.85),
-        format_string="{:,}",
-        size=4
-    ) +
-    scale_x_discrete() +
-    scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
     scale_fill_manual(
         labels=to_title_case,
-        values=["#a2eeef", "#d73a4a"],
-        breaks=["enhancement", "bug"]
+        values=["#d73a4a", "#a2eeef"],
+        breaks=["bug", "enhancement"]
     ) +
     labs(
         x="",
-        y="Number of Issues",
+        y="",
         fill="",
         caption='Only opened issues with milestone "future" or no milestone are included.'
     ) +
     coord_flip() +
     theme(
-        panel_grid_major_y=element_blank(),
-        panel_grid_major_x=element_line(),
-        panel_grid_minor_x=element_blank(),
+        axis_line=element_blank(),
+        axis_ticks=element_blank(),
+        axis_text=element_blank(),
+        panel_grid=element_blank(),
         legend_title=element_blank()
     )
 )

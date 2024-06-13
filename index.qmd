@@ -1,6 +1,9 @@
 ---
-title: "Quarto CLI"
-format: dashboard
+title: "Quarto CLI - Metrics"
+format:
+  dashboard:
+    logo: assets/images/quarto-icon.svg
+    nav-buttons: [github]
 ---
 
 ```{python}

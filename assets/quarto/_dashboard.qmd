@@ -129,7 +129,7 @@ Closed Issues
 
 :::
 
-::: {.valuebox icon="check-circle" color="#2780e3" .open-discussions}
+::: {.valuebox icon="chat-text" color="#2780e3" .open-discussions}
 Opened Discussions (Q&A)
 
 `{python} number(do_counts)`

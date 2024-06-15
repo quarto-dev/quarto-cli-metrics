@@ -86,12 +86,12 @@ issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelt
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=7))
 
 issues_df_period_prev = issues_df.filter(
-    pl.col("created") >= issues_df_period["created"].min() - relativedelta(years=1),
-    pl.col("created") <= issues_df_period["created"].max() - relativedelta(years=1)
+    pl.col("created") >= issues_df_period["created"].min() - relativedelta(weeks=1),
+    pl.col("created") <= issues_df_period["created"].max() - relativedelta(weeks=1)
 )
 discussions_df_period_prev = discussions_df.filter(
-    pl.col("createdAt") >= discussions_df_period["createdAt"].min() - relativedelta(years=1),
-    pl.col("createdAt") <= discussions_df_period["createdAt"].max() - relativedelta(years=1)
+    pl.col("createdAt") >= discussions_df_period["createdAt"].min() - relativedelta(weeks=1),
+    pl.col("createdAt") <= discussions_df_period["createdAt"].max() - relativedelta(weeks=1)
 )
 ```
 
@@ -106,12 +106,12 @@ issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelt
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=30))
 
 issues_df_period_prev = issues_df.filter(
-    pl.col("created") >= issues_df_period["created"].min() - relativedelta(years=1),
-    pl.col("created") <= issues_df_period["created"].max() - relativedelta(years=1)
+    pl.col("created") >= issues_df_period["created"].min() - relativedelta(months=1),
+    pl.col("created") <= issues_df_period["created"].max() - relativedelta(months=1)
 )
 discussions_df_period_prev = discussions_df.filter(
-    pl.col("createdAt") >= discussions_df_period["createdAt"].min() - relativedelta(years=1),
-    pl.col("createdAt") <= discussions_df_period["createdAt"].max() - relativedelta(years=1)
+    pl.col("createdAt") >= discussions_df_period["createdAt"].min() - relativedelta(months=1),
+    pl.col("createdAt") <= discussions_df_period["createdAt"].max() - relativedelta(months=1)
 )
 ```
 

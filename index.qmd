@@ -4,6 +4,9 @@ format:
   dashboard:
     logo: assets/images/quarto-icon.svg
     nav-buttons: [github]
+    theme:
+      - cosmo
+      - assets/stylesheets/style.scss
 ---
 
 ```{python}

@@ -91,20 +91,19 @@ def count_days(date):
 
 is_prev = (issues_df_period_prev is issues_df_period) & (discussions_df_period_prev is discussions_df_period)
 
-if is_prev:
-    issues_evolution = " "
-    discussions_evolution = " "
-else:
+io_value_box = number(io_counts)
+ic_value_box = number(ic_counts)
+do_value_box = number(do_counts)
+
+if not is_prev:
     (io_counts_prev, ic_counts_prev) = get_issues_counts(issues_df_period_prev)
     (do_counts_prev, da_counts_prev, time_replied_prev, time_answered_prev) = get_discussions_counts(discussions_df_period_prev)
-    issues_prev_year = issues_df_period_prev["created"].max().strftime("%Y")
-    discussions_prev_year = discussions_df_period_prev["createdAt"].max().strftime("%Y")
-    issues_evolution = round(io_counts / io_counts_prev * 100 - 100)
-    issues_evolution = "+" + number(issues_evolution) if int(issues_evolution) >= 0 else number(issues_evolution)
-    issues_evolution = "*" + issues_evolution + " % vs. " + issues_prev_year + "*"
+    issues_open_evolution = round(io_counts / io_counts_prev * 100 - 100)
+    issues_open_evolution = "+" + number(issues_open_evolution) if int(issues_open_evolution) >= 0 else number(issues_evolution)
     discussions_evolution = round(do_counts / do_counts_prev * 100 - 100)
     discussions_evolution = "+" + number(discussions_evolution) if int(discussions_evolution) >= 0 else number(discussions_evolution)
-    discussions_evolution = "*" + discussions_evolution + " % vs. " + discussions_prev_year + "*"
+    io_value_box = number(io_counts) + " *(" + issues_open_evolution + " %)*"
+    do_value_box = number(do_counts) + " *(" + discussions_evolution + " %)*"
 ```
 
 ## Row {height=25%}
@@ -113,11 +112,7 @@ else:
 
 Opened Issues
 
-`{python} number(io_counts)`
-
-:::: {style="font-size: 0.8em;"}
-`{python} Markdown(issues_evolution)`
-::::
+`{python} Markdown("[" + io_value_box + "]{}")`
 
 :::
 
@@ -125,17 +120,16 @@ Opened Issues
 
 Closed Issues
 
-`{python} number(ic_counts)`
+`{python} Markdown("[" + ic_value_box + "]{}")`
 
 :::
 
 ::: {.valuebox icon="chat-text" color="#2780e3" .open-discussions}
 Opened Discussions (Q&A)
 
-`{python} number(do_counts)`
+`{python} Markdown("[" + do_value_box + "]{}")`
 
 :::: {style="font-size: 0.8em;"}
-`{python} Markdown(discussions_evolution)`  
 `{python} time_replied`
 ::::
 :::

@@ -78,6 +78,16 @@ releases_df = pl \
     .with_columns(
         pl.col("version").str.extract("([0-9]+.[0-9]+)").alias("major_minor"),
     )
+
+releases_dates_df = pl \
+    .read_csv(source="data/releases-dates.csv") \
+    .with_columns(
+        pl.col("published").str.to_datetime("%Y-%m-%dT%H:%M:%SZ"),
+        pl.col("version").str.extract("([0-9]+.[0-9]+)").alias("major_minor"),
+    ) \
+    .group_by("major_minor") \
+    .agg(pl.col("published").min().alias("published")) \
+    .sort("published", descending=True)
 ```
 
 # Last week
@@ -87,6 +97,7 @@ releases_df = pl \
 is_year = False
 issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=7))
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=7))
+releases_dates_df_period = releases_dates_df.filter(pl.col("published") >= now - datetime.timedelta(days=7))
 
 issues_df_period_prev = issues_df.filter(
     pl.col("created") >= issues_df_period["created"].min() - relativedelta(weeks=1),
@@ -107,6 +118,7 @@ discussions_df_period_prev = discussions_df.filter(
 is_year = False
 issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=30))
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=30))
+releases_dates_df_period = releases_dates_df.filter(pl.col("published") >= now - datetime.timedelta(days=30))
 
 issues_df_period_prev = issues_df.filter(
     pl.col("created") >= issues_df_period["created"].min() - relativedelta(months=1),
@@ -127,6 +139,7 @@ discussions_df_period_prev = discussions_df.filter(
 is_year = True
 issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=365))
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=365))
+releases_dates_df_period = releases_dates_df.filter(pl.col("published") >= now - datetime.timedelta(days=365))
 
 issues_df_period_prev = issues_df.filter(
     pl.col("created") >= issues_df_period["created"].min() - relativedelta(years=1),
@@ -148,6 +161,7 @@ discussions_df_period_prev = discussions_df.filter(
 is_year = True
 issues_df_period = issues_df
 discussions_df_period = discussions_df
+releases_dates_df_period = releases_dates_df
 
 issues_df_period_prev = issues_df
 discussions_df_period_prev = discussions_df_period

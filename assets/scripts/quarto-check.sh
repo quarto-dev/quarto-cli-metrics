@@ -10,7 +10,7 @@ gh issue list \
   --limit ${LIMIT} \
   --json body,createdAt \
   --jq '.[] | select(.createdAt > "2023-05-22T00:00:00Z") | select(.body | startswith("### Bug description\n")) | if (.body | contains("Checking versions of quarto binary dependencies")) then 1 else 0 end' |
-  tee >(grep -c '^1$') >(grep -c '^0$') >/dev/null
+  tee >(grep -c '^0$') >(grep -c '^1$') >/dev/null
   
 # 2024-06-18
 # With `quarto check`: 81 / 581 (after "text area" issue template)

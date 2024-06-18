@@ -199,7 +199,7 @@ counts_data = pl.concat([
     geom_smooth(mapping=aes(colour="state", fill="state"), linetype="dashed", size = 0.5, se=False, show_legend=False) +
     scale_x_date(
         date_breaks=count_days(counts_data["date"]),
-        date_labels=("%b-%Y" if is_year else "%d-%m-%Y")
+        date_labels=("%b\n%Y" if is_year else "%d %b\n%Y")
     ) +
     scale_y_continuous(
         breaks=(range(0, int(counts_data["unique_count"].max()) + 1, 25) if is_year else range(0, int(counts_data["unique_count"].max()) + 1, 1)),

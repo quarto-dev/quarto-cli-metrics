@@ -226,7 +226,7 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
     geom_area(position="stack") +
     scale_x_date(
         date_breaks="3 months",
-        date_labels="%b-%Y",
+        date_labels="%b\n%Y",
         expand=(0, 0)
     ) +
     scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +

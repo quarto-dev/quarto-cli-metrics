@@ -9,9 +9,9 @@ gh issue list \
   --state all \
   --limit ${LIMIT} \
   --json body,createdAt \
-  --jq '.[] | select(.body | startswith("### Bug description\n")) | if (.body | contains("Checking versions of quarto binary dependencies")) then 1 else 0 end' |
-  tee >(grep -c '^1$') >/dev/null
+  --jq '.[] | select(.createdAt > "2023-05-22T00:00:00Z") | select(.body | startswith("### Bug description\n")) | if (.body | contains("Checking versions of quarto binary dependencies")) then 1 else 0 end' |
+  tee >(grep -c '^1$') >(grep -c '^0$') >/dev/null
   
 # 2024-06-18
-# With `quarto check`: 662
-# Without `quarto check`: 817
+# With `quarto check`: 662 / 581 (after "text area" issue template)
+# Without `quarto check`: 817 / 156 (after "text area" issue template)

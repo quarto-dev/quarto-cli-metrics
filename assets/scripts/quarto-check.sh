@@ -13,5 +13,5 @@ gh issue list \
   tee >(grep -c '^1$') >(grep -c '^0$') >/dev/null
   
 # 2024-06-18
-# With `quarto check`: 662 / 581 (after "text area" issue template)
-# Without `quarto check`: 817 / 156 (after "text area" issue template)
+# With `quarto check`: 81 / 581 (after "text area" issue template)
+# Without `quarto check`: 661 / 156 (after "text area" issue template)

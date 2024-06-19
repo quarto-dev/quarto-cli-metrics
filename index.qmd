@@ -193,12 +193,18 @@ minor_releases_df = releases_df \
     .agg(pl.col("download_count").sum().alias("download_count"))
 
 release_counts = minor_releases_df \
-    .filter(pl.col("type") == "release") \
-    .group_by(["major_minor"]) \
+    .group_by(["major_minor", "type"]) \
     .agg(pl.col("download_count").sum().alias("download_count")) \
     .with_columns(pl.col("major_minor").cast(pl.Float64).alias("major_minor")) \
-    .sort("major_minor", descending=True) \
-    .slice(0, 3)
+    .sort("major_minor", descending=True)
+    
+stable_release_counts = release_counts \
+    .filter(pl.col("type") == "release") \
+    .slice(0, 2)
+
+prerelease_counts = release_counts \
+    .filter(pl.col("type") == "pre-release") \
+    .slice(0, 1)
 
 assets_releases_df = releases_df \
     .group_by(["major_minor", "assets", "type"]) \
@@ -209,25 +215,25 @@ assets_releases_df = releases_df \
 
 ::: {.valuebox icon="arrow-return-left" color="info"}
 
-Previous Release (`{python} release_counts["major_minor"][2]`)
+Previous Release (`{python} stable_release_counts["major_minor"][1]`)
 
-`{python} "{:,}".format(release_counts["download_count"][2])`
+`{python} "{:,}".format(stable_release_counts["download_count"][1])`
 
 :::
 
 ::: {.valuebox icon="crosshair" color="success"}
 
-Stable Release (`{python} release_counts["major_minor"][1]`)
+Current Release (`{python} stable_release_counts["major_minor"][0]`)
 
-`{python} "{:,}".format(release_counts["download_count"][1])`
+`{python} "{:,}".format(stable_release_counts["download_count"][0])`
 
 :::
 
 ::: {.valuebox icon="arrow-return-right" color="warning"}
 
-Pre-Release (`{python} release_counts["major_minor"][0]`)
+Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
 
-`{python} "{:,}".format(release_counts["download_count"][0])`
+`{python} "{:,}".format(prerelease_counts["download_count"][0])`
 
 :::
 
@@ -238,18 +244,18 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
 ```{python}
 (
     ggplot(minor_releases_df) +
-    aes(x="created", y="download_count + 1", fill="major_minor") +
+    aes(x="created", y="download_count", fill="major_minor") +
     geom_area(position="stack") +
     scale_x_date(
         date_breaks="3 months",
         date_labels="%b\n%Y",
         expand=(0, 0)
     ) +
-    scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0), trans="log10") +
+    scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
     labs(x="Date", y="Downloads", fill="Version") +
     theme(legend_position="right", panel_grid_minor_y=element_blank()) +
     guides(fill=guide_legend(byrow=True)) +
-    facet_grid(rows="type")
+    facet_grid(rows="type", scales="free_y")
 )
 ```
 
@@ -260,13 +266,16 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
     ggplot(
         data = assets_releases_df \
             .sort("download_count", descending = True) \
-            .with_columns(pl.col("assets").cast(pl.datatypes.Categorical))
+            .with_columns(
+                pl.col("assets").cast(pl.datatypes.Categorical),
+                pl.col("type").str.to_uppercase()
+            )
     ) +
-    aes(x="major_minor", y="download_count / 1000", fill="assets") +
+    aes(x="major_minor", y="download_count", fill="assets") +
     geom_bar(position="stack", stat="identity") +
     scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
-    labs(x="Version", y="Downloads (x 1,000)", fill="Assets") +
-    theme(legend_position="right") +
+    labs(x="Version", y="Downloads", fill="Assets") +
+    theme(legend_position="right", panel_grid_minor_y=element_blank()) +
     facet_grid(cols="type")
 )
 ```

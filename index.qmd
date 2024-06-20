@@ -66,19 +66,6 @@ discussions_df = pl \
             .alias("state")
     )
 
-releases_df = pl \
-    .read_csv(source="data/releases.csv") \
-    .filter(pl.col("name") != "changelog.md") \
-    .with_columns(
-        pl.col("created").str.to_datetime("%Y-%m-%dT%H:%M:%SZ"),
-        pl.col("name").str.extract("quarto-([0-9]+.[0-9]+.[0-9]+).*").alias("version"),
-        pl.col("name").str.extract("quarto-[0-9]+.[0-9]+.[0-9]+[-.]*(.*)").alias("assets"),
-    ) \
-    .filter(pl.col("assets") != "checksums.txt") \
-    .with_columns(
-        pl.col("version").str.extract("([0-9]+.[0-9]+)").alias("major_minor"),
-    )
-
 releases_dates_df = pl \
     .read_csv(source="data/releases-dates.csv") \
     .with_columns(
@@ -88,6 +75,35 @@ releases_dates_df = pl \
     .group_by("major_minor") \
     .agg(pl.col("published").min().alias("published")) \
     .sort("published", descending=True)
+
+releases_df = pl \
+    .read_csv(source="data/releases.csv") \
+    .filter(pl.col("name") != "changelog.md") \
+    .with_columns(
+        pl.col("created").str.to_datetime("%Y-%m-%dT%H:%M:%SZ"),
+        pl.col("name").str.extract("quarto-([0-9]+.[0-9]+.[0-9]+).*").alias("version"),
+        pl.col("name").str.extract("quarto-[0-9]+.[0-9]+.[0-9]+[-.]*(.*)").alias("assets")
+    ) \
+    .filter(pl.col("assets") != "checksums.txt") \
+    .with_columns(pl.col("version").str.extract("([0-9]+.[0-9]+)").alias("major_minor")) \
+    .filter(pl.col("major_minor").str.contains("0.9").not_()) \
+    .join(
+        pl.read_csv(source="data/releases-dates.csv")
+            .select(pl.col("version"))
+            .with_columns(
+                pl.lit("release").alias("type"),
+                pl.col("version").str.extract("([0-9]+.[0-9]+.[0-9]+)").alias("version")
+            ),
+        on="version",
+        how="left"
+    ) \
+    .with_columns(
+        pl.when(pl.col("type").is_null())
+            .then(pl.lit("pre-release"))
+            .otherwise(pl.col("type"))
+            .str.to_uppercase()
+            .alias("type")
+    )
 ```
 
 # Last week
@@ -174,44 +190,55 @@ discussions_df_period_prev = discussions_df_period
 ```{python}
 #| include: false
 minor_releases_df = releases_df \
-    .group_by(["major_minor", "created"]) \
-    .agg(pl.col("download_count").sum().alias("download_count"))
+    .group_by(["major_minor", "created", "type"]) \
+    .agg(pl.col("download_count").sum().alias("download_count")) \
+    .sort("type", descending = False) \
+    .with_columns(pl.col("type").cast(pl.Enum(["RELEASE", "PRE-RELEASE"])))
 
 release_counts = minor_releases_df \
-    .group_by("major_minor") \
+    .group_by(["major_minor", "type"]) \
     .agg(pl.col("download_count").sum().alias("download_count")) \
     .with_columns(pl.col("major_minor").cast(pl.Float64).alias("major_minor")) \
-    .sort("major_minor", descending=True) \
-    .slice(0, 3)
+    .sort("major_minor", descending=True)
+    
+stable_release_counts = release_counts \
+    .filter(pl.col("type") == "RELEASE") \
+    .slice(0, 2)
+
+prerelease_counts = release_counts \
+    .filter(pl.col("type") == "PRE-RELEASE") \
+    .slice(0, 1)
 
 assets_releases_df = releases_df \
-    .group_by(["major_minor", "assets"]) \
-    .agg(pl.col("download_count").sum().alias("download_count"))
+    .group_by(["major_minor", "assets", "type"]) \
+    .agg(pl.col("download_count").sum().alias("download_count")) \
+    .sort("type", descending = False) \
+    .with_columns(pl.col("type").cast(pl.Enum(["RELEASE", "PRE-RELEASE"])))
 ```
 
 ## Row {height=25%}
 
 ::: {.valuebox icon="arrow-return-left" color="info"}
 
-Previous Release (`{python} release_counts["major_minor"][2]`)
+Previous Release (`{python} stable_release_counts["major_minor"][1]`)
 
-`{python} "{:,}".format(release_counts["download_count"][2])`
+`{python} "{:,}".format(stable_release_counts["download_count"][1])`
 
 :::
 
 ::: {.valuebox icon="crosshair" color="success"}
 
-Stable Release (`{python} release_counts["major_minor"][1]`)
+Current Release (`{python} stable_release_counts["major_minor"][0]`)
 
-`{python} "{:,}".format(release_counts["download_count"][1])`
+`{python} "{:,}".format(stable_release_counts["download_count"][0])`
 
 :::
 
 ::: {.valuebox icon="arrow-return-right" color="warning"}
 
-Pre-Release (`{python} release_counts["major_minor"][0]`)
+Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
 
-`{python} "{:,}".format(release_counts["download_count"][0])`
+`{python} "{:,}".format(prerelease_counts["download_count"][0])`
 
 :::
 
@@ -222,17 +249,23 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
 ```{python}
 (
     ggplot(minor_releases_df) +
-    aes(x="created", y="download_count / 1000", fill="major_minor") +
-    geom_area(position="stack") +
+    aes(x="created", y="download_count", fill="major_minor") +
+    geom_area() +
     scale_x_date(
         date_breaks="3 months",
         date_labels="%b\n%Y",
         expand=(0, 0)
     ) +
     scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
-    labs(x="Date", y="Downloads (x 1,000)", fill="Version") +
-    theme(legend_position="right") +
-    guides(fill=guide_legend(byrow=True))
+    labs(
+        x="Date",
+        y="Downloads",
+        fill="Version",
+        caption="Download counts are the total number of downloads for each (pre-)release set at the published date.\nGitHub API does not provide download counts logs at a daily level."
+    ) +
+    theme(legend_position="right", panel_grid_minor_y=element_blank()) +
+    guides(fill=guide_legend(byrow=True)) +
+    facet_grid(rows="type", scales="free_y")
 )
 ```
 
@@ -241,15 +274,16 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
 ```{python}
 (
     ggplot(
-        data = assets_releases_df \
-            .sort("download_count", descending = True) \
+        data = assets_releases_df
+            .sort("download_count", descending = True)
             .with_columns(pl.col("assets").cast(pl.datatypes.Categorical))
     ) +
-    aes(x="major_minor", y="download_count / 1000", fill="assets") +
+    aes(x="major_minor", y="download_count", fill="assets") +
     geom_bar(position="stack", stat="identity") +
     scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
-    labs(x="Version", y="Downloads (x 1,000)", fill="Assets") +
-    theme(legend_position="right")
+    labs(x="Version", y="Downloads", fill="Assets") +
+    theme(legend_position="right", panel_grid_minor_y=element_blank()) +
+    facet_grid(rows="type")
 )
 ```
 
@@ -264,11 +298,11 @@ Pre-Release (`{python} release_counts["major_minor"][0]`)
 ```{python}
 (
     ggplot(
-        data=issues_df \
+        data=issues_df
             .filter(
                 ((pl.col("milestone").is_in(["none", "future"])) & pl.col("state").is_in(["open"])) |
                 (pl.col("milestone").str.starts_with("v"))
-            ) \
+            )
             .filter(
                 pl.col("label").is_in(["bug", "enhancement"])
             )
@@ -344,10 +378,16 @@ milestones_labels_df = issues_df \
     ) \
     .explode(["type", "count"]) \
     .sort(["count_label", "label"], descending=[False, True]) \
-    .with_columns((pl.col("label") + " (" + pl.col("count_label").cast(pl.String) + ")").str.to_uppercase().cast(pl.datatypes.Categorical)) \
+    .with_columns(
+        (pl.col("label") + " (" + pl.col("count_label").cast(pl.String) + ")")
+            .str.to_uppercase().cast(pl.datatypes.Categorical)
+    ) \
     .filter(pl.col("label").is_in(pl.col("label").cat.get_categories().tail(25))) \
     .with_columns(
-        pl.when(pl.col("type").is_in(["bug"])).then((pl.col("count")) * -1).otherwise(pl.col("count")).alias("count")
+        pl.when(pl.col("type").is_in(["bug"]))
+            .then((pl.col("count")) * -1)
+            .otherwise(pl.col("count"))
+            .alias("count")
     )
 
 (

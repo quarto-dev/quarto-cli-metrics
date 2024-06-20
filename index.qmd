@@ -191,7 +191,9 @@ discussions_df_period_prev = discussions_df_period
 #| include: false
 minor_releases_df = releases_df \
     .group_by(["major_minor", "created", "type"]) \
-    .agg(pl.col("download_count").sum().alias("download_count"))
+    .agg(pl.col("download_count").sum().alias("download_count")) \
+    .sort("type", descending = False) \
+    .with_columns(pl.col("type").cast(pl.Enum(["RELEASE", "PRE-RELEASE"])))
 
 release_counts = minor_releases_df \
     .group_by(["major_minor", "type"]) \
@@ -209,7 +211,9 @@ prerelease_counts = release_counts \
 
 assets_releases_df = releases_df \
     .group_by(["major_minor", "assets", "type"]) \
-    .agg(pl.col("download_count").sum().alias("download_count"))
+    .agg(pl.col("download_count").sum().alias("download_count")) \
+    .sort("type", descending = False) \
+    .with_columns(pl.col("type").cast(pl.Enum(["RELEASE", "PRE-RELEASE"])))
 ```
 
 ## Row {height=25%}
@@ -246,14 +250,19 @@ Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
 (
     ggplot(minor_releases_df) +
     aes(x="created", y="download_count", fill="major_minor") +
-    geom_area(position="stack") +
+    geom_area() +
     scale_x_date(
         date_breaks="3 months",
         date_labels="%b\n%Y",
         expand=(0, 0)
     ) +
     scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
-    labs(x="Date", y="Downloads", fill="Version") +
+    labs(
+        x="Date",
+        y="Downloads",
+        fill="Version",
+        caption="Download counts are the total number of downloads for each (pre-)release set at the published date.\nGitHub API does not provide download counts logs at a daily level."
+    ) +
     theme(legend_position="right", panel_grid_minor_y=element_blank()) +
     guides(fill=guide_legend(byrow=True)) +
     facet_grid(rows="type", scales="free_y")
@@ -274,7 +283,7 @@ Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
     scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
     labs(x="Version", y="Downloads", fill="Assets") +
     theme(legend_position="right", panel_grid_minor_y=element_blank()) +
-    facet_grid(cols="type")
+    facet_grid(rows="type")
 )
 ```
 

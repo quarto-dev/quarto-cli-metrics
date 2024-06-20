@@ -82,25 +82,26 @@ releases_df = pl \
     .with_columns(
         pl.col("created").str.to_datetime("%Y-%m-%dT%H:%M:%SZ"),
         pl.col("name").str.extract("quarto-([0-9]+.[0-9]+.[0-9]+).*").alias("version"),
-        pl.col("name").str.extract("quarto-[0-9]+.[0-9]+.[0-9]+[-.]*(.*)").alias("assets"),
+        pl.col("name").str.extract("quarto-[0-9]+.[0-9]+.[0-9]+[-.]*(.*)").alias("assets")
     ) \
     .filter(pl.col("assets") != "checksums.txt") \
-    .with_columns(
-        pl.col("version").str.extract("([0-9]+.[0-9]+)").alias("major_minor"),
-    ) \
+    .with_columns(pl.col("version").str.extract("([0-9]+.[0-9]+)").alias("major_minor")) \
     .filter(pl.col("major_minor").str.contains("0.9").not_()) \
     .join(
-        pl.read_csv(source="data/releases-dates.csv").select(pl.col("version")).with_columns(
-            pl.lit("release").alias("type"),
-            pl.col("version").str.extract("([0-9]+.[0-9]+.[0-9]+)").alias("version"),
-        ),
+        pl.read_csv(source="data/releases-dates.csv")
+            .select(pl.col("version"))
+            .with_columns(
+                pl.lit("release").alias("type"),
+                pl.col("version").str.extract("([0-9]+.[0-9]+.[0-9]+)").alias("version")
+            ),
         on="version",
         how="left"
     ) \
     .with_columns(
-        pl.when(pl.col("type").is_null()) \
-            .then(pl.lit("pre-release")) \
+        pl.when(pl.col("type").is_null())
+            .then(pl.lit("pre-release"))
             .otherwise(pl.col("type"))
+            .str.to_uppercase()
             .alias("type")
     )
 ```
@@ -199,11 +200,11 @@ release_counts = minor_releases_df \
     .sort("major_minor", descending=True)
     
 stable_release_counts = release_counts \
-    .filter(pl.col("type") == "release") \
+    .filter(pl.col("type") == "RELEASE") \
     .slice(0, 2)
 
 prerelease_counts = release_counts \
-    .filter(pl.col("type") == "pre-release") \
+    .filter(pl.col("type") == "PRE-RELEASE") \
     .slice(0, 1)
 
 assets_releases_df = releases_df \
@@ -264,12 +265,9 @@ Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
 ```{python}
 (
     ggplot(
-        data = assets_releases_df \
-            .sort("download_count", descending = True) \
-            .with_columns(
-                pl.col("assets").cast(pl.datatypes.Categorical),
-                pl.col("type").str.to_uppercase()
-            )
+        data = assets_releases_df
+            .sort("download_count", descending = True)
+            .with_columns(pl.col("assets").cast(pl.datatypes.Categorical))
     ) +
     aes(x="major_minor", y="download_count", fill="assets") +
     geom_bar(position="stack", stat="identity") +
@@ -291,11 +289,11 @@ Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
 ```{python}
 (
     ggplot(
-        data=issues_df \
+        data=issues_df
             .filter(
                 ((pl.col("milestone").is_in(["none", "future"])) & pl.col("state").is_in(["open"])) |
                 (pl.col("milestone").str.starts_with("v"))
-            ) \
+            )
             .filter(
                 pl.col("label").is_in(["bug", "enhancement"])
             )
@@ -371,10 +369,16 @@ milestones_labels_df = issues_df \
     ) \
     .explode(["type", "count"]) \
     .sort(["count_label", "label"], descending=[False, True]) \
-    .with_columns((pl.col("label") + " (" + pl.col("count_label").cast(pl.String) + ")").str.to_uppercase().cast(pl.datatypes.Categorical)) \
+    .with_columns(
+        (pl.col("label") + " (" + pl.col("count_label").cast(pl.String) + ")")
+            .str.to_uppercase().cast(pl.datatypes.Categorical)
+    ) \
     .filter(pl.col("label").is_in(pl.col("label").cat.get_categories().tail(25))) \
     .with_columns(
-        pl.when(pl.col("type").is_in(["bug"])).then((pl.col("count")) * -1).otherwise(pl.col("count")).alias("count")
+        pl.when(pl.col("type").is_in(["bug"]))
+            .then((pl.col("count")) * -1)
+            .otherwise(pl.col("count"))
+            .alias("count")
     )
 
 (

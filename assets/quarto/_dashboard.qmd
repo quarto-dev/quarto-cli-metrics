@@ -5,7 +5,7 @@ def get_issues_counts(df):
         .agg(pl.col("number").n_unique().alias("unique_count"))
 
     # Issues Open
-    io_counts = df_counts.filter(pl.col("state") == "open").select(["unique_count"])
+    io_counts = df_counts.select(["unique_count"]).sum()
     if io_counts.shape[0] == 0:
         io_counts = 0
     else:

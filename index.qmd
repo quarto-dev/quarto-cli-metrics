@@ -264,7 +264,11 @@ Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
         fill="Version",
         caption="Download counts are the total number of downloads for each (pre-)release set at the published date.\nGitHub API does not provide download counts logs at a daily level."
     ) +
-    theme(legend_position="right", panel_grid_minor_y=element_blank()) +
+    theme(
+        legend_position="right",
+        panel_grid_minor_y=element_blank(),
+        plot_caption=element_text(size=6, ha="right")
+    ) +
     guides(fill=guide_legend(byrow=True)) +
     facet_grid(rows="type", scales="free_y")
 )

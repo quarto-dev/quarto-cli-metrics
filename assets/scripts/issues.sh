@@ -8,11 +8,13 @@ OUTPUT_FILE="data/issues.csv"
 
 mkdir -p data
 
-echo "number,created,closed,state,label,milestone" > "${OUTPUT_FILE}"
+echo "number,created,closed,state,label,milestone,replied" > "${OUTPUT_FILE}"
 gh issue list \
   --repo ${OWNER}/${REPO} \
   --state all \
   --limit ${LIMIT} \
-  --json number,createdAt,closedAt,state,labels,milestone \
-  --jq '.[] | "\(.number),\(.createdAt),\(.closedAt),\(.state),\(.labels | if length > 0 then .[].name else "none" end),\(.milestone.title // "none")"' \
+  --json number,createdAt,closedAt,state,labels,milestone,comments \
+  --jq '.[] | "\(.number),\(.createdAt),\(.closedAt),\(.state),\(.labels | if length > 0 then .[].name else "none" end),\(.milestone.title // "none"),\(.comments | if length == 0 then "none" else .[0].createdAt end)"' \
   | tr '[:upper:]' '[:lower:]' >> "${OUTPUT_FILE}"
+
+# --jq '.[] | "\(.number),\(.createdAt),\(.closedAt),\(.state),\(.labels | if length > 0 then .[].name else "none" end),\(.milestone.title // "none"),\(.comments | if length == 0 then "none" else map(select(.authorAssociation == "COLLABORATOR")) | if length > 0 then .[0].createdAt else "none" end)"' \

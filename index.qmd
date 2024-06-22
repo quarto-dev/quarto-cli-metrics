@@ -47,7 +47,8 @@ now = datetime.datetime.now()
 issues_df = pl \
     .read_csv(source="data/issues.csv") \
     .with_columns(
-        pl.col("created").str.to_datetime("%Y-%m-%dt%H:%M:%Sz")
+        pl.col("created").str.to_datetime("%Y-%m-%dt%H:%M:%Sz"),
+        pl.col("closed").str.to_datetime("%Y-%m-%dt%H:%M:%Sz", strict=False),
     )
 
 discussions_df = pl \

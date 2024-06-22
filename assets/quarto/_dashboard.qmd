@@ -179,13 +179,13 @@ counts_data = pl.concat([
     aes(x="date", y="unique_count") +
     geom_vline(
         data=releases_dates_df_period,
-        mapping=aes(xintercept="published"),
+        mapping=aes(xintercept="created"),
         linetype="dashed",
         colour="#d55e00"
     ) +
     geom_text(
         data=releases_dates_df_period,
-        mapping=aes(x="published", y=float("inf"), label="major_minor"),
+        mapping=aes(x="created", y=float("inf"), label="major_minor"),
         size=8,
         colour="#d55e00",
         va="top",

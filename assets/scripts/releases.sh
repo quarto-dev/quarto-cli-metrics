@@ -11,6 +11,7 @@ query ($owner: String!, $repo: String!, $cursor: String) {
     releases(first: 100, after: $cursor) {
       nodes {
         createdAt
+        isPrerelease
         releaseAssets(first: 100) {
           nodes {
             name
@@ -46,5 +47,5 @@ while true; do
   fi
 done
 
-echo "created,name,download_count" > "${OUTPUT_FILE}"
-echo "${RESULTS}" | jq -r '.[] | .createdAt as $date | .releaseAssets.nodes[] | [$date, .name, .downloadCount] | @csv' >> "${OUTPUT_FILE}"
+echo "created,name,is_prerelease,download_count" > "${OUTPUT_FILE}"
+echo "${RESULTS}" | jq -r '.[] | .createdAt as $date | .isPrerelease as $isPrerelease | .releaseAssets.nodes[] | [$date, .name, $isPrerelease, .downloadCount] | @csv' >> "${OUTPUT_FILE}"

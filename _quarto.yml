@@ -5,7 +5,6 @@ project:
     - assets/scripts/issues.sh
     - assets/scripts/discussions.sh
     - assets/scripts/releases.sh
-    - assets/scripts/releases-dates.sh
 
 theme:
   - cosmo

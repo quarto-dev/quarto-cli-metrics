@@ -99,7 +99,7 @@ if not is_prev:
     (io_counts_prev, ic_counts_prev) = get_issues_counts(issues_df_period_prev)
     (do_counts_prev, da_counts_prev, time_replied_prev, time_answered_prev) = get_discussions_counts(discussions_df_period_prev)
     issues_open_evolution = round(io_counts / io_counts_prev * 100 - 100)
-    issues_open_evolution = "+" + number(issues_open_evolution) if int(issues_open_evolution) >= 0 else number(issues_evolution)
+    issues_open_evolution = "+" + number(issues_open_evolution) if int(issues_open_evolution) >= 0 else number(issues_open_evolution)
     discussions_evolution = round(do_counts / do_counts_prev * 100 - 100)
     discussions_evolution = "+" + number(discussions_evolution) if int(discussions_evolution) >= 0 else number(discussions_evolution)
     io_value_box = number(io_counts) + " *(" + issues_open_evolution + " %)*"

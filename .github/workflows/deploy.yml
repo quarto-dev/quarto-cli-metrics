@@ -37,11 +37,13 @@ jobs:
           python-version: '3.12'
           cache: 'pip'
 
+      - name: Install dependencies
+        shell: bash
+        run: pip install -r requirements.txt
+
       - name: Render Quarto Project and push to branch
         shell: bash
-        run: |
-          pip install -r requirements.txt
-          quarto render index.qmd
+        run: quarto render index.qmd
 
       - uses: actions/configure-pages@v5
 
@@ -52,6 +54,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-      
-      
-      

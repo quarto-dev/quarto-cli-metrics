@@ -36,14 +36,22 @@ jobs:
           ./assets/scripts/releases.sh
           ./assets/scripts/downloads.sh
 
-      - name: Commit / Push
+      - name: Commit / Push / Pull Request / Merge
         shell: bash
         run: |
           git config --local user.name github-actions[bot]
           git config --local user.email 41898282+github-actions[bot]@users.noreply.github.com
+          if git show-ref --quiet refs/heads/${{ env.BRANCH }}; then
+            echo "Branch ${{ env.BRANCH }} already exists."
+            git branch -D "${{ env.BRANCH }}"
+            git push origin --delete "${{ env.BRANCH }}"
+          fi
+          git checkout -b "${{ env.BRANCH }}"
           git add data/* || echo "No changes to add"
-          git commit -m "ci: update data" || echo "No changes to commit"
-          git push || echo "No changes to push"
+          git commit -m "${{ env.COMMIT }}" || echo "No changes to commit"
+          git push --force origin ${{ env.BRANCH }} || echo "No changes to push"
+          gh pr create --fill-first --base "main" --head "${{ env.BRANCH }}"
+          gh pr merge --auto --squash --delete-branch
 
   deploy:
     runs-on: ubuntu-latest

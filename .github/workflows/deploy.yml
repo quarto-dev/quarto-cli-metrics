@@ -35,6 +35,7 @@ jobs:
           ./assets/scripts/downloads.sh
 
       - name: Commit / Push / Pull Request / Merge
+        if: github.event_name == 'schedule'
         shell: bash
         run: |
           git config --local user.name github-actions[bot]
@@ -49,7 +50,7 @@ jobs:
           git commit -m "${{ env.COMMIT }}" || echo "No changes to commit"
           git push --force origin ${{ env.BRANCH }} || echo "No changes to push"
           gh pr create --fill-first --base "main" --head "${{ env.BRANCH }}"
-          gh pr merge --auto --squash --delete-branch
+          gh pr merge --auto --squash --delete-branch --label "Type: CI/CD :robot:"
 
   deploy:
     runs-on: ubuntu-latest

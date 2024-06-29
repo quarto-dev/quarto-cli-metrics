@@ -18,8 +18,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.github_token }}
+      BRANCH: ci/update-data
+      COMMIT: "ci: automatic data update"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update data
+        shell: bash
+        run: |
+          mkdir -p ./assets/scripts
+          ./assets/scripts/issues.sh
+          ./assets/scripts/discussions.sh
+          ./assets/scripts/releases.sh
+          ./assets/scripts/downloads.sh
+
+      - name: Commit / Push
+        shell: bash
+        run: |
+          git config --local user.name github-actions[bot]
+          git config --local user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/* || echo "No changes to add"
+          git commit -m "ci: update data" || echo "No changes to commit"
+          git push || echo "No changes to push"
+
   deploy:
     runs-on: ubuntu-latest
+    needs: update
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

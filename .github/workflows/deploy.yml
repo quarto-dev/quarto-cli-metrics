@@ -25,6 +25,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        shell: bash
+        run: pip install polars
+
       - name: Update data
         if: github.event_name == 'schedule'
         shell: bash
@@ -34,6 +43,7 @@ jobs:
           ./assets/scripts/discussions.sh
           ./assets/scripts/releases.sh
           ./assets/scripts/downloads.sh
+          ./assets/scripts/tidy-downloads.py
 
       - name: Commit / Push / Pull Request / Merge
         if: github.event_name == 'schedule'

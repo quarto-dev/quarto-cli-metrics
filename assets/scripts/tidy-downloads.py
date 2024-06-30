@@ -1,0 +1,37 @@
+#!/usr/bin/env python
+
+import polars as pl
+
+pl.read_csv(source="data/downloads.csv") \
+    .filter(
+        pl.col("name") != "changelog.md",
+        pl.col("name").str.contains("checksums.txt").not_(),
+        pl.col("version").str.contains("v0.9").not_()
+    ) \
+    .with_columns(
+        pl.col("date").str.to_date("%Y-%m-%d"),
+        pl.col("name").str.extract("quarto-[0-9]+.[0-9]+.[0-9]+[-.]*(.*)").alias("assets"),
+        pl.col("version").str.replace("v", "").alias("version"),
+        pl.when(pl.col("is_prerelease"))
+            .then(pl.lit("pre-release"))
+            .otherwise(pl.lit("release"))
+            .str.to_uppercase()
+            .alias("type")
+    ) \
+    .group_by(["date", "version", "type"]) \
+    .agg(pl.col("download_count").sum().alias("download_count")) \
+    .sort("date") \
+    .group_by(["version", "type"]) \
+    .agg(
+        pl.col("download_count").diff().alias("daily_count"),
+        pl.col("date")
+    ) \
+    .explode(["daily_count", "date"]) \
+    .filter(pl.col("daily_count").is_not_null()) \
+    .with_columns(
+        pl.col("version").str.extract("([0-9]+).[0-9]+.[0-9]+").cast(pl.Int32).alias("major"),
+        pl.col("version").str.extract("[0-9]+.([0-9]+).[0-9]+").cast(pl.Int32).alias("minor"),
+        pl.col("version").str.extract("[0-9]+.[0-9]+.([0-9]+)").cast(pl.Int32).alias("patch")
+    ) \
+    .sort("major", "minor", "patch", "date") \
+    .write_csv("data/downloads-tidy.csv")

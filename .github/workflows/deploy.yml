@@ -50,8 +50,8 @@ jobs:
           git add data/* || echo "No changes to add"
           git commit -m "${{ env.COMMIT }}" || echo "No changes to commit"
           git push --force origin ${{ env.BRANCH }} || echo "No changes to push"
-          gh pr create --fill-first --base "main" --head "${{ env.BRANCH }}"
-          gh pr merge --auto --squash --delete-branch --label "Type: CI/CD :robot:"
+          gh pr create --fill-first --base "main" --head "${{ env.BRANCH }}" --label "Type: CI/CD :robot:"
+          gh pr merge --auto --squash --delete-branch
 
   deploy:
     runs-on: ubuntu-latest

@@ -1,8 +1,9 @@
 #!/usr/bin/env python
 
 import polars as pl
+import glob
 
-pl.read_csv(source="data/downloads.csv") \
+pl.concat([pl.read_csv(source=file) for file in glob.glob("data/downloads/csv/*.csv")]) \
     .filter(
         pl.col("name") != "changelog.md",
         pl.col("name").str.contains("checksums.txt").not_(),

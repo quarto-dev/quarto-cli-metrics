@@ -236,21 +236,24 @@ Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
 (
     ggplot(
         data = pl.read_csv(source="data/downloads-tidy.csv")
-            .with_columns(pl.col("version").cast(pl.datatypes.Categorical))
+            .with_columns(
+                pl.concat_str([pl.col("major"), pl.col("minor")], separator=".").cast(pl.datatypes.Categorical).alias("version"),
+            )
+            .group_by(["version", "type", "date"])
+            .agg(pl.col("daily_count").sum().alias("daily_count"))
     ) +
     aes(x="date", y="daily_count", fill="version") +
     geom_area() +
     scale_x_date(
         date_breaks="3 months",
-        date_labels="%b\n%Y",
+        date_labels="%d-%b\n%Y",
         expand=(0, 0)
     ) +
     scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
     labs(
         x="Date",
         y="Downloads",
-        fill="Version",
-        caption="Download counts are the total number of downloads for each (pre-)release set at the published date.\nGitHub API does not provide download counts logs at a daily level."
+        fill="Version"
     ) +
     theme(
         legend_position="right",

@@ -3,7 +3,7 @@
 OWNER='quarto-dev'
 REPO='quarto-cli'
 
-OUTPUT_FILE="data/downloads.csv"
+OUTPUT_DIR="data/downloads"
 
 QUERY='
 query ($owner: String!, $repo: String!, $cursor: String) {
@@ -48,8 +48,13 @@ while true; do
   fi
 done
 
-if [ ! -f "${OUTPUT_FILE}" ]; then
-  echo "date,version,name,is_prerelease,download_count" > "${OUTPUT_FILE}"
-fi
+mkdir -p "${OUTPUT_DIR}/json"
+OUTPUT_JSON="${OUTPUT_DIR}/json/$(date "+%Y-%m-%d").json"
+echo "${RESULTS}" > "${OUTPUT_JSON}"
 
-echo "${RESULTS}" | jq -r '.[] | (now | strftime("%Y-%m-%d")) as $date| .tagName as $version | .isPrerelease as $isPrerelease | .releaseAssets.nodes[] | [$date, $version, .name, $isPrerelease, .downloadCount] | @csv' >> "${OUTPUT_FILE}"
+mkdir -p "${OUTPUT_DIR}/csv"
+OUTPUT_CSV="${OUTPUT_DIR}/csv/$(date "+%Y-%m-%d").csv"
+if [ ! -f "${OUTPUT_CSV}" ]; then
+  echo "date,version,name,is_prerelease,download_count" > "${OUTPUT_CSV}"
+fi
+echo "${RESULTS}" | jq -r '.[] | (now | strftime("%Y-%m-%d")) as $date| .tagName as $version | .isPrerelease as $isPrerelease | .releaseAssets.nodes[] | [$date, $version, .name, $isPrerelease, .downloadCount] | @csv' >> "${OUTPUT_CSV}"

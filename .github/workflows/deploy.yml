@@ -2,7 +2,7 @@ name: Deploy
 
 on:
   schedule:
-    - cron: '0 1 * * *'
+    - cron: '0 4 * * *'
   workflow_dispatch:
   release:
     types:
@@ -15,6 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    if: github.event_name == 'schedule'
     permissions:
       contents: write
       pull-requests: write
@@ -25,8 +26,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        shell: bash
+        run: pip install polars
+
       - name: Update data
-        if: github.event_name == 'schedule'
         shell: bash
         run: |
           mkdir -p ./data
@@ -34,9 +43,9 @@ jobs:
           ./assets/scripts/discussions.sh
           ./assets/scripts/releases.sh
           ./assets/scripts/downloads.sh
+          ./assets/scripts/tidy-downloads.py
 
       - name: Commit / Push / Pull Request / Merge
-        if: github.event_name == 'schedule'
         shell: bash
         run: |
           git config --local user.name github-actions[bot]
@@ -55,6 +64,7 @@ jobs:
 
   deploy:
     runs-on: ubuntu-latest
+    if: ${{ always() }}
     needs: update
     permissions:
       contents: read

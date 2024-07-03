@@ -63,17 +63,6 @@ def get_discussions_counts(df):
             + str(round(do_counts_df.select(["mean"]).item().total_seconds() / 86400, 2))
 
     return do_counts, time_replied
-
-def count_days(date):
-    num_days = (date.max() - date.min()).days
-    if num_days <= 7:
-        return "1 day"
-    elif 8 <= num_days <= 31:
-        return "1 week"
-    elif 32 <= num_days <= 366:
-        return "1 month"
-    else:
-        return "3 months"
 ```
 
 ```{python}

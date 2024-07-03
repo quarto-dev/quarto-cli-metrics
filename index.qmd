@@ -248,6 +248,7 @@ daily_downloads_df = pl.read_csv(source="data/downloads-tidy.csv") \
     .with_columns(
         pl.col("date").str.to_date("%Y-%m-%d"),
         pl.concat_str([pl.col("major"), pl.col("minor")], separator=".").cast(pl.datatypes.Categorical).alias("version"),
+        pl.col("type").cast(pl.Enum(["RELEASE", "PRE-RELEASE"]))
     ) \
     .group_by(["version", "type", "date"]) \
     .agg(pl.col("daily_count").sum().alias("daily_count"))

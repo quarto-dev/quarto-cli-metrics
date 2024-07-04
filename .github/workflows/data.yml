@@ -1,0 +1,59 @@
+name: Data
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: "data"
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ secrets.github_token }}
+      BRANCH: ci/update-data
+      COMMIT: "ci: automatic data update"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        shell: bash
+        run: pip install polars
+
+      - name: Update data
+        shell: bash
+        run: |
+          mkdir -p ./data
+          ./assets/scripts/issues.sh
+          ./assets/scripts/discussions.sh
+          ./assets/scripts/releases.sh
+          ./assets/scripts/downloads.sh
+          ./assets/scripts/tidy-downloads.py
+
+      - name: Commit / Push / Pull Request / Merge
+        shell: bash
+        run: |
+          git config --local user.name github-actions[bot]
+          git config --local user.email 41898282+github-actions[bot]@users.noreply.github.com
+          if git show-ref --quiet refs/heads/${{ env.BRANCH }}; then
+            echo "Branch ${{ env.BRANCH }} already exists."
+            git branch -D "${{ env.BRANCH }}"
+            git push origin --delete "${{ env.BRANCH }}"
+          fi
+          git checkout -b "${{ env.BRANCH }}"
+          git add data/* || echo "No changes to add"
+          git commit -m "${{ env.COMMIT }}" || echo "No changes to commit"
+          git push --force origin ${{ env.BRANCH }} || echo "No changes to push"
+          gh pr create --fill-first --base "main" --head "${{ env.BRANCH }}" --label "Type: CI/CD :robot:"
+          gh pr merge --auto --squash --delete-branch

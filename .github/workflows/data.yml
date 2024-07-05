@@ -39,7 +39,7 @@ jobs:
           ./assets/scripts/discussions.sh
           ./assets/scripts/releases.sh
           ./assets/scripts/downloads.sh
-          ./assets/scripts/tidy-downloads.py
+          ./assets/scripts/tidy_downloads.py
 
       - name: Commit / Push / Pull Request / Merge
         shell: bash

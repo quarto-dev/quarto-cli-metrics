@@ -24,11 +24,11 @@ pl.concat([pl.read_csv(source=file) for file in glob.glob("data/downloads/csv/*.
     .sort("date") \
     .group_by(["version", "type"]) \
     .agg(
-        pl.col("download_count").diff().alias("daily_count"),
+        pl.col("download_count").diff().fill_null(pl.col("download_count")).alias("daily_count"),
         pl.col("date")
     ) \
     .explode(["daily_count", "date"]) \
-    .filter(pl.col("daily_count").is_not_null()) \
+    .filter(pl.col("daily_count").is_not_null(), pl.col("date") > pl.lit("2024-06-30").str.to_date("%Y-%m-%d")) \
     .with_columns(
         pl.col("version").str.extract("([0-9]+).[0-9]+.[0-9]+").cast(pl.Int32).alias("major"),
         pl.col("version").str.extract("[0-9]+.([0-9]+).[0-9]+").cast(pl.Int32).alias("minor"),

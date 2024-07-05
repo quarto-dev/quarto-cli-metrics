@@ -1,7 +1,17 @@
 #!/usr/bin/env python
 
-import polars as pl
+"""
+This script performs data tidying on the downloaded files in the 'data/downloads/csv' directory.
+It first filters out certain rows to exclude GitHub release assets that are not relevant to the analysis and releases
+prior to the first stable release (v1.0.0).
+It then extracts the date, version, and type of each release asset.
+Next, it groups the data by date, version, and type, and aggregates the download count.
+It then sorts the data by date and version.
+Finally, it writes the tidied data to 'data/downloads-tidy.csv'.
+"""
+
 import glob
+import polars as pl
 
 pl.concat([pl.read_csv(source=file) for file in glob.glob("data/downloads/csv/*.csv")]) \
     .filter(
@@ -14,10 +24,10 @@ pl.concat([pl.read_csv(source=file) for file in glob.glob("data/downloads/csv/*.
         pl.col("name").str.extract("quarto-[0-9]+.[0-9]+.[0-9]+[-.]*(.*)").alias("assets"),
         pl.col("version").str.replace("v", "").alias("version"),
         pl.when(pl.col("is_prerelease"))
-            .then(pl.lit("pre-release"))
-            .otherwise(pl.lit("release"))
-            .str.to_uppercase()
-            .alias("type")
+          .then(pl.lit("pre-release"))
+          .otherwise(pl.lit("release"))
+          .str.to_uppercase()
+          .alias("type")
     ) \
     .group_by(["date", "version", "type"]) \
     .agg(pl.col("download_count").sum().alias("download_count")) \

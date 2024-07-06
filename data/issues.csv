@@ -1,10 +1,14 @@
 number,created,closed,state,label,milestone
+10237,2024-07-06t22:11:09z,null,open,bug,none
+10236,2024-07-06t21:58:30z,null,open,bug,none
+10236,2024-07-06t21:58:30z,null,open,docx,none
+10235,2024-07-06t21:46:29z,null,open,maintenance,none
 10233,2024-07-05t19:05:29z,null,open,bug,v1.6
 10233,2024-07-05t19:05:29z,null,open,yaml-validation,v1.6
 10233,2024-07-05t19:05:29z,null,open,triaged-to,v1.6
 10233,2024-07-05t19:05:29z,null,open,vscode,v1.6
-10232,2024-07-05t11:42:55z,null,open,knitr,none
-10232,2024-07-05t11:42:55z,null,open,support,none
+10232,2024-07-05t11:42:55z,2024-07-06t21:33:45z,closed,knitr,none
+10232,2024-07-05t11:42:55z,2024-07-06t21:33:45z,closed,support,none
 10228,2024-07-04t21:25:44z,2024-07-05t13:46:29z,closed,bug,none
 10228,2024-07-04t21:25:44z,2024-07-05t13:46:29z,closed,third-party,none
 10228,2024-07-04t21:25:44z,2024-07-05t13:46:29z,closed,tables,none

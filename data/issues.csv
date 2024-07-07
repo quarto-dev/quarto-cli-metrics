@@ -2,7 +2,7 @@ number,created,closed,state,label,milestone
 10237,2024-07-06t22:11:09z,null,open,bug,none
 10236,2024-07-06t21:58:30z,null,open,bug,none
 10236,2024-07-06t21:58:30z,null,open,docx,none
-10235,2024-07-06t21:46:29z,null,open,maintenance,none
+10235,2024-07-06t21:46:29z,null,open,maintenance,v1.6
 10233,2024-07-05t19:05:29z,null,open,bug,v1.6
 10233,2024-07-05t19:05:29z,null,open,yaml-validation,v1.6
 10233,2024-07-05t19:05:29z,null,open,triaged-to,v1.6

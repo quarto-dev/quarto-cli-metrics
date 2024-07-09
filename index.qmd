@@ -272,9 +272,10 @@ daily_downloads_df = pl.read_csv(source="data/downloads-tidy.csv") \
     scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
     expand_limits(y=0) +
     labs(
-        x="Date",
+        x="",
         y="Downloads",
-        fill="Version"
+        fill="Version",
+        colour="Version"
     ) +
     theme(
         legend_position="right",

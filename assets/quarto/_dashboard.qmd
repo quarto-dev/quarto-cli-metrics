@@ -162,10 +162,29 @@ counts_data = pl.concat([
                     how="cross"
                 )
                 .join(counts_data, on=["date", "state"], how="left")
-                .with_columns(pl.col("unique_count").fill_null(pl.lit(0)))
+                .with_columns(
+                    pl.col("unique_count").fill_null(pl.lit(0))
+                )
+                .with_columns(
+                    pl.when(pl.col("state") == "closed\nissue")
+                        .then(pl.col("unique_count") * -1)
+                        .otherwise(pl.col("unique_count"))
+                        .alias("unique_count")
+                )
         )
     ) +
     aes(x="date", y="unique_count") +
+    geom_area(mapping=aes(colour="state", fill="state")) +
+    # geom_line(mapping=aes(colour="state", fill="state"), size=1.5) +
+    # geom_point(mapping=aes(fill="state"), size=1.5, colour="#ffffff", show_legend=False) +
+    # geom_smooth(
+    #     mapping=aes(colour="state", fill="state"),
+    #     linetype="dashed",
+    #     size = 0.5,
+    #     se=False,
+    #     show_legend=False
+    # ) +
+    geom_hline(yintercept=0, colour="#ffffff") +
     geom_vline(
         data=releases_dates_df_period,
         mapping=aes(xintercept="created"),
@@ -180,26 +199,12 @@ counts_data = pl.concat([
         va="top",
         ha="left"
     ) +
-    geom_line(mapping=aes(colour="state", fill="state"), size=1.5) +
-    geom_point(mapping=aes(fill="state"), size=1.5, colour="#ffffff", show_legend=False) +
-    geom_smooth(
-        mapping=aes(colour="state", fill="state"),
-        linetype="dashed",
-        size = 0.5,
-        se=False,
-        show_legend=False
-    ) +
     scale_x_date(
         date_breaks=count_days(counts_data["date"]),
         date_labels=("%b\n%Y" if is_year else "%d %b\n%Y")
     ) +
     scale_y_continuous(
-        breaks=(
-            range(0, int(counts_data["unique_count"].max()) + 1, 25)
-            if is_year else range(0, int(counts_data["unique_count"].max()) + 1, 1)
-        ),
-        limits=[0, None],
-        expand=(0, 0, 0.05, 0)
+        labels=absolute
     ) +
     scale_colour_manual(
         labels=to_title_case,
@@ -211,7 +216,7 @@ counts_data = pl.concat([
         values=["#3fb618", "#9954bb", "#2780e3"],
         breaks=["open\nissue", "closed\nissue", "open\ndiscussion"]
     ) +
-    labs(x="", y="Count", colour="") +
+    labs(x="", y="Count", colour="", fill="") +
     theme(figure_size=(10, 5))
 )
 ```

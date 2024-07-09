@@ -1,4 +1,11 @@
 number,created,closed,state,label,milestone
+10259,2024-07-09t13:41:39z,2024-07-09t18:15:52z,closed,needs-repro,none
+10259,2024-07-09t13:41:39z,2024-07-09t18:15:52z,closed,support,none
+10258,2024-07-09t09:29:13z,null,open,bug,none
+10258,2024-07-09t09:29:13z,null,open,needs-repro,none
+10257,2024-07-09t07:09:20z,2024-07-09t14:58:01z,closed,support,none
+10256,2024-07-09t00:27:00z,null,open,bug,v1.6
+10256,2024-07-09t00:27:00z,null,open,tables,v1.6
 10251,2024-07-08t20:48:58z,null,open,bug,v1.6
 10251,2024-07-08t20:48:58z,null,open,websites,v1.6
 10249,2024-07-08t20:00:00z,null,open,epic,v1.6

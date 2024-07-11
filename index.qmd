@@ -35,9 +35,9 @@ def to_title_case(arr):
 
 def count_days(date):
     num_days = (date.max() - date.min()).days
-    if num_days <= 7:
+    if num_days <= 13:
         return "1 day"
-    elif 8 <= num_days <= 31:
+    elif 14 <= num_days <= 31:
         return "1 week"
     elif 32 <= num_days <= 366:
         return "1 month"

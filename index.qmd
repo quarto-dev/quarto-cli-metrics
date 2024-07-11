@@ -62,7 +62,25 @@ issues_df = pl \
     .read_csv(source="data/issues.csv") \
     .with_columns(
         pl.col("created").str.to_datetime("%Y-%m-%dt%H:%M:%Sz"),
-        pl.col("closed").str.to_datetime("%Y-%m-%dt%H:%M:%Sz", strict=False),
+        pl.col("closed").str.to_datetime("%Y-%m-%dt%H:%M:%Sz", strict=False)
+    ) \
+    .with_columns(
+        (pl.col("closed") - pl.col("created")).alias("date_diff")
+    )
+
+issues_df = issues_df \
+    .unpivot(
+        index=[col for col in issues_df.columns if col not in ["created", "closed"]],
+        on=["created", "closed"],
+        variable_name="type",
+        value_name="date"
+    ) \
+    .filter(pl.col("date").is_null().not_()) \
+    .with_columns(
+        pl.when(pl.col("type") == "created")
+            .then(pl.lit("opened"))
+            .otherwise(pl.lit("closed"))
+            .alias("state")
     )
 
 discussions_df = pl \
@@ -111,13 +129,13 @@ releases_dates_df = releases_df \
 ```{python}
 #| include: false
 is_year = False
-issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=7))
+issues_df_period = issues_df.filter(pl.col("date") >= now - datetime.timedelta(days=7))
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=7))
 releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= now - datetime.timedelta(days=7))
 
 issues_df_period_prev = issues_df.filter(
-    pl.col("created") >= issues_df_period["created"].min() - relativedelta(weeks=1),
-    pl.col("created") <= issues_df_period["created"].max() - relativedelta(weeks=1)
+    pl.col("date") >= issues_df_period["date"].min() - relativedelta(weeks=1),
+    pl.col("date") <= issues_df_period["date"].max() - relativedelta(weeks=1)
 )
 discussions_df_period_prev = discussions_df.filter(
     pl.col("createdAt") >= discussions_df_period["createdAt"].min() - relativedelta(weeks=1),
@@ -132,13 +150,13 @@ discussions_df_period_prev = discussions_df.filter(
 ```{python}
 #| include: false
 is_year = False
-issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=30))
+issues_df_period = issues_df.filter(pl.col("date") >= now - datetime.timedelta(days=30))
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=30))
 releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= now - datetime.timedelta(days=30))
 
 issues_df_period_prev = issues_df.filter(
-    pl.col("created") >= issues_df_period["created"].min() - relativedelta(months=1),
-    pl.col("created") <= issues_df_period["created"].max() - relativedelta(months=1)
+    pl.col("date") >= issues_df_period["date"].min() - relativedelta(months=1),
+    pl.col("date") <= issues_df_period["date"].max() - relativedelta(months=1)
 )
 discussions_df_period_prev = discussions_df.filter(
     pl.col("createdAt") >= discussions_df_period["createdAt"].min() - relativedelta(months=1),
@@ -153,13 +171,13 @@ discussions_df_period_prev = discussions_df.filter(
 ```{python}
 #| include: false
 is_year = True
-issues_df_period = issues_df.filter(pl.col("created") >= now - datetime.timedelta(days=365))
+issues_df_period = issues_df.filter(pl.col("date") >= now - datetime.timedelta(days=365))
 discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=365))
 releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= now - datetime.timedelta(days=365))
 
 issues_df_period_prev = issues_df.filter(
-    pl.col("created") >= issues_df_period["created"].min() - relativedelta(years=1),
-    pl.col("created") <= issues_df_period["created"].max() - relativedelta(years=1)
+    pl.col("date") >= issues_df_period["date"].min() - relativedelta(years=1),
+    pl.col("date") <= issues_df_period["date"].max() - relativedelta(years=1)
 )
 
 discussions_df_period_prev = discussions_df.filter(
@@ -323,7 +341,7 @@ daily_downloads_df = pl.read_csv(source="data/downloads-tidy.csv") \
     ggplot(
         data=issues_df
             .filter(
-                ((pl.col("milestone").is_in(["none", "future"])) & pl.col("state").is_in(["open"])) |
+                ((pl.col("milestone").is_in(["none", "future"])) & pl.col("state").is_in(["opened"])) |
                 (pl.col("milestone").str.starts_with("v"))
             )
             .filter(
@@ -345,7 +363,7 @@ daily_downloads_df = pl.read_csv(source="data/downloads-tidy.csv") \
     scale_fill_manual(
         labels=to_title_case,
         values=["#3fb618", "#9954bb"],
-        breaks=["open", "closed"]
+        breaks=["opened", "closed"]
     ) +
     labs(
         x="Milestones",
@@ -373,7 +391,7 @@ labels_to_exclude = [
 
 milestones_labels_df = issues_df \
     .filter(
-        (pl.col("milestone").is_in(["none", "future"])) & (pl.col("state").is_in(["open"]))
+        (pl.col("milestone").is_in(["none", "future"])) & (pl.col("state").is_in(["opened"]))
     ) \
     .group_by("number") \
     .agg(

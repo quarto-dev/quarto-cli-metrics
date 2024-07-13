@@ -1,4 +1,7 @@
 number,createdAt,closed,isAnswered,answerChosenAt,category,repliedAt
+10288,2024-07-13T18:27:05Z,false,null,null,Feature Requests,null
+10287,2024-07-13T17:39:27Z,false,false,null,Q&A,null
+10286,2024-07-13T14:28:13Z,false,false,null,Q&A,null
 10283,2024-07-12T17:46:49Z,false,true,2024-07-12T17:52:09Z,Q&A,2024-07-12T17:50:58Z
 10282,2024-07-12T16:30:10Z,false,null,null,Feature Requests,2024-07-12T16:44:03Z
 10260,2024-07-09T13:45:48Z,false,true,2024-07-12T00:12:45Z,Q&A,2024-07-11T20:58:18Z

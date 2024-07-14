@@ -1,5 +1,9 @@
 number,created,closed,state,label,milestone
+10292,2024-07-14t21:36:44z,null,open,bug,none
+10291,2024-07-14t12:34:32z,null,open,bug,none
+10291,2024-07-14t12:34:32z,null,open,latex,none
 10290,2024-07-13t20:34:30z,null,open,bug,none
+10290,2024-07-13t20:34:30z,null,open,needs-repro,none
 10289,2024-07-13t19:04:34z,null,open,bug,none
 10285,2024-07-12t20:40:25z,null,open,bug,none
 10284,2024-07-12t19:39:02z,null,open,bug,none
@@ -1720,7 +1724,6 @@ number,created,closed,state,label,milestone
 8517,2024-01-31t16:25:29z,null,open,bug,v1.6
 8517,2024-01-31t16:25:29z,null,open,listings,v1.6
 8515,2024-01-31t09:55:56z,null,open,enhancement,future
-8515,2024-01-31t09:55:56z,null,open,triaged-to,future
 8515,2024-01-31t09:55:56z,null,open,dashboards,future
 8515,2024-01-31t09:55:56z,null,open,themes,future
 8514,2024-01-31t02:41:32z,null,open,bug,v1.6
@@ -2493,7 +2496,6 @@ number,created,closed,state,label,milestone
 7658,2023-11-21t14:42:09z,null,open,revealjs,future
 7657,2023-11-21t14:34:35z,null,open,bug,v1.6
 7657,2023-11-21t14:34:35z,null,open,upstream,v1.6
-7657,2023-11-21t14:34:35z,null,open,triaged-to,v1.6
 7657,2023-11-21t14:34:35z,null,open,html,v1.6
 7656,2023-11-21t14:13:13z,null,open,bug,future
 7656,2023-11-21t14:13:13z,null,open,crossref,future

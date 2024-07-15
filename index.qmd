@@ -35,8 +35,10 @@ def to_title_case(arr):
 
 def count_days(date):
     num_days = (date.max() - date.min()).days
-    if num_days <= 13:
+    if num_days <= 7:
         return "1 day"
+    elif 7 <= num_days <= 13:
+        return "2 day"
     elif 14 <= num_days <= 31:
         return "1 week"
     elif 32 <= num_days <= 366:
@@ -58,7 +60,7 @@ theme_set(
 
 now = datetime.datetime.now()
 
-issues_df = pl \
+issues_wide_df = pl \
     .read_csv(source="data/issues.csv") \
     .with_columns(
         pl.col("created").str.to_datetime("%Y-%m-%dt%H:%M:%Sz"),
@@ -68,9 +70,9 @@ issues_df = pl \
         (pl.col("closed") - pl.col("created")).alias("date_diff")
     )
 
-issues_df = issues_df \
+issues_df = issues_wide_df \
     .unpivot(
-        index=[col for col in issues_df.columns if col not in ["created", "closed"]],
+        index=[col for col in issues_wide_df.columns if col not in ["created", "closed"]],
         on=["created", "closed"],
         variable_name="type",
         value_name="date"
@@ -339,14 +341,14 @@ daily_downloads_df = pl.read_csv(source="data/downloads-tidy.csv") \
 ```{python}
 (
     ggplot(
-        data=issues_df
+        data=issues_wide_df \
             .filter(
-                ((pl.col("milestone").is_in(["none", "future"])) & pl.col("state").is_in(["opened"])) |
+                ((pl.col("milestone").is_in(["none", "future"])) & pl.col("state").is_in(["open"])) |
                 (pl.col("milestone").str.starts_with("v"))
-            )
-            .filter(
-                pl.col("label").is_in(["bug", "enhancement"])
-            )
+            ) \
+            .filter(pl.col("label").is_in(["bug", "enhancement"])) \
+            .sort("state", descending=True) \
+            .with_columns(pl.col("state").cast(pl.datatypes.Categorical))
     ) +
     aes(x="milestone") +
     geom_bar(mapping=aes(fill="state"), position="stack") +
@@ -361,9 +363,9 @@ daily_downloads_df = pl.read_csv(source="data/downloads-tidy.csv") \
     ) +
     scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.06, 0)) +
     scale_fill_manual(
-        labels=to_title_case,
+        labels=["Opened", "Closed"],
         values=["#3fb618", "#9954bb"],
-        breaks=["opened", "closed"]
+        breaks=["open", "closed"]
     ) +
     labs(
         x="Milestones",
@@ -389,9 +391,9 @@ labels_to_exclude = [
     "upstream"
 ]
 
-milestones_labels_df = issues_df \
+milestones_labels_df = issues_wide_df \
     .filter(
-        (pl.col("milestone").is_in(["none", "future"])) & (pl.col("state").is_in(["opened"]))
+        (pl.col("milestone").is_in(["none", "future"])) & (pl.col("state").is_in(["open"]))
     ) \
     .group_by("number") \
     .agg(

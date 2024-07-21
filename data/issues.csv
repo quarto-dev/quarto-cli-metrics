@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone
+10344,2024-07-21t17:02:35z,null,open,bug,none
+10344,2024-07-21t17:02:35z,null,open,triaged-to,none
+10344,2024-07-21t17:02:35z,null,open,manuscript,none
+10344,2024-07-21t17:02:35z,null,open,embed,none
+10343,2024-07-21t16:07:28z,null,open,bug,none
+10343,2024-07-21t16:07:28z,null,open,needs-repro,none
 10342,2024-07-20t21:06:16z,2024-07-20t21:38:07z,closed,support,none
 10340,2024-07-19t21:34:34z,null,open,bug,v1.6
 10340,2024-07-19t21:34:34z,null,open,dashboards,v1.6

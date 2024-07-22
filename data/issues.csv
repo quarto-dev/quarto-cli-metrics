@@ -1,8 +1,11 @@
 number,created,closed,state,label,milestone
-10344,2024-07-21t17:02:35z,null,open,bug,none
-10344,2024-07-21t17:02:35z,null,open,triaged-to,none
-10344,2024-07-21t17:02:35z,null,open,manuscript,none
-10344,2024-07-21t17:02:35z,null,open,embed,none
+10353,2024-07-22t13:35:33z,null,open,bug,none
+10353,2024-07-22t13:35:33z,null,open,julia,none
+10347,2024-07-22t06:33:41z,null,open,bug,v1.6
+10347,2024-07-22t06:33:41z,null,open,jupyter,v1.6
+10344,2024-07-21t17:02:35z,null,open,bug,future
+10344,2024-07-21t17:02:35z,null,open,manuscript,future
+10344,2024-07-21t17:02:35z,null,open,embed,future
 10343,2024-07-21t16:07:28z,null,open,bug,none
 10343,2024-07-21t16:07:28z,null,open,needs-repro,none
 10342,2024-07-20t21:06:16z,2024-07-20t21:38:07z,closed,support,none
@@ -20,8 +23,8 @@ number,created,closed,state,label,milestone
 10336,2024-07-19t18:08:11z,null,open,dashboards,future
 10336,2024-07-19t18:08:11z,null,open,citations,future
 10336,2024-07-19t18:08:11z,null,open,bibliography,future
-10334,2024-07-19t17:33:24z,null,open,bug,v1.6
-10334,2024-07-19t17:33:24z,null,open,authors,v1.6
+10334,2024-07-19t17:33:24z,2024-07-22t14:40:15z,closed,bug,v1.6
+10334,2024-07-19t17:33:24z,2024-07-22t14:40:15z,closed,authors,v1.6
 10332,2024-07-19t17:11:11z,2024-07-19t17:58:38z,closed,maintenance,v1.6
 10328,2024-07-18t23:00:26z,2024-07-18t23:59:08z,closed,enhancement,v1.6
 10328,2024-07-18t23:00:26z,2024-07-18t23:59:08z,closed,crossref,v1.6
@@ -72,8 +75,8 @@ number,created,closed,state,label,milestone
 10292,2024-07-14t21:36:44z,null,open,shortcodes,v1.6
 10291,2024-07-14t12:34:32z,null,open,bug,v1.6
 10291,2024-07-14t12:34:32z,null,open,latex,v1.6
-10290,2024-07-13t20:34:30z,null,open,bug,none
-10290,2024-07-13t20:34:30z,null,open,needs-repro,none
+10290,2024-07-13t20:34:30z,2024-07-22t14:48:13z,closed,bug,none
+10290,2024-07-13t20:34:30z,2024-07-22t14:48:13z,closed,needs-repro,none
 10289,2024-07-13t19:04:34z,null,open,bug,none
 10289,2024-07-13t19:04:34z,null,open,enhancement,none
 10285,2024-07-12t20:40:25z,null,open,bug,v1.6

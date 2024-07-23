@@ -276,18 +276,26 @@ daily_downloads_df = pl.read_csv(source="data/downloads-tidy.csv") \
     .group_by(["version", "type", "date"]) \
     .agg(pl.col("daily_count").sum().alias("daily_count"))
 
+releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= daily_downloads_df['date'].min() - datetime.timedelta(days=7))
+
 (
     ggplot(data = daily_downloads_df) +
-    aes(x="date", y="daily_count", colour="version", fill="version") +
-    geom_area() +
-    # geom_line(size=1.5, show_legend=False) +
-    # geom_point(size=1.5, colour="#ffffff", show_legend=False) +
-    # geom_smooth(
-    #     linetype="dashed",
-    #     size = 0.5,
-    #     se=False,
-    #     show_legend=False
-    # ) +
+    aes(x="date", y="daily_count") +
+    geom_vline(
+        data=releases_dates_df_period,
+        mapping=aes(xintercept="created"),
+        linetype="dashed",
+        colour="#d55e00"
+    ) +
+    geom_text(
+        data=releases_dates_df_period,
+        mapping=aes(x="created", y=float("inf"), label="major_minor"),
+        size=8,
+        colour="#d55e00",
+        va="top",
+        ha="left"
+    ) +
+    geom_area(mapping=aes(colour="version", fill="version")) +
     scale_x_date(
         date_breaks=count_days(daily_downloads_df["date"]),
         date_labels="%d %b\n%Y"

@@ -167,16 +167,7 @@ counts_data = pl.concat([
         )
     ) +
     aes(x="date", y="unique_count") +
-    geom_area(mapping=aes(colour="state", fill="state")) +
-    # geom_line(mapping=aes(colour="state", fill="state"), size=1.5) +
-    # geom_point(mapping=aes(fill="state"), size=1.5, colour="#ffffff", show_legend=False) +
-    # geom_smooth(
-    #     mapping=aes(colour="state", fill="state"),
-    #     linetype="dashed",
-    #     size = 0.5,
-    #     se=False,
-    #     show_legend=False
-    # ) +
+    geom_area(mapping=aes(fill="state"), colour="#ffffff") +
     geom_hline(yintercept=0, colour="#ffffff") +
     geom_vline(
         data=releases_dates_df_period,

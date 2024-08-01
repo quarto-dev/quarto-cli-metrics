@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone
+10444,2024-08-01t18:41:51z,null,open,bug,none
+10442,2024-08-01t13:29:20z,null,open,enhancement,v1.6
+10441,2024-08-01t09:05:03z,null,open,bug,none
+10441,2024-08-01t09:05:03z,null,open,docx,none
 10438,2024-07-31t20:58:39z,null,open,bug,none
 10438,2024-07-31t20:58:39z,null,open,crossref,none
 10438,2024-07-31t20:58:39z,null,open,tables,none
@@ -49,9 +53,9 @@ number,created,closed,state,label,milestone
 10398,2024-07-27t00:40:59z,null,open,needs-repro,none
 10398,2024-07-27t00:40:59z,null,open,listings,none
 10396,2024-07-26t20:23:21z,2024-07-26t20:46:59z,closed,support,none
-10395,2024-07-26t19:42:53z,null,open,bug,hot-fix
-10395,2024-07-26t19:42:53z,null,open,backport,hot-fix
-10395,2024-07-26t19:42:53z,null,open,publishing,hot-fix
+10395,2024-07-26t19:42:53z,2024-08-01t13:16:14z,closed,bug,hot-fix
+10395,2024-07-26t19:42:53z,2024-08-01t13:16:14z,closed,backport,hot-fix
+10395,2024-07-26t19:42:53z,2024-08-01t13:16:14z,closed,publishing,hot-fix
 10392,2024-07-26t16:11:53z,null,open,bug,future
 10392,2024-07-26t16:11:53z,null,open,books,future
 10392,2024-07-26t16:11:53z,null,open,preview,future

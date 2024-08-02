@@ -1,5 +1,18 @@
 number,created,closed,state,label,milestone
+10455,2024-08-02t23:16:07z,null,open,bug,none
+10454,2024-08-02t21:59:15z,null,open,bug,none
+10453,2024-08-02t18:46:52z,null,open,bug,none
+10453,2024-08-02t18:46:52z,null,open,latex,none
+10452,2024-08-02t17:19:37z,null,open,bug,none
+10452,2024-08-02t17:19:37z,null,open,publishing,none
+10452,2024-08-02t17:19:37z,null,open,publishing-connect,none
+10451,2024-08-02t16:27:56z,null,open,bug,future
+10451,2024-08-02t16:27:56z,null,open,diagrams-mermaid,future
+10450,2024-08-02t16:05:06z,null,open,bug,none
+10447,2024-08-02t09:17:15z,null,open,bug,none
+10447,2024-08-02t09:17:15z,null,open,freeze,none
 10444,2024-08-01t18:41:51z,null,open,bug,none
+10444,2024-08-01t18:41:51z,null,open,revealjs,none
 10442,2024-08-01t13:29:20z,null,open,enhancement,v1.6
 10441,2024-08-01t09:05:03z,null,open,bug,none
 10441,2024-08-01t09:05:03z,null,open,docx,none
@@ -10,7 +23,6 @@ number,created,closed,state,label,milestone
 10438,2024-07-31t20:58:39z,null,open,regression,none
 10438,2024-07-31t20:58:39z,null,open,typst,none
 10437,2024-07-31t20:47:50z,null,open,bug,none
-10437,2024-07-31t20:47:50z,null,open,needs-repro,none
 10437,2024-07-31t20:47:50z,null,open,websites,none
 10436,2024-07-31t19:01:46z,null,open,bug,none
 10435,2024-07-31t17:50:59z,null,open,bug,none

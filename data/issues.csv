@@ -1,7 +1,13 @@
 number,created,closed,state,label,milestone
+10461,2024-08-04t18:43:37z,null,open,bug,none
+10461,2024-08-04t18:43:37z,null,open,publishing-quartopub,none
+10459,2024-08-04t13:00:42z,null,open,bug,none
 10456,2024-08-03t19:21:46z,2024-08-03t20:03:08z,closed,support,none
 10455,2024-08-02t23:16:07z,null,open,bug,none
+10455,2024-08-02t23:16:07z,null,open,revealjs,none
 10454,2024-08-02t21:59:15z,null,open,bug,none
+10454,2024-08-02t21:59:15z,null,open,revealjs,none
+10454,2024-08-02t21:59:15z,null,open,preview,none
 10453,2024-08-02t18:46:52z,null,open,bug,none
 10453,2024-08-02t18:46:52z,null,open,latex,none
 10452,2024-08-02t17:19:37z,null,open,bug,none
@@ -27,6 +33,7 @@ number,created,closed,state,label,milestone
 10438,2024-07-31t20:58:39z,null,open,typst,none
 10437,2024-07-31t20:47:50z,null,open,bug,none
 10437,2024-07-31t20:47:50z,null,open,websites,none
+10437,2024-07-31t20:47:50z,null,open,about-page,none
 10436,2024-07-31t19:01:46z,null,open,bug,none
 10435,2024-07-31t17:50:59z,null,open,bug,none
 10435,2024-07-31t17:50:59z,null,open,needs-repro,none
@@ -39,10 +46,15 @@ number,created,closed,state,label,milestone
 10426,2024-07-31t04:19:04z,null,open,bug,none
 10426,2024-07-31t04:19:04z,null,open,needs-repro,none
 10424,2024-07-30t22:57:55z,null,open,bug,none
+10424,2024-07-30t22:57:55z,null,open,upstream,none
+10424,2024-07-30t22:57:55z,null,open,typst,none
+10424,2024-07-30t22:57:55z,null,open,pandoc,none
 10424,2024-07-30t22:57:55z,null,open,math,none
 10423,2024-07-30t22:50:38z,null,open,enhancement,future
 10423,2024-07-30t22:50:38z,null,open,themes,future
 10420,2024-07-30t09:15:13z,null,open,bug,none
+10420,2024-07-30t09:15:13z,null,open,computations,none
+10420,2024-07-30t09:15:13z,null,open,html,none
 10419,2024-07-30t09:05:04z,null,open,enhancement,future
 10419,2024-07-30t09:05:04z,null,open,html,future
 10418,2024-07-30t09:03:11z,null,open,enhancement,future
@@ -65,7 +77,6 @@ number,created,closed,state,label,milestone
 10401,2024-07-27t19:43:36z,null,open,docx,none
 10401,2024-07-27t19:43:36z,null,open,triaged-to,none
 10398,2024-07-27t00:40:59z,null,open,bug,none
-10398,2024-07-27t00:40:59z,null,open,needs-repro,none
 10398,2024-07-27t00:40:59z,null,open,listings,none
 10396,2024-07-26t20:23:21z,2024-07-26t20:46:59z,closed,support,none
 10395,2024-07-26t19:42:53z,2024-08-01t13:16:14z,closed,bug,hot-fix

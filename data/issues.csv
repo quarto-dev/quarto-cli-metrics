@@ -1,4 +1,11 @@
 number,created,closed,state,label,milestone
+10490,2024-08-09t19:42:57z,null,open,bug,none
+10489,2024-08-09t17:56:34z,null,open,bug,none
+10489,2024-08-09t17:56:34z,null,open,needs-repro,none
+10488,2024-08-09t16:13:33z,null,open,bug,none
+10488,2024-08-09t16:13:33z,null,open,upstream,none
+10485,2024-08-09t13:36:15z,null,open,documentation,v1.6
+10484,2024-08-09t11:34:00z,null,open,enhancement,none
 10481,2024-08-08t20:38:32z,null,open,bug,none
 10481,2024-08-08t20:38:32z,null,open,needs-repro,none
 10480,2024-08-08t08:13:04z,null,open,bug,none
@@ -15,8 +22,8 @@ number,created,closed,state,label,milestone
 10465,2024-08-05t14:26:49z,null,open,rstudio,none
 10464,2024-08-05t12:16:59z,null,open,bug,none
 10463,2024-08-05t05:40:58z,null,open,bug,none
-10461,2024-08-04t18:43:37z,2024-08-05t18:40:45z,closed,bug,v1.6
-10461,2024-08-04t18:43:37z,2024-08-05t18:40:45z,closed,publishing-quartopub,v1.6
+10461,2024-08-04t18:43:37z,2024-08-09t14:06:20z,closed,bug,v1.6
+10461,2024-08-04t18:43:37z,2024-08-09t14:06:20z,closed,publishing-quartopub,v1.6
 10459,2024-08-04t13:00:42z,null,open,bug,none
 10456,2024-08-03t19:21:46z,2024-08-03t20:03:08z,closed,support,none
 10455,2024-08-02t23:16:07z,null,open,bug,none

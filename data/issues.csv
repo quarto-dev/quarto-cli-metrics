@@ -1,7 +1,9 @@
 number,created,closed,state,label,milestone
-10490,2024-08-09t19:42:57z,null,open,bug,none
+10490,2024-08-09t19:42:57z,2024-08-10t20:25:09z,closed,duplicate,none
 10489,2024-08-09t17:56:34z,null,open,bug,none
 10489,2024-08-09t17:56:34z,null,open,needs-repro,none
+10489,2024-08-09t17:56:34z,null,open,windows,none
+10489,2024-08-09t17:56:34z,null,open,julia,none
 10488,2024-08-09t16:13:33z,null,open,bug,none
 10488,2024-08-09t16:13:33z,null,open,upstream,none
 10485,2024-08-09t13:36:15z,null,open,documentation,v1.6

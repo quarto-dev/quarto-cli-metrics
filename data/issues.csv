@@ -24,9 +24,10 @@ number,created,closed,state,label,milestone
 10465,2024-08-05t14:26:49z,null,open,rstudio,none
 10464,2024-08-05t12:16:59z,null,open,bug,none
 10463,2024-08-05t05:40:58z,null,open,bug,none
+10463,2024-08-05t05:40:58z,null,open,projects,none
 10461,2024-08-04t18:43:37z,2024-08-09t14:06:20z,closed,bug,v1.6
 10461,2024-08-04t18:43:37z,2024-08-09t14:06:20z,closed,publishing-quartopub,v1.6
-10459,2024-08-04t13:00:42z,null,open,bug,none
+10459,2024-08-04t13:00:42z,2024-08-11t18:23:04z,closed,bug,none
 10456,2024-08-03t19:21:46z,2024-08-03t20:03:08z,closed,support,none
 10455,2024-08-02t23:16:07z,null,open,bug,none
 10455,2024-08-02t23:16:07z,null,open,revealjs,none

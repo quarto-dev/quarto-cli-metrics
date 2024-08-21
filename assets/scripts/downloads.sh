@@ -57,4 +57,4 @@ OUTPUT_CSV="${OUTPUT_DIR}/csv/$(date "+%Y-%m-%d").csv"
 if [ ! -f "${OUTPUT_CSV}" ]; then
   echo "date,version,name,is_prerelease,download_count" > "${OUTPUT_CSV}"
 fi
-echo "${RESULTS}" | jq -r '.[] | (now | strftime("%Y-%m-%d")) as $date| .tagName as $version | .isPrerelease as $isPrerelease | .releaseAssets.nodes[] | [$date, $version, .name, $isPrerelease, .downloadCount] | @csv' >> "${OUTPUT_CSV}"
+echo "${RESULTS}" | jq -r '.[] | (now | strftime("%Y-%m-%d")) as $date| .tagName as $version | .isPrerelease as $isPrerelease | .releaseAssets.nodes[] | [$date, $version, .name, $isPrerelease, .downloadCount] | @csv' > "${OUTPUT_CSV}"

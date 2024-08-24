@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone
+10600,2024-08-24t11:56:08z,null,open,enhancement,none
+10600,2024-08-24t11:56:08z,null,open,code-annotation,none
 10595,2024-08-23t01:26:12z,2024-08-23t03:06:37z,closed,support,none
 10594,2024-08-22t21:23:24z,null,open,bug,none
 10594,2024-08-22t21:23:24z,null,open,needs-repro,none
@@ -116,9 +118,9 @@ number,created,closed,state,label,milestone
 10465,2024-08-05t14:26:49z,2024-08-15t16:26:36z,closed,documentation,none
 10465,2024-08-05t14:26:49z,2024-08-15t16:26:36z,closed,rstudio,none
 10528,2024-08-05t14:16:12z,2024-08-15t16:27:13z,closed,none,none
-10464,2024-08-05t12:16:59z,null,open,bug,v1.6
-10464,2024-08-05t12:16:59z,null,open,puppeteer,v1.6
-10464,2024-08-05t12:16:59z,null,open,chromium,v1.6
+10464,2024-08-05t12:16:59z,2024-08-24t16:06:51z,closed,bug,v1.6
+10464,2024-08-05t12:16:59z,2024-08-24t16:06:51z,closed,puppeteer,v1.6
+10464,2024-08-05t12:16:59z,2024-08-24t16:06:51z,closed,chromium,v1.6
 10463,2024-08-05t05:40:58z,null,open,enhancement,none
 10463,2024-08-05t05:40:58z,null,open,projects,none
 10461,2024-08-04t18:43:37z,2024-08-09t14:06:20z,closed,bug,v1.6
@@ -186,6 +188,7 @@ number,created,closed,state,label,milestone
 10419,2024-07-30t09:05:04z,null,open,html,future
 10418,2024-07-30t09:03:11z,null,open,enhancement,future
 10418,2024-07-30t09:03:11z,null,open,html,future
+10601,2024-07-30t07:29:27z,null,open,websites,none
 10415,2024-07-29t21:03:04z,null,open,enhancement,none
 10415,2024-07-29t21:03:04z,null,open,yaml-validation,none
 10415,2024-07-29t21:03:04z,null,open,lint,none

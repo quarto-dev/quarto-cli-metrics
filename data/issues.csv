@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone
+10671,2024-08-31t16:56:19z,null,open,bug,none
+10666,2024-08-31t00:02:54z,null,open,bug,v1.6
+10666,2024-08-31t00:02:54z,null,open,crossref,v1.6
+10666,2024-08-31t00:02:54z,null,open,publishing-confluence,v1.6
+10665,2024-08-30t23:52:23z,null,open,bug,future
+10665,2024-08-30t23:52:23z,null,open,publishing-confluence,future
 10664,2024-08-30t21:33:31z,null,open,bug,none
 10662,2024-08-30t18:37:51z,null,open,needs-repro,none
 10661,2024-08-30t17:12:45z,null,open,bug,v1.6

@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone
+10749,2024-09-08t18:39:32z,null,open,bug,none
+10748,2024-09-08t16:49:34z,null,open,documentation,none
 10744,2024-09-07t15:52:57z,null,open,bug,none
 10741,2024-09-06t17:01:04z,null,open,bug,none
 10740,2024-09-06t16:51:20z,null,open,bug,none
@@ -203,7 +205,6 @@ number,created,closed,state,label,milestone
 10530,2024-08-15t19:17:29z,null,open,enhancement,v1.6
 10522,2024-08-15t11:27:31z,null,open,bug,none
 10520,2024-08-15t09:03:37z,null,open,bug,none
-10520,2024-08-15t09:03:37z,null,open,needs-repro,none
 10520,2024-08-15t09:03:37z,null,open,latex,none
 10520,2024-08-15t09:03:37z,null,open,embed,none
 10519,2024-08-15t07:06:31z,2024-08-15t10:07:47z,closed,support,none

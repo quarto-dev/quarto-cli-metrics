@@ -1,7 +1,15 @@
 number,created,closed,state,label,milestone
+10773,2024-09-11t17:41:27z,null,open,epic,none
+10772,2024-09-11t17:29:50z,null,open,documentation,v1.6
+10771,2024-09-11t16:42:43z,null,open,bug,none
+10771,2024-09-11t16:42:43z,null,open,needs-repro,none
+10771,2024-09-11t16:42:43z,null,open,windows,none
+10771,2024-09-11t16:42:43z,null,open,installers,none
+10771,2024-09-11t16:42:43z,null,open,triaged-to,none
+10769,2024-09-11t02:46:30z,2024-09-11t02:55:17z,closed,support,none
 10764,2024-09-10t16:01:47z,2024-09-10t17:05:50z,closed,support,none
-10761,2024-09-10t15:53:17z,null,open,enhancement,v1.6
-10761,2024-09-10t15:53:17z,null,open,html,v1.6
+10761,2024-09-10t15:53:17z,2024-09-11t12:27:34z,closed,enhancement,v1.6
+10761,2024-09-10t15:53:17z,2024-09-11t12:27:34z,closed,html,v1.6
 10759,2024-09-10t05:35:42z,null,open,bug,future
 10759,2024-09-10t05:35:42z,null,open,upstream,future
 10759,2024-09-10t05:35:42z,null,open,latex,future

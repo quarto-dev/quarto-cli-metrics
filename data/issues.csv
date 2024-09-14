@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone
+10802,2024-09-14t13:14:52z,null,open,documentation,none
 10798,2024-09-13t19:46:05z,null,open,bug,future
 10798,2024-09-13t19:46:05z,null,open,latex,future
 10798,2024-09-13t19:46:05z,null,open,code-blocks,future
@@ -132,6 +133,7 @@ number,created,closed,state,label,milestone
 10664,2024-08-30t21:33:31z,null,open,books,none
 10664,2024-08-30t21:33:31z,null,open,bibliography,none
 10662,2024-08-30t18:37:51z,null,open,needs-repro,none
+10662,2024-08-30t18:37:51z,null,open,stale,none
 10661,2024-08-30t17:12:45z,null,open,bug,v1.6
 10658,2024-08-30t15:19:30z,2024-08-30t17:10:56z,closed,support,none
 10656,2024-08-30t13:51:25z,null,open,enhancement,future
@@ -158,6 +160,7 @@ number,created,closed,state,label,milestone
 10643,2024-08-29t14:41:17z,2024-08-29t16:07:18z,closed,support,none
 10645,2024-08-29t13:46:27z,null,open,needs-repro,none
 10645,2024-08-29t13:46:27z,null,open,crossref,none
+10645,2024-08-29t13:46:27z,null,open,stale,none
 10636,2024-08-29t00:51:15z,null,open,bug,future
 10636,2024-08-29t00:51:15z,null,open,websites,future
 10636,2024-08-29t00:51:15z,null,open,linux,future

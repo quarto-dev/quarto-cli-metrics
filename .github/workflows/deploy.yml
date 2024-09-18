@@ -1,8 +1,10 @@
 name: Deploy
 
 on:
-  schedule:
-    - cron: '0 1 * * *'
+  workflow_run:
+    workflows: [Data]
+    types:
+      - completed
   workflow_dispatch:
   release:
     types:

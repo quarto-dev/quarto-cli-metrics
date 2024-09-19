@@ -1,4 +1,9 @@
 number,created,closed,state,label,milestone
+10837,2024-09-18t20:06:48z,null,open,bug,none
+10837,2024-09-18t20:06:48z,null,open,needs-repro,none
+10837,2024-09-18t20:06:48z,null,open,julia,none
+10834,2024-09-18t06:26:14z,2024-09-18t09:18:59z,closed,support,none
+10832,2024-09-18t05:02:29z,2024-09-18t05:57:33z,closed,support,none
 10831,2024-09-18t01:20:28z,2024-09-18t01:29:02z,closed,support,none
 10830,2024-09-18t00:33:08z,null,open,documentation,future
 10830,2024-09-18t00:33:08z,null,open,maintenance,future
@@ -33,6 +38,7 @@ number,created,closed,state,label,milestone
 10802,2024-09-14t13:14:52z,null,open,documentation,none
 10798,2024-09-13t19:46:05z,null,open,bug,future
 10798,2024-09-13t19:46:05z,null,open,latex,future
+10798,2024-09-13t19:46:05z,null,open,needs-design,future
 10798,2024-09-13t19:46:05z,null,open,code-blocks,future
 10791,2024-09-13t09:54:52z,2024-09-13t10:08:26z,closed,support,none
 10790,2024-09-13t01:35:10z,null,open,documentation,v1.6
@@ -48,9 +54,10 @@ number,created,closed,state,label,milestone
 10784,2024-09-12t16:59:45z,null,open,yaml-validation,future
 10783,2024-09-12t16:40:08z,2024-09-12t17:00:04z,closed,support,none
 10782,2024-09-12t16:29:45z,2024-09-12t20:28:37z,closed,support,none
-10781,2024-09-12t14:33:01z,null,open,bug,none
-10781,2024-09-12t14:33:01z,null,open,needs-repro,none
-10781,2024-09-12t14:33:01z,null,open,windows,none
+10781,2024-09-12t14:33:01z,2024-09-18t18:38:36z,closed,bug,none
+10781,2024-09-12t14:33:01z,2024-09-18t18:38:36z,closed,wontfix,none
+10781,2024-09-12t14:33:01z,2024-09-18t18:38:36z,closed,needs-repro,none
+10781,2024-09-12t14:33:01z,2024-09-18t18:38:36z,closed,windows,none
 10780,2024-09-12t09:15:46z,null,open,documentation,none
 10773,2024-09-11t17:41:27z,null,open,epic,none
 10772,2024-09-11t17:29:50z,2024-09-13t17:18:16z,closed,documentation,v1.6

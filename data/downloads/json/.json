@@ -7,51 +7,51 @@
       "nodes": [
         {
           "name": "quarto-1.6.10.tar.gz",
-          "downloadCount": 1198
+          "downloadCount": 1678
         },
         {
           "name": "quarto-1.6.10-linux-arm64.tar.gz",
-          "downloadCount": 1197
+          "downloadCount": 1677
         },
         {
           "name": "quarto-1.6.10-linux-arm64.deb",
-          "downloadCount": 1205
+          "downloadCount": 1688
         },
         {
           "name": "quarto-1.6.10-linux-rhel7-amd64.tar.gz",
-          "downloadCount": 1196
+          "downloadCount": 1676
         },
         {
           "name": "quarto-1.6.10-linux-amd64.deb",
-          "downloadCount": 1526
+          "downloadCount": 2152
         },
         {
           "name": "quarto-1.6.10-linux-amd64.tar.gz",
-          "downloadCount": 1211
+          "downloadCount": 1695
         },
         {
           "name": "quarto-1.6.10-win.zip",
-          "downloadCount": 1214
+          "downloadCount": 1701
         },
         {
           "name": "quarto-1.6.10-macos.pkg",
-          "downloadCount": 1233
+          "downloadCount": 1727
         },
         {
           "name": "quarto-1.6.10-checksums.txt",
-          "downloadCount": 1215
+          "downloadCount": 1701
         },
         {
           "name": "quarto-1.6.10-macos.tar.gz",
-          "downloadCount": 1199
+          "downloadCount": 1679
         },
         {
           "name": "changelog.md",
-          "downloadCount": 1210
+          "downloadCount": 1694
         },
         {
           "name": "quarto-1.6.10-win.msi",
-          "downloadCount": 1226
+          "downloadCount": 1713
         }
       ]
     }
@@ -80,7 +80,7 @@
         },
         {
           "name": "quarto-1.6.9-linux-amd64.tar.gz",
-          "downloadCount": 7845
+          "downloadCount": 7848
         },
         {
           "name": "quarto-1.6.9-macos.tar.gz",
@@ -108,7 +108,7 @@
         },
         {
           "name": "quarto-1.6.9-linux-amd64.deb",
-          "downloadCount": 9225
+          "downloadCount": 9229
         }
       ]
     }
@@ -121,51 +121,51 @@
       "nodes": [
         {
           "name": "quarto-1.5.57-linux-arm64.tar.gz",
-          "downloadCount": 9444
+          "downloadCount": 9959
         },
         {
           "name": "quarto-1.5.57-linux-rhel7-amd64.tar.gz",
-          "downloadCount": 8959
+          "downloadCount": 9445
         },
         {
           "name": "quarto-1.5.57-win.msi",
-          "downloadCount": 17043
+          "downloadCount": 17982
         },
         {
           "name": "quarto-1.5.57-linux-amd64.tar.gz",
-          "downloadCount": 11517
+          "downloadCount": 12148
         },
         {
           "name": "quarto-1.5.57.tar.gz",
-          "downloadCount": 8903
+          "downloadCount": 9385
         },
         {
           "name": "quarto-1.5.57-linux-amd64.deb",
-          "downloadCount": 96879
+          "downloadCount": 102310
         },
         {
           "name": "quarto-1.5.57-macos.pkg",
-          "downloadCount": 17371
+          "downloadCount": 18281
         },
         {
           "name": "quarto-1.5.57-linux-arm64.deb",
-          "downloadCount": 9308
+          "downloadCount": 9815
         },
         {
           "name": "quarto-1.5.57-win.zip",
-          "downloadCount": 11441
+          "downloadCount": 12069
         },
         {
           "name": "quarto-1.5.57-checksums.txt",
-          "downloadCount": 8987
+          "downloadCount": 9470
         },
         {
           "name": "quarto-1.5.57-macos.tar.gz",
-          "downloadCount": 8965
+          "downloadCount": 9449
         },
         {
           "name": "changelog.md",
-          "downloadCount": 8964
+          "downloadCount": 9452
         }
       ]
     }
@@ -178,7 +178,7 @@
       "nodes": [
         {
           "name": "quarto-1.6.8-linux-amd64.tar.gz",
-          "downloadCount": 706
+          "downloadCount": 707
         },
         {
           "name": "changelog.md",
@@ -210,7 +210,7 @@
         },
         {
           "name": "quarto-1.6.8-linux-amd64.deb",
-          "downloadCount": 899
+          "downloadCount": 901
         },
         {
           "name": "quarto-1.6.8-linux-arm64.deb",
@@ -239,7 +239,7 @@
         },
         {
           "name": "quarto-1.6.7-linux-rhel7-amd64.tar.gz",
-          "downloadCount": 141
+          "downloadCount": 142
         },
         {
           "name": "quarto-1.6.7-linux-amd64.tar.gz",
@@ -406,11 +406,11 @@
       "nodes": [
         {
           "name": "quarto-1.5.56-linux-arm64.deb",
-          "downloadCount": 12133
+          "downloadCount": 12134
         },
         {
           "name": "quarto-1.5.56-linux-amd64.tar.gz",
-          "downloadCount": 16786
+          "downloadCount": 16813
         },
         {
           "name": "quarto-1.5.56-linux-rhel7-amd64.tar.gz",
@@ -418,15 +418,15 @@
         },
         {
           "name": "quarto-1.5.56-win.zip",
-          "downloadCount": 15050
+          "downloadCount": 15051
         },
         {
           "name": "quarto-1.5.56-macos.pkg",
-          "downloadCount": 20541
+          "downloadCount": 20545
         },
         {
           "name": "quarto-1.5.56-linux-amd64.deb",
-          "downloadCount": 132405
+          "downloadCount": 132453
         },
         {
           "name": "quarto-1.5.56-macos.tar.gz",
@@ -450,7 +450,7 @@
         },
         {
           "name": "quarto-1.5.56-win.msi",
-          "downloadCount": 18691
+          "downloadCount": 18693
         }
       ]
     }
@@ -503,7 +503,7 @@
         },
         {
           "name": "quarto-1.6.4-linux-amd64.tar.gz",
-          "downloadCount": 11222
+          "downloadCount": 11223
         },
         {
           "name": "quarto-1.6.4-win.zip",
@@ -589,7 +589,7 @@
         },
         {
           "name": "quarto-1.5.55-linux-amd64.tar.gz",
-          "downloadCount": 23784
+          "downloadCount": 24004
         },
         {
           "name": "quarto-1.5.55-linux-arm64.deb",
@@ -605,19 +605,19 @@
         },
         {
           "name": "quarto-1.5.55-macos.tar.gz",
-          "downloadCount": 5825
+          "downloadCount": 5827
         },
         {
           "name": "quarto-1.5.55-win.zip",
-          "downloadCount": 6816
+          "downloadCount": 6818
         },
         {
           "name": "quarto-1.5.55-linux-amd64.deb",
-          "downloadCount": 59749
+          "downloadCount": 59775
         },
         {
           "name": "quarto-1.5.55-win.msi",
-          "downloadCount": 9701
+          "downloadCount": 9705
         },
         {
           "name": "quarto-1.5.55.tar.gz",
@@ -695,11 +695,11 @@
         },
         {
           "name": "quarto-1.5.54-linux-amd64.deb",
-          "downloadCount": 42588
+          "downloadCount": 42602
         },
         {
           "name": "quarto-1.5.54-linux-amd64.tar.gz",
-          "downloadCount": 6831
+          "downloadCount": 6836
         },
         {
           "name": "quarto-1.5.54-linux-arm64.tar.gz",
@@ -711,7 +711,7 @@
         },
         {
           "name": "quarto-1.5.54-win.msi",
-          "downloadCount": 6638
+          "downloadCount": 6640
         },
         {
           "name": "changelog.md",
@@ -764,7 +764,7 @@
         },
         {
           "name": "quarto-1.6.1-linux-amd64.deb",
-          "downloadCount": 6352
+          "downloadCount": 6360
         },
         {
           "name": "quarto-1.6.1-linux-arm64.deb",
@@ -809,11 +809,11 @@
         },
         {
           "name": "quarto-1.5.53-linux-amd64.tar.gz",
-          "downloadCount": 2826
+          "downloadCount": 2827
         },
         {
           "name": "quarto-1.5.53-win.msi",
-          "downloadCount": 4397
+          "downloadCount": 4399
         },
         {
           "name": "quarto-1.5.53.tar.gz",
@@ -837,7 +837,7 @@
         },
         {
           "name": "quarto-1.5.53-macos.pkg",
-          "downloadCount": 4632
+          "downloadCount": 4633
         },
         {
           "name": "changelog.md",
@@ -919,11 +919,11 @@
       "nodes": [
         {
           "name": "quarto-1.5.52-linux-amd64.tar.gz",
-          "downloadCount": 7297
+          "downloadCount": 7310
         },
         {
           "name": "quarto-1.5.52-win.msi",
-          "downloadCount": 2873
+          "downloadCount": 2875
         },
         {
           "name": "quarto-1.5.52.tar.gz",
@@ -959,7 +959,7 @@
         },
         {
           "name": "quarto-1.5.52-macos.pkg",
-          "downloadCount": 3078
+          "downloadCount": 3090
         },
         {
           "name": "changelog.md",
@@ -1090,11 +1090,11 @@
       "nodes": [
         {
           "name": "quarto-1.4.557-linux-amd64.deb",
-          "downloadCount": 17221
+          "downloadCount": 17225
         },
         {
           "name": "quarto-1.4.557-linux-amd64.tar.gz",
-          "downloadCount": 4520
+          "downloadCount": 4547
         },
         {
           "name": "quarto-1.4.557-win.zip",
@@ -1110,7 +1110,7 @@
         },
         {
           "name": "quarto-1.4.557-win.msi",
-          "downloadCount": 2213
+          "downloadCount": 2215
         },
         {
           "name": "quarto-1.4.557.tar.gz",
@@ -1277,7 +1277,7 @@
         },
         {
           "name": "quarto-1.4.556-win.msi",
-          "downloadCount": 778
+          "downloadCount": 780
         },
         {
           "name": "quarto-1.4.556-linux-arm64.tar.gz",
@@ -1322,7 +1322,7 @@
         },
         {
           "name": "quarto-1.5.47-linux-amd64.deb",
-          "downloadCount": 3165
+          "downloadCount": 3169
         },
         {
           "name": "quarto-1.5.47-win.zip",
@@ -1436,7 +1436,7 @@
         },
         {
           "name": "quarto-1.5.45-linux-amd64.deb",
-          "downloadCount": 7076
+          "downloadCount": 7089
         },
         {
           "name": "quarto-1.5.45-macos.tar.gz",
@@ -1452,7 +1452,7 @@
         },
         {
           "name": "quarto-1.5.45-linux-amd64.tar.gz",
-          "downloadCount": 4220
+          "downloadCount": 4223
         },
         {
           "name": "quarto-1.5.45-linux-rhel7-amd64.tar.gz",
@@ -1554,7 +1554,7 @@
         },
         {
           "name": "quarto-1.5.43-linux-amd64.tar.gz",
-          "downloadCount": 2879
+          "downloadCount": 2881
         },
         {
           "name": "quarto-1.5.43-linux-arm64.deb",
@@ -1729,7 +1729,7 @@
         },
         {
           "name": "quarto-1.4.555-linux-amd64.tar.gz",
-          "downloadCount": 12669
+          "downloadCount": 12681
         },
         {
           "name": "quarto-1.4.555-win.zip",
@@ -1745,7 +1745,7 @@
         },
         {
           "name": "quarto-1.4.555-win.msi",
-          "downloadCount": 11764
+          "downloadCount": 11766
         },
         {
           "name": "quarto-1.4.555-linux-amd64.deb",
@@ -1790,7 +1790,7 @@
         },
         {
           "name": "quarto-1.5.40-linux-amd64.deb",
-          "downloadCount": 3233
+          "downloadCount": 3240
         },
         {
           "name": "quarto-1.5.40-linux-arm64.tar.gz",
@@ -2197,7 +2197,7 @@
         },
         {
           "name": "quarto-1.5.33-linux-amd64.deb",
-          "downloadCount": 1931
+          "downloadCount": 1934
         },
         {
           "name": "quarto-1.5.33-win.msi",
@@ -2291,7 +2291,7 @@
         },
         {
           "name": "quarto-1.4.554-linux-arm64.deb",
-          "downloadCount": 12228
+          "downloadCount": 12265
         },
         {
           "name": "quarto-1.4.554-macos.pkg",
@@ -2307,7 +2307,7 @@
         },
         {
           "name": "quarto-1.4.554-linux-amd64.deb",
-          "downloadCount": 129755
+          "downloadCount": 129772
         },
         {
           "name": "quarto-1.4.554-win.zip",
@@ -2315,7 +2315,7 @@
         },
         {
           "name": "quarto-1.4.554-linux-amd64.tar.gz",
-          "downloadCount": 12595
+          "downloadCount": 12604
         },
         {
           "name": "changelog.md",
@@ -2323,7 +2323,7 @@
         },
         {
           "name": "quarto-1.4.554-win.msi",
-          "downloadCount": 17561
+          "downloadCount": 17563
         },
         {
           "name": "quarto-1.4.554-macos.tar.gz",
@@ -2348,7 +2348,7 @@
         },
         {
           "name": "quarto-1.5.31-linux-amd64.deb",
-          "downloadCount": 3798
+          "downloadCount": 3808
         },
         {
           "name": "quarto-1.5.31-linux-amd64.tar.gz",
@@ -2421,7 +2421,7 @@
         },
         {
           "name": "quarto-1.5.30-linux-amd64.deb",
-          "downloadCount": 1720
+          "downloadCount": 1731
         },
         {
           "name": "quarto-1.5.30-win.msi",
@@ -2519,7 +2519,7 @@
         },
         {
           "name": "quarto-1.4.553-linux-amd64.deb",
-          "downloadCount": 119603
+          "downloadCount": 119709
         },
         {
           "name": "quarto-1.4.553-macos.pkg",
@@ -2539,7 +2539,7 @@
         },
         {
           "name": "quarto-1.4.553-linux-amd64.tar.gz",
-          "downloadCount": 19543
+          "downloadCount": 19553
         },
         {
           "name": "quarto-1.4.553-win.zip",
@@ -2547,15 +2547,15 @@
         },
         {
           "name": "changelog.md",
-          "downloadCount": 5102
+          "downloadCount": 5105
         },
         {
           "name": "quarto-1.4.553-win.msi",
-          "downloadCount": 13213
+          "downloadCount": 13215
         },
         {
           "name": "quarto-1.4.553-checksums.txt",
-          "downloadCount": 5074
+          "downloadCount": 5075
         },
         {
           "name": "quarto-1.4.553-macos.tar.gz",
@@ -2576,7 +2576,7 @@
         },
         {
           "name": "quarto-1.5.28-linux-amd64.deb",
-          "downloadCount": 2364
+          "downloadCount": 2365
         },
         {
           "name": "quarto-1.5.28-linux-arm64.tar.gz",
@@ -2629,7 +2629,7 @@
       "nodes": [
         {
           "name": "quarto-1.4.552-linux-amd64.deb",
-          "downloadCount": 33390
+          "downloadCount": 33392
         },
         {
           "name": "quarto-1.4.552-win.zip",
@@ -2649,7 +2649,7 @@
         },
         {
           "name": "quarto-1.4.552-win.msi",
-          "downloadCount": 4107
+          "downloadCount": 4109
         },
         {
           "name": "quarto-1.4.552-linux-rhel7-amd64.tar.gz",
@@ -2914,11 +2914,11 @@
         },
         {
           "name": "quarto-1.4.551-linux-amd64.deb",
-          "downloadCount": 131558
+          "downloadCount": 131607
         },
         {
           "name": "quarto-1.4.551-linux-amd64.tar.gz",
-          "downloadCount": 5932
+          "downloadCount": 5933
         },
         {
           "name": "changelog.md",
@@ -2930,7 +2930,7 @@
         },
         {
           "name": "quarto-1.4.551-win.msi",
-          "downloadCount": 10177
+          "downloadCount": 10179
         },
         {
           "name": "quarto-1.4.551.tar.gz",
@@ -2967,15 +2967,15 @@
       "nodes": [
         {
           "name": "quarto-1.5.23-linux-amd64.tar.gz",
-          "downloadCount": 8606
+          "downloadCount": 8610
         },
         {
           "name": "quarto-1.5.23-linux-amd64.deb",
-          "downloadCount": 9829
+          "downloadCount": 9871
         },
         {
           "name": "quarto-1.5.23-linux-arm64.tar.gz",
-          "downloadCount": 836
+          "downloadCount": 837
         },
         {
           "name": "quarto-1.5.23-macos.pkg",
@@ -2995,7 +2995,7 @@
         },
         {
           "name": "quarto-1.5.23-linux-arm64.deb",
-          "downloadCount": 1598
+          "downloadCount": 1600
         },
         {
           "name": "quarto-1.5.23-checksums.txt",
@@ -3480,7 +3480,7 @@
         },
         {
           "name": "quarto-1.4.550-linux-amd64.tar.gz",
-          "downloadCount": 5922
+          "downloadCount": 5925
         },
         {
           "name": "quarto-1.4.550-win.zip",
@@ -3488,7 +3488,7 @@
         },
         {
           "name": "quarto-1.4.550-linux-arm64.deb",
-          "downloadCount": 2460
+          "downloadCount": 2463
         },
         {
           "name": "quarto-1.4.550-linux-rhel7-amd64.tar.gz",
@@ -3500,15 +3500,15 @@
         },
         {
           "name": "quarto-1.4.550-linux-amd64.deb",
-          "downloadCount": 146935
+          "downloadCount": 146945
         },
         {
           "name": "quarto-1.4.550-linux-arm64.tar.gz",
-          "downloadCount": 2334
+          "downloadCount": 2335
         },
         {
           "name": "quarto-1.4.550-win.msi",
-          "downloadCount": 7871
+          "downloadCount": 7873
         },
         {
           "name": "quarto-1.4.550-checksums.txt",
@@ -3634,7 +3634,7 @@
         },
         {
           "name": "quarto-1.5.13-linux-amd64.deb",
-          "downloadCount": 352
+          "downloadCount": 353
         }
       ]
     }
@@ -3822,7 +3822,7 @@
         },
         {
           "name": "quarto-1.5.9-linux-amd64.deb",
-          "downloadCount": 1640
+          "downloadCount": 1645
         },
         {
           "name": "quarto-1.5.9-win.zip",
@@ -3830,7 +3830,7 @@
         },
         {
           "name": "quarto-1.5.9-linux-amd64.tar.gz",
-          "downloadCount": 683
+          "downloadCount": 685
         },
         {
           "name": "quarto-1.5.9-linux-arm64.tar.gz",
@@ -4172,7 +4172,7 @@
         },
         {
           "name": "quarto-1.5.3-win.msi",
-          "downloadCount": 100
+          "downloadCount": 101
         },
         {
           "name": "quarto-1.5.3-linux-arm64.deb",
@@ -4392,7 +4392,7 @@
         },
         {
           "name": "quarto-1.4.549-linux-amd64.tar.gz",
-          "downloadCount": 53864
+          "downloadCount": 53885
         },
         {
           "name": "quarto-1.4.549-linux-arm64.tar.gz",
@@ -4400,15 +4400,15 @@
         },
         {
           "name": "quarto-1.4.549-macos.pkg",
-          "downloadCount": 9187
+          "downloadCount": 9188
         },
         {
           "name": "quarto-1.4.549-win.msi",
-          "downloadCount": 9034
+          "downloadCount": 9036
         },
         {
           "name": "quarto-1.4.549-win.zip",
-          "downloadCount": 3821
+          "downloadCount": 3822
         },
         {
           "name": "quarto-1.4.549.tar.gz",
@@ -4420,7 +4420,7 @@
         },
         {
           "name": "quarto-1.4.549-linux-amd64.deb",
-          "downloadCount": 171382
+          "downloadCount": 171451
         },
         {
           "name": "quarto-1.4.549-linux-arm64.deb",
@@ -4534,7 +4534,7 @@
         },
         {
           "name": "quarto-1.4.547-linux-amd64.deb",
-          "downloadCount": 968
+          "downloadCount": 969
         },
         {
           "name": "changelog.md",
@@ -4567,7 +4567,7 @@
         },
         {
           "name": "quarto-1.4.546-linux-amd64.tar.gz",
-          "downloadCount": 770
+          "downloadCount": 774
         },
         {
           "name": "quarto-1.4.546-linux-arm64.tar.gz",
@@ -4697,7 +4697,7 @@
         },
         {
           "name": "quarto-1.4.544-linux-amd64.deb",
-          "downloadCount": 570
+          "downloadCount": 571
         },
         {
           "name": "quarto-1.4.544-linux-rhel7-amd64.tar.gz",
@@ -5332,7 +5332,7 @@
         },
         {
           "name": "quarto-1.4.533-linux-amd64.deb",
-          "downloadCount": 3882
+          "downloadCount": 3887
         },
         {
           "name": "quarto-1.4.533-checksums.txt",
@@ -6350,7 +6350,7 @@
         },
         {
           "name": "quarto-1.4.515-linux-amd64.deb",
-          "downloadCount": 2331
+          "downloadCount": 2337
         },
         {
           "name": "quarto-1.4.515-linux-arm64.tar.gz",
@@ -7372,7 +7372,7 @@
         },
         {
           "name": "quarto-1.4.489-linux-amd64.deb",
-          "downloadCount": 2402
+          "downloadCount": 2403
         },
         {
           "name": "changelog.md",
@@ -8353,7 +8353,7 @@
         },
         {
           "name": "quarto-1.4.463-linux-amd64.tar.gz",
-          "downloadCount": 1048
+          "downloadCount": 1049
         },
         {
           "name": "quarto-1.4.463-win.msi",
@@ -10108,7 +10108,7 @@
         },
         {
           "name": "quarto-1.4.398-linux-amd64.tar.gz",
-          "downloadCount": 1291
+          "downloadCount": 1292
         },
         {
           "name": "quarto-1.4.398-checksums.txt",
@@ -11044,7 +11044,7 @@
         },
         {
           "name": "quarto-1.4.358-linux-amd64.deb",
-          "downloadCount": 1448
+          "downloadCount": 1449
         }
       ]
     }
@@ -12429,7 +12429,7 @@
         },
         {
           "name": "quarto-1.3.450-linux-amd64.tar.gz",
-          "downloadCount": 75542
+          "downloadCount": 75600
         },
         {
           "name": "quarto-1.3.450-linux-arm64.tar.gz",
@@ -12441,7 +12441,7 @@
         },
         {
           "name": "quarto-1.3.450-linux-amd64.deb",
-          "downloadCount": 442703
+          "downloadCount": 442720
         },
         {
           "name": "quarto-1.3.450-linux-arm64.deb",
@@ -12449,7 +12449,7 @@
         },
         {
           "name": "quarto-1.3.450-win.msi",
-          "downloadCount": 48529
+          "downloadCount": 48531
         },
         {
           "name": "quarto-1.3.450-win.zip",
@@ -15507,7 +15507,7 @@
         },
         {
           "name": "quarto-1.3.433-linux-amd64.deb",
-          "downloadCount": 63682
+          "downloadCount": 63708
         },
         {
           "name": "quarto-1.3.433-linux-arm64.deb",
@@ -15515,7 +15515,7 @@
         },
         {
           "name": "quarto-1.3.433-win.msi",
-          "downloadCount": 10357
+          "downloadCount": 10359
         },
         {
           "name": "quarto-1.3.433-win.zip",
@@ -15686,7 +15686,7 @@
         },
         {
           "name": "quarto-1.3.427-win.msi",
-          "downloadCount": 1126
+          "downloadCount": 1128
         },
         {
           "name": "quarto-1.3.427-win.zip",
@@ -16134,7 +16134,7 @@
         },
         {
           "name": "quarto-1.4.146-linux-amd64.deb",
-          "downloadCount": 3299
+          "downloadCount": 3304
         },
         {
           "name": "quarto-1.4.146-linux-arm64.deb",
@@ -17445,7 +17445,7 @@
         },
         {
           "name": "quarto-1.3.361-linux-amd64.deb",
-          "downloadCount": 41614
+          "downloadCount": 41633
         },
         {
           "name": "quarto-1.3.361-linux-arm64.deb",
@@ -17453,7 +17453,7 @@
         },
         {
           "name": "quarto-1.3.361-win.msi",
-          "downloadCount": 8211
+          "downloadCount": 8213
         },
         {
           "name": "quarto-1.3.361-win.zip",
@@ -17624,7 +17624,7 @@
         },
         {
           "name": "quarto-1.3.357-win.msi",
-          "downloadCount": 450
+          "downloadCount": 452
         },
         {
           "name": "quarto-1.3.357-win.zip",
@@ -17681,7 +17681,7 @@
         },
         {
           "name": "quarto-1.3.354-win.msi",
-          "downloadCount": 423
+          "downloadCount": 425
         },
         {
           "name": "quarto-1.3.354-win.zip",
@@ -19172,7 +19172,7 @@
         },
         {
           "name": "quarto-1.4.43-linux-amd64.deb",
-          "downloadCount": 762
+          "downloadCount": 763
         },
         {
           "name": "quarto-1.4.43-linux-arm64.deb",
@@ -19237,7 +19237,7 @@
         },
         {
           "name": "quarto-1.3.353-win.msi",
-          "downloadCount": 4609
+          "downloadCount": 4611
         },
         {
           "name": "quarto-1.3.353-win.zip",
@@ -20410,7 +20410,7 @@
         },
         {
           "name": "quarto-1.3.340-linux-amd64.tar.gz",
-          "downloadCount": 10953
+          "downloadCount": 10958
         },
         {
           "name": "quarto-1.3.340-linux-arm64.tar.gz",
@@ -20422,7 +20422,7 @@
         },
         {
           "name": "quarto-1.3.340-linux-amd64.deb",
-          "downloadCount": 33970
+          "downloadCount": 33973
         },
         {
           "name": "quarto-1.3.340-linux-arm64.deb",
@@ -20430,7 +20430,7 @@
         },
         {
           "name": "quarto-1.3.340-win.msi",
-          "downloadCount": 5739
+          "downloadCount": 5741
         },
         {
           "name": "quarto-1.3.340-win.zip",
@@ -21220,7 +21220,7 @@
         },
         {
           "name": "quarto-1.3.302-linux-amd64.deb",
-          "downloadCount": 702
+          "downloadCount": 703
         },
         {
           "name": "quarto-1.3.302-linux-arm64.deb",
@@ -21676,7 +21676,7 @@
         },
         {
           "name": "quarto-1.2.475-win.msi",
-          "downloadCount": 4947
+          "downloadCount": 4949
         },
         {
           "name": "quarto-1.2.475-win.zip",
@@ -25509,7 +25509,7 @@
         },
         {
           "name": "quarto-1.2.335-linux-amd64.deb",
-          "downloadCount": 48827
+          "downloadCount": 48829
         },
         {
           "name": "quarto-1.2.335-win.msi",
@@ -26726,7 +26726,7 @@
         },
         {
           "name": "quarto-1.2.313-linux-amd64.tar.gz",
-          "downloadCount": 3256
+          "downloadCount": 3257
         },
         {
           "name": "quarto-1.2.313-linux-rhel7-amd64.tar.gz",
@@ -26734,7 +26734,7 @@
         },
         {
           "name": "quarto-1.2.313-linux-amd64.deb",
-          "downloadCount": 22874
+          "downloadCount": 22882
         },
         {
           "name": "quarto-1.2.313-win.msi",
@@ -28098,11 +28098,11 @@
         },
         {
           "name": "quarto-1.2.269-linux-amd64.deb",
-          "downloadCount": 34666
+          "downloadCount": 34668
         },
         {
           "name": "quarto-1.2.269-win.msi",
-          "downloadCount": 9976
+          "downloadCount": 9978
         },
         {
           "name": "quarto-1.2.269-win.zip",
@@ -28188,7 +28188,7 @@
         },
         {
           "name": "quarto-1.2.262-linux-amd64.tar.gz",
-          "downloadCount": 4965
+          "downloadCount": 4966
         },
         {
           "name": "quarto-1.2.262-linux-rhel7-amd64.tar.gz",
@@ -28196,7 +28196,7 @@
         },
         {
           "name": "quarto-1.2.262-linux-amd64.deb",
-          "downloadCount": 2066
+          "downloadCount": 2067
         },
         {
           "name": "quarto-1.2.262-win.msi",
@@ -28629,7 +28629,7 @@
         },
         {
           "name": "quarto-1.2.242-linux-amd64.tar.gz",
-          "downloadCount": 346
+          "downloadCount": 347
         },
         {
           "name": "quarto-1.2.242-linux-rhel7-amd64.tar.gz",
@@ -32279,7 +32279,7 @@
         },
         {
           "name": "quarto-1.1.251-linux-amd64.deb",
-          "downloadCount": 37558
+          "downloadCount": 37564
         },
         {
           "name": "quarto-1.1.251-linux-rhel7-amd64.tar.gz",
@@ -32287,7 +32287,7 @@
         },
         {
           "name": "quarto-1.1.251-win.msi",
-          "downloadCount": 12304
+          "downloadCount": 12306
         },
         {
           "name": "quarto-1.1.251-win.zip",
@@ -34496,7 +34496,7 @@
         },
         {
           "name": "quarto-1.1.189-linux-amd64.deb",
-          "downloadCount": 9912
+          "downloadCount": 9913
         },
         {
           "name": "quarto-1.1.189-linux-rhel7-amd64.tar.gz",
@@ -34504,7 +34504,7 @@
         },
         {
           "name": "quarto-1.1.189-win.msi",
-          "downloadCount": 4180
+          "downloadCount": 4182
         },
         {
           "name": "quarto-1.1.189-win.zip",
@@ -34917,7 +34917,7 @@
         },
         {
           "name": "quarto-1.1.165-win.msi",
-          "downloadCount": 1638
+          "downloadCount": 1640
         },
         {
           "name": "quarto-1.1.165-win.zip",
@@ -35007,7 +35007,7 @@
         },
         {
           "name": "quarto-1.1.149-win.msi",
-          "downloadCount": 1740
+          "downloadCount": 1742
         },
         {
           "name": "quarto-1.1.149-win.zip",
@@ -37212,7 +37212,7 @@
         },
         {
           "name": "quarto-1.0.38-win.msi",
-          "downloadCount": 8905
+          "downloadCount": 8907
         },
         {
           "name": "quarto-1.0.38-win.zip",
@@ -37360,7 +37360,7 @@
         },
         {
           "name": "quarto-1.0.37-win.msi",
-          "downloadCount": 5339
+          "downloadCount": 5341
         },
         {
           "name": "quarto-1.0.37-win.zip",
@@ -37397,7 +37397,7 @@
         },
         {
           "name": "quarto-1.0.36-win.msi",
-          "downloadCount": 1647
+          "downloadCount": 1649
         },
         {
           "name": "quarto-1.0.36-win.zip",
@@ -37471,7 +37471,7 @@
         },
         {
           "name": "quarto-1.0.35-win.msi",
-          "downloadCount": 1530
+          "downloadCount": 1532
         },
         {
           "name": "quarto-1.0.35-win.zip",

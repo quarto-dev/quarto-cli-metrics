@@ -59,6 +59,8 @@ if [ "${next_date_epoch}" -gt "${current_date_epoch}" ]; then
   exit 0
 fi
 
+next_date=$(date "+%Y-%m-%d")
+
 mkdir -p "${OUTPUT_DIR}/json"
 OUTPUT_JSON="${OUTPUT_DIR}/json/${next_date}.json"
 echo "${RESULTS}" > "${OUTPUT_JSON}"

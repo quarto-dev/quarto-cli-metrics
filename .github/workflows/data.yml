@@ -39,6 +39,10 @@ jobs:
           ./assets/scripts/discussions.sh
           ./assets/scripts/releases.sh
           ./assets/scripts/downloads.sh
+
+      - name: Tidy downloads data
+        shell: bash
+        run: |
           ./assets/scripts/tidy_downloads.py
 
       - name: Commit / Push / Pull Request / Merge

@@ -63,7 +63,11 @@ next_date=$(date -d "yesterday" "+%Y-%m-%d")
 
 mkdir -p "${OUTPUT_DIR}/json"
 OUTPUT_JSON="${OUTPUT_DIR}/json/${next_date}.json"
-echo "${RESULTS}" > "${OUTPUT_JSON}"
+if [ ! -f "${OUTPUT_JSON}" ]; then
+  echo "${RESULTS}" > "${OUTPUT_JSON}"
+else
+  echo "JSON already exists."
+fi
 
 mkdir -p "${OUTPUT_DIR}/csv"
 OUTPUT_CSV="${OUTPUT_DIR}/csv/${next_date}.csv"

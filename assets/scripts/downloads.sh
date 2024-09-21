@@ -48,17 +48,6 @@ while true; do
   fi
 done
 
-last_json_file=$(ls -t "${OUTPUT_DIR}/json/"*.json | head -n 1)
-last_date=$(basename "$last_json_file" .json)
-next_date=$(date -j -f "%Y-%m-%d" -v+1d "${last_date}" "+%Y-%m-%d")
-next_date_epoch=$(date -j -f "%Y-%m-%d" "${next_date}" "+%s")
-current_date_epoch=$(date -j -f "%Y-%m-%d" "$(date "+%Y-%m-%d")" "+%s")
-
-if [ "${next_date_epoch}" -gt "${current_date_epoch}" ]; then
-  echo "Today's data already exists."
-  exit 0
-fi
-
 next_date=$(date -d "yesterday" "+%Y-%m-%d")
 
 mkdir -p "${OUTPUT_DIR}/json"
@@ -77,5 +66,3 @@ if [ ! -f "${OUTPUT_CSV}" ]; then
 else
   echo "CSV already exists."
 fi
-
-exit 0

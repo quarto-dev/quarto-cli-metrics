@@ -48,21 +48,22 @@ while true; do
   fi
 done
 
-next_date=$(date -d "yesterday" "+%Y-%m-%d")
-
 mkdir -p "${OUTPUT_DIR}/json"
-OUTPUT_JSON="${OUTPUT_DIR}/json/${next_date}.json"
-if [ ! -f "${OUTPUT_JSON}" ]; then
-  echo "${RESULTS}" > "${OUTPUT_JSON}"
-else
-  echo "JSON already exists."
-fi
 
-mkdir -p "${OUTPUT_DIR}/csv"
-OUTPUT_CSV="${OUTPUT_DIR}/csv/${next_date}.csv"
-if [ ! -f "${OUTPUT_CSV}" ]; then
-  echo "date,version,name,is_prerelease,download_count" > "${OUTPUT_CSV}"
-  echo "${RESULTS}" | jq --arg date "${next_date}" -r '.[] | $date as $date | .tagName as $version | .isPrerelease as $isPrerelease | .releaseAssets.nodes[] | [$date, $version, .name, $isPrerelease, .downloadCount] | @csv' >> "${OUTPUT_CSV}"
+last_json_file=$(ls -t "${OUTPUT_DIR}/json/"*.json | head -n 1)
+last_date=$(basename "${last_json_file}" .json)
+next_date=$(date -d "${last_date} +1 day" "+%Y-%m-%d")
+current_date=$(date "+%Y-%m-%d")
+next_date_epoch=$(date -d "${next_date}" "+%s")
+current_date_epoch=$(date -d "${current_date}" "+%s")
+
+if [ "${next_date_epoch}" -gt "${current_date_epoch}" ]; then
+  echo "Today's data already exists."
 else
-  echo "CSV already exists."
+  OUTPUT_JSON="${OUTPUT_DIR}/json/${next_date}.json"
+  if [ ! -f "${OUTPUT_JSON}" ]; then
+    echo "${RESULTS}" > "${OUTPUT_JSON}"
+  else
+    echo "JSON already exists."
+  fi
 fi

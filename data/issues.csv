@@ -1,6 +1,10 @@
 number,created,closed,state,label,milestone
-10858,2024-09-22t04:04:15z,null,open,bug,none
-10856,2024-09-21t16:24:28z,null,open,bug,none
+10864,2024-09-23t18:03:38z,null,open,enhancement,v1.6
+10864,2024-09-23t18:03:38z,null,open,accessibility,v1.6
+10863,2024-09-23t17:39:25z,2024-09-23t17:47:46z,closed,bug,none
+10858,2024-09-22t04:04:15z,2024-09-23t22:19:17z,closed,bug,v1.6
+10858,2024-09-22t04:04:15z,2024-09-23t22:19:17z,closed,crossref,v1.6
+10856,2024-09-21t16:24:28z,2024-09-23t18:33:32z,closed,wontfix,none
 10850,2024-09-20t17:27:03z,null,open,documentation,v1.6
 10846,2024-09-20t10:28:55z,null,open,bug,none
 10845,2024-09-20t09:47:20z,2024-09-20t15:03:22z,closed,none,none
@@ -35,7 +39,6 @@ number,created,closed,state,label,milestone
 10812,2024-09-16t14:05:29z,null,open,enhancement,future
 10812,2024-09-16t14:05:29z,null,open,revealjs,future
 10809,2024-09-16t10:34:32z,null,open,deno,v1.6
-10809,2024-09-16t10:34:32z,null,open,triaged-to,v1.6
 10808,2024-09-16t09:47:18z,null,open,bug,future
 10808,2024-09-16t09:47:18z,null,open,plotly,future
 10807,2024-09-16t09:33:42z,null,open,enhancement,future
@@ -46,6 +49,8 @@ number,created,closed,state,label,milestone
 10816,2024-09-14t20:42:05z,null,open,enhancement,v1.6
 10816,2024-09-14t20:42:05z,null,open,lua,v1.6
 10802,2024-09-14t13:14:52z,2024-09-19t10:15:15z,closed,documentation,none
+10861,2024-09-13t22:23:07z,null,open,enhancement,future
+10861,2024-09-13t22:23:07z,null,open,revealjs,future
 10798,2024-09-13t19:46:05z,null,open,bug,future
 10798,2024-09-13t19:46:05z,null,open,latex,future
 10798,2024-09-13t19:46:05z,null,open,needs-design,future
@@ -122,9 +127,9 @@ number,created,closed,state,label,milestone
 10720,2024-09-04t23:11:08z,2024-09-06t15:03:22z,closed,bug,hot-fix
 10720,2024-09-04t23:11:08z,2024-09-06t15:03:22z,closed,regression,hot-fix
 10720,2024-09-04t23:11:08z,2024-09-06t15:03:22z,closed,listings,hot-fix
-10717,2024-09-04t20:57:45z,null,open,bug,none
-10717,2024-09-04t20:57:45z,null,open,third-party,none
-10717,2024-09-04t20:57:45z,null,open,extensions,none
+10717,2024-09-04t20:57:45z,2024-09-23t08:38:43z,closed,bug,none
+10717,2024-09-04t20:57:45z,2024-09-23t08:38:43z,closed,third-party,none
+10717,2024-09-04t20:57:45z,2024-09-23t08:38:43z,closed,extensions,none
 10715,2024-09-04t18:10:33z,null,open,bug,none
 10715,2024-09-04t18:10:33z,null,open,latex,none
 10714,2024-09-04t18:09:15z,null,open,bug,hot-fix

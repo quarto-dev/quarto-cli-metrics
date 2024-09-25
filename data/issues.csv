@@ -1,6 +1,7 @@
 number,created,closed,state,label,milestone
-10872,2024-09-24t16:08:23z,null,open,bug,none
-10870,2024-09-24t06:08:26z,null,open,bug,v1.6
+10878,2024-09-25t00:00:02z,null,open,deno,future
+10872,2024-09-24t16:08:23z,2024-09-24t16:23:37z,closed,support,none
+10870,2024-09-24t06:08:26z,2024-09-24t19:29:22z,closed,bug,v1.6
 10864,2024-09-23t18:03:38z,null,open,enhancement,v1.6
 10864,2024-09-23t18:03:38z,null,open,accessibility,v1.6
 10863,2024-09-23t17:39:25z,2024-09-23t17:47:46z,closed,bug,none

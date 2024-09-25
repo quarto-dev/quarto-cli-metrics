@@ -78,5 +78,5 @@ downloads_df \
     ) \
     .vstack(new_rows) \
     .drop(["days_between"]) \
-    .sort("major", "minor", "patch", "date") \
+    .sort("date", "major", "minor", "patch") \
     .write_csv("data/downloads-tidy.csv")

@@ -1,4 +1,12 @@
 number,created,closed,state,label,milestone
+10891,2024-09-25t22:54:01z,null,open,bug,v1.6
+10891,2024-09-25t22:54:01z,null,open,jupyter,v1.6
+10889,2024-09-25t20:16:44z,null,open,enhancement,v1.6
+10889,2024-09-25t20:16:44z,null,open,yaml-validation,v1.6
+10887,2024-09-25t15:46:57z,null,open,enhancement,v1.6
+10887,2024-09-25t15:46:57z,null,open,triaged-to,v1.6
+10887,2024-09-25t15:46:57z,null,open,math,v1.6
+10883,2024-09-25t14:20:15z,null,open,bug,none
 10878,2024-09-25t00:00:02z,null,open,deno,future
 10872,2024-09-24t16:08:23z,2024-09-24t16:23:37z,closed,support,none
 10870,2024-09-24t06:08:26z,2024-09-24t19:29:22z,closed,bug,v1.6
@@ -26,7 +34,7 @@ number,created,closed,state,label,milestone
 10830,2024-09-18t00:33:08z,null,open,maintenance,future
 10828,2024-09-17t23:00:42z,null,open,bug,v1.6
 10828,2024-09-17t23:00:42z,null,open,project-scripts,v1.6
-10821,2024-09-17t12:44:35z,null,open,bug,v1.6
+10821,2024-09-17t12:44:35z,2024-09-25t20:43:39z,closed,bug,v1.6
 10819,2024-09-17t09:33:26z,null,open,bug,v1.6
 10819,2024-09-17t09:33:26z,null,open,html,v1.6
 10819,2024-09-17t09:33:26z,null,open,themes,v1.6

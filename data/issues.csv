@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone
+10909,2024-09-27t19:23:37z,null,open,bug,none
+10909,2024-09-27t19:23:37z,null,open,needs-repro,none
+10907,2024-09-27t15:18:28z,null,open,documentation,v1.6
+10904,2024-09-27t09:47:59z,null,open,needs-discussion,v1.6
+10904,2024-09-27t09:47:59z,null,open,tables,v1.6
+10903,2024-09-27t08:42:13z,null,open,needs-repro,none
 10899,2024-09-26t23:13:26z,null,open,bug,v1.6
 10899,2024-09-26t23:13:26z,null,open,article-layout,v1.6
 10898,2024-09-26t22:27:17z,2024-09-26t23:16:24z,closed,bug,none
@@ -6,8 +12,8 @@ number,created,closed,state,label,milestone
 10894,2024-09-26t12:33:00z,2024-09-26t21:51:15z,closed,crossref,v1.6
 10894,2024-09-26t12:33:00z,2024-09-26t21:51:15z,closed,callouts,v1.6
 10892,2024-09-26t06:27:43z,2024-09-26t16:39:05z,closed,support,none
-10891,2024-09-25t22:54:01z,null,open,bug,v1.6
-10891,2024-09-25t22:54:01z,null,open,jupyter,v1.6
+10891,2024-09-25t22:54:01z,2024-09-27t21:50:51z,closed,bug,v1.6
+10891,2024-09-25t22:54:01z,2024-09-27t21:50:51z,closed,jupyter,v1.6
 10889,2024-09-25t20:16:44z,null,open,enhancement,v1.6
 10889,2024-09-25t20:16:44z,null,open,yaml-validation,v1.6
 10887,2024-09-25t15:46:57z,2024-09-26t16:25:50z,closed,enhancement,v1.6
@@ -78,9 +84,10 @@ number,created,closed,state,label,milestone
 10788,2024-09-12t22:00:12z,2024-09-12t22:15:39z,closed,bug,none
 10788,2024-09-12t22:00:12z,2024-09-12t22:15:39z,closed,vscode,none
 10787,2024-09-12t21:44:30z,2024-09-13t00:57:54z,closed,duplicate,none
-10786,2024-09-12t18:48:08z,null,open,bug,none
-10786,2024-09-12t18:48:08z,null,open,needs-repro,none
-10786,2024-09-12t18:48:08z,null,open,latex,none
+10786,2024-09-12t18:48:08z,2024-09-27t02:52:23z,closed,bug,none
+10786,2024-09-12t18:48:08z,2024-09-27t02:52:23z,closed,needs-repro,none
+10786,2024-09-12t18:48:08z,2024-09-27t02:52:23z,closed,latex,none
+10786,2024-09-12t18:48:08z,2024-09-27t02:52:23z,closed,stale,none
 10784,2024-09-12t16:59:45z,null,open,bug,future
 10784,2024-09-12t16:59:45z,null,open,documentation,future
 10784,2024-09-12t16:59:45z,null,open,yaml-validation,future

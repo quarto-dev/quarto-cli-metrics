@@ -1,4 +1,9 @@
 number,createdAt,closed,isAnswered,answerChosenAt,category,repliedAt
+10924,2024-09-29T18:49:06Z,false,true,2024-09-29T22:43:37Z,Q&A,2024-09-29T21:58:55Z
+10922,2024-09-29T20:41:34Z,false,false,null,Q&A,2024-09-29T21:33:10Z
+10908,2024-09-27T17:50:01Z,false,false,null,Q&A,2024-09-27T17:57:16Z
+10918,2024-09-29T11:57:39Z,false,false,null,Q&A,null
+10917,2024-09-29T11:45:06Z,false,false,null,Q&A,null
 2758,2022-10-07T01:10:38Z,false,false,null,Q&A,2022-10-07T14:58:05Z
 10915,2024-09-28T16:50:17Z,false,false,null,Q&A,null
 10914,2024-09-28T16:23:12Z,false,false,null,Q&A,null
@@ -9,7 +14,6 @@ number,createdAt,closed,isAnswered,answerChosenAt,category,repliedAt
 10911,2024-09-27T22:38:30Z,false,false,null,Q&A,2024-09-27T22:39:55Z
 3114,2022-10-30T20:56:40Z,false,false,null,Q&A,2022-10-31T12:14:05Z
 7485,2023-11-06T00:07:41Z,false,false,null,Q&A,2023-11-06T00:08:33Z
-10908,2024-09-27T17:50:01Z,false,false,null,Q&A,2024-09-27T17:57:16Z
 10902,2024-09-27T09:12:29Z,true,true,2024-09-27T12:25:58Z,Q&A,2024-09-27T09:37:10Z
 10900,2024-09-27T02:28:52Z,false,false,null,Q&A,null
 10877,2024-09-24T21:58:45Z,true,false,null,Q&A,2024-09-25T05:41:56Z
@@ -36,7 +40,7 @@ number,createdAt,closed,isAnswered,answerChosenAt,category,repliedAt
 9778,2023-12-10T20:39:44Z,true,true,2024-05-27T13:20:52Z,Q&A,2024-05-27T12:38:29Z
 10867,2024-09-23T19:32:16Z,false,false,null,Q&A,null
 10866,2024-09-23T19:05:42Z,true,true,2024-09-23T19:11:50Z,Q&A,2024-09-23T19:09:11Z
-10857,2024-09-22T00:31:00Z,false,null,null,Feature Requests,2024-09-23T18:03:23Z
+10857,2024-09-22T00:31:00Z,true,null,null,Feature Requests,2024-09-23T18:03:23Z
 6107,2023-07-05T10:38:18Z,false,true,2023-07-05T20:27:03Z,Q&A,2023-07-05T12:20:09Z
 10859,2024-09-22T06:49:05Z,false,false,null,Q&A,2024-09-22T08:31:32Z
 10854,2024-09-21T01:09:42Z,false,null,null,Feature Requests,null

@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone
+10983,2024-10-05t23:26:15z,null,open,bug,none
+10982,2024-10-05t20:35:02z,null,open,enhancement,future
+10982,2024-10-05t20:35:02z,null,open,typst,future
+10982,2024-10-05t20:35:02z,null,open,themes,future
+10981,2024-10-05t20:31:54z,null,open,none,none
+10980,2024-10-05t03:36:37z,null,open,documentation,none
 10979,2024-10-04t23:20:33z,null,open,bug,none
 10978,2024-10-04t21:01:38z,null,open,bug,none
 10978,2024-10-04t21:01:38z,null,open,julia,none

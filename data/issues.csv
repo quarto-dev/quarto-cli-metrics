@@ -1,5 +1,14 @@
 number,created,closed,state,label,milestone
-11013,2024-10-08t22:20:48z,null,open,bug,none
+11022,2024-10-09t22:30:35z,2024-10-09t23:23:21z,closed,support,none
+11021,2024-10-09t18:14:36z,null,open,lint,future
+11019,2024-10-09t17:44:44z,2024-10-09t18:30:02z,closed,bug,none
+11019,2024-10-09t17:44:44z,2024-10-09t18:30:02z,closed,needs-repro,none
+11016,2024-10-09t12:32:21z,null,open,bug,none
+11016,2024-10-09t12:32:21z,null,open,needs-repro,none
+11015,2024-10-09t12:09:12z,2024-10-09t13:01:37z,closed,support,none
+11014,2024-10-09t05:42:20z,2024-10-09t14:52:16z,closed,support,none
+11013,2024-10-08t22:20:48z,null,open,bug,v1.6
+11013,2024-10-08t22:20:48z,null,open,julia,v1.6
 11012,2024-10-08t21:14:09z,null,open,documentation,v1.6
 11007,2024-10-08t09:05:02z,null,open,bug,v1.6
 11007,2024-10-08t09:05:02z,null,open,crossref,v1.6
@@ -261,10 +270,10 @@ number,created,closed,state,label,milestone
 10711,2024-09-04t10:26:07z,2024-09-04t16:08:45z,closed,support,none
 10710,2024-09-04t09:27:37z,2024-09-09t11:28:46z,closed,bug,v1.6
 10710,2024-09-04t09:27:37z,2024-09-09t11:28:46z,closed,listings,v1.6
-10709,2024-09-04t08:40:02z,null,open,bug,v1.6
-10709,2024-09-04t08:40:02z,null,open,needs-discussion,v1.6
-10709,2024-09-04t08:40:02z,null,open,citations,v1.6
-10709,2024-09-04t08:40:02z,null,open,lightbox,v1.6
+10709,2024-09-04t08:40:02z,null,open,bug,1.7
+10709,2024-09-04t08:40:02z,null,open,needs-discussion,1.7
+10709,2024-09-04t08:40:02z,null,open,citations,1.7
+10709,2024-09-04t08:40:02z,null,open,lightbox,1.7
 10708,2024-09-04t08:04:57z,2024-09-04t14:15:20z,closed,bug,none
 10708,2024-09-04t08:04:57z,2024-09-04t14:15:20z,closed,duplicate,none
 10708,2024-09-04t08:04:57z,2024-09-04t14:15:20z,closed,needs-repro,none
@@ -317,6 +326,7 @@ number,created,closed,state,label,milestone
 10655,2024-08-30t11:15:43z,2024-09-02t13:16:00z,closed,bug,v1.6
 10655,2024-08-30t11:15:43z,2024-09-02t13:16:00z,closed,latex,v1.6
 10652,2024-08-29t20:54:06z,null,open,bug,none
+10652,2024-08-29t20:54:06z,null,open,footnotes,none
 10652,2024-08-29t20:54:06z,null,open,html,none
 10652,2024-08-29t20:54:06z,null,open,article-layout,none
 10652,2024-08-29t20:54:06z,null,open,code-annotation,none
@@ -1292,6 +1302,7 @@ number,created,closed,state,label,milestone
 9701,2024-05-16t21:22:15z,2024-05-17t14:50:17z,closed,bug,v1.5
 9701,2024-05-16t21:22:15z,2024-05-17t14:50:17z,closed,callouts,v1.5
 9700,2024-05-16t17:11:47z,null,open,bug,future
+9700,2024-05-16t17:11:47z,null,open,footnotes,future
 9699,2024-05-16t15:48:35z,2024-08-29t15:15:00z,closed,bug,v1.6
 9699,2024-05-16t15:48:35z,2024-08-29t15:15:00z,closed,upstream,v1.6
 9699,2024-05-16t15:48:35z,2024-08-29t15:15:00z,closed,revealjs,v1.6
@@ -2475,8 +2486,8 @@ number,created,closed,state,label,milestone
 8475,2024-01-28t17:54:10z,null,open,enhancement,future
 8475,2024-01-28t17:54:10z,null,open,html,future
 8473,2024-01-28t17:23:58z,null,open,bug,future
+8473,2024-01-28t17:23:58z,null,open,verify-fixed,future
 8473,2024-01-28t17:23:58z,null,open,jupyter,future
-8473,2024-01-28t17:23:58z,null,open,triaged-to,future
 8472,2024-01-28t17:23:26z,2024-01-29t17:49:31z,closed,bug,v1.5
 8472,2024-01-28t17:23:26z,2024-01-29t17:49:31z,closed,backport,v1.5
 8472,2024-01-28t17:23:26z,2024-01-29t17:49:31z,closed,julia,v1.5
@@ -3294,8 +3305,8 @@ number,created,closed,state,label,milestone
 7555,2023-11-13t09:45:23z,2023-12-15t14:57:52z,closed,knitr,v1.4
 7552,2023-11-12t20:43:06z,null,open,bug,future
 7552,2023-11-12t20:43:06z,null,open,lint,future
-7551,2023-11-12t19:04:49z,null,open,documentation,v1.6
-7551,2023-11-12t19:04:49z,null,open,pandoc,v1.6
+7551,2023-11-12t19:04:49z,null,open,documentation,future
+7551,2023-11-12t19:04:49z,null,open,pandoc,future
 7548,2023-11-10t22:57:52z,2023-11-11t20:33:08z,closed,jupyter,none
 7548,2023-11-10t22:57:52z,2023-11-11t20:33:08z,closed,julia,none
 7548,2023-11-10t22:57:52z,2023-11-11t20:33:08z,closed,support,none

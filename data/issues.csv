@@ -1,4 +1,7 @@
 number,created,closed,state,label,milestone
+11029,2024-10-10t22:30:24z,null,open,bug,none
+11024,2024-10-10t08:06:12z,null,open,bug,none
+11024,2024-10-10t08:06:12z,null,open,needs-repro,none
 11022,2024-10-09t22:30:35z,2024-10-09t23:23:21z,closed,support,none
 11021,2024-10-09t18:14:36z,null,open,lint,future
 11019,2024-10-09t17:44:44z,2024-10-09t18:30:02z,closed,bug,none
@@ -136,8 +139,8 @@ number,created,closed,state,label,milestone
 10846,2024-09-20t10:28:55z,2024-09-30t10:14:28z,closed,duplicate,none
 10845,2024-09-20t09:47:20z,2024-09-20t15:03:22z,closed,none,none
 10843,2024-09-20t06:00:06z,2024-09-20t15:10:27z,closed,support,none
-10842,2024-09-19t23:11:26z,null,open,bug,v1.6
-10842,2024-09-19t23:11:26z,null,open,revealjs,v1.6
+10842,2024-09-19t23:11:26z,2024-10-10t12:15:14z,closed,bug,v1.6
+10842,2024-09-19t23:11:26z,2024-10-10t12:15:14z,closed,revealjs,v1.6
 10841,2024-09-19t22:33:39z,null,open,bug,future
 10839,2024-09-19t19:44:09z,null,open,bug,future
 10839,2024-09-19t19:44:09z,null,open,enhancement,future
@@ -3977,7 +3980,6 @@ number,created,closed,state,label,milestone
 6861,2023-09-17t14:06:26z,2023-11-30t20:16:49z,closed,stale,none
 6861,2023-09-17t14:06:26z,2023-11-30t20:16:49z,closed,support,none
 6860,2023-09-17t10:04:45z,2023-09-29t15:22:43z,closed,support,none
-6859,2023-09-16t18:39:42z,null,open,documentation,v1.6
 6859,2023-09-16t18:39:42z,null,open,enhancement,v1.6
 6859,2023-09-16t18:39:42z,null,open,projects,v1.6
 6858,2023-09-16t16:10:18z,null,open,documentation,future
@@ -8645,6 +8647,8 @@ number,created,closed,state,label,milestone
 278,2022-01-21t13:05:07z,2022-01-22t13:07:06z,closed,none,none
 277,2022-01-21t05:48:53z,2022-01-21t15:08:32z,closed,none,none
 275,2022-01-20t09:44:17z,null,open,enhancement,future
+275,2022-01-20t09:44:17z,null,open,websites,future
+275,2022-01-20t09:44:17z,null,open,books,future
 274,2022-01-20t03:59:42z,2022-01-20t11:32:33z,closed,none,none
 272,2022-01-18t21:25:17z,2022-01-18t21:28:46z,closed,none,none
 271,2022-01-18t18:04:07z,2022-01-20t02:18:19z,closed,none,none

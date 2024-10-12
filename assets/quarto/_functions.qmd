@@ -7,6 +7,10 @@ def number_formatter(x):
 def absolute(x):
     return [str(int(abs(val))) if abs(val) == int(abs(val)) else str(abs(val)) for val in x]
 
+def number_formatter_abs(x):
+    out = [int(abs(val)) if abs(val) == int(abs(val)) else abs(val) for val in x]
+    return number_formatter(out)
+
 def number(x):
     return "{:,}".format(x)
 

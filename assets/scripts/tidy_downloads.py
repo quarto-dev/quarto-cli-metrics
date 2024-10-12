@@ -43,40 +43,36 @@ downloads_df = pl.concat([
           .then(pl.lit("pre-release"))
           .otherwise(pl.lit("release"))
           .str.to_uppercase()
-          .alias("type")
+          .alias("type"),
+        pl.col("version").str.extract("([0-9]+.[0-9]+).[0-9]+").alias("major_minor")
     ) \
-    .group_by(["date", "version", "type"]) \
+    .group_by(["date", "major_minor", "type"]) \
     .agg(pl.col("download_count").sum().alias("download_count")) \
-    .sort("date") \
-    .group_by(["version", "type"]) \
+    .with_columns(
+        pl.col("date").dt.year().alias("year"),
+        pl.col("date").dt.month().alias("month")
+    ) \
+    .group_by(["year", "month", "major_minor", "type"]) \
+    .agg(pl.all().sort_by('date').last()) \
+    .sort("date", "major_minor") \
+    .group_by(["major_minor", "type"]) \
     .agg(
-        pl.col("download_count").diff().fill_null(pl.col("download_count")).alias("daily_count"),
-        pl.col("date").diff().dt.total_days().fill_null(1).alias("days_between"),
+        pl.col("download_count").diff().fill_null(pl.col("download_count")).alias("monthly_count"),
         pl.col("date")
     ) \
-    .explode(["daily_count", "date", "days_between"]) \
-    .filter(pl.col("daily_count").is_not_null(), pl.col("date") > pl.lit("2024-06-30").str.to_date("%Y-%m-%d")) \
+    .explode(["monthly_count", "date"]) \
+    .filter(pl.col("date") >= pl.lit("2024-07-01").str.to_date("%Y-%m-%d")) \
     .with_columns(
-        pl.col("version").str.extract("([0-9]+).[0-9]+.[0-9]+").cast(pl.Int32).alias("major"),
-        pl.col("version").str.extract("[0-9]+.([0-9]+).[0-9]+").cast(pl.Int32).alias("minor"),
-        pl.col("version").str.extract("[0-9]+.[0-9]+.([0-9]+)").cast(pl.Int32).alias("patch")
+        pl.when(pl.col("monthly_count") < 0)
+          .then(pl.lit(0))
+          .otherwise(pl.col("monthly_count"))
+          .alias("monthly_count")
     ) \
-    .sort("major", "minor", "patch", "date")
-
-rows_to_add = downloads_df.filter(pl.col("days_between") > 1)
-new_rows = rows_to_add.with_columns([
-    (pl.col("date") - pl.duration(days=1)).alias("date"),
-    (pl.col("daily_count") / pl.col("days_between")).alias("daily_count")
-])
-
-downloads_df \
-    .with_columns(
-        pl.when(pl.col("days_between") > 1)
-        .then((pl.col("daily_count") / pl.col("days_between")))
-        .otherwise(pl.col("daily_count"))
-        .alias("daily_count")
-    ) \
-    .vstack(new_rows) \
-    .drop(["days_between"]) \
-    .sort("date", "major", "minor", "patch") \
+    .sort("date", "major_minor") \
+    .select([
+        "date",
+        "major_minor",
+        "type",
+        "monthly_count"
+    ]) \
     .write_csv("data/downloads-tidy.csv")

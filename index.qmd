@@ -309,20 +309,22 @@ Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
 ### Column {width=50%}
 
 ```{python}
-daily_downloads_df = pl.read_csv(source="data/downloads-tidy.csv") \
+downloads_df = pl.read_csv(source="data/downloads-tidy.csv") \
     .with_columns(
-        pl.col("date").str.to_date("%Y-%m-%d"),
-        pl.concat_str([pl.col("major"), pl.col("minor")], separator=".").cast(pl.datatypes.Categorical).alias("version"),
-        pl.col("type").cast(pl.Enum(["RELEASE", "PRE-RELEASE"]))
-    ) \
-    .group_by(["version", "type", "date"]) \
-    .agg(pl.col("daily_count").sum().alias("daily_count"))
+        pl.col("date").str.replace("-[0-9]{2}$", "-01").str.strptime(pl.Date, "%Y-%m-%d"),
+        pl.col("major_minor").cast(pl.Utf8).cast(pl.datatypes.Categorical).alias("version"),
+        pl.col("type").cast(pl.Enum(["RELEASE", "PRE-RELEASE"])),
+        pl.when(pl.col("type") == "PRE-RELEASE")
+            .then(pl.col("monthly_count") * -1)
+            .otherwise(pl.col("monthly_count"))
+            .alias("monthly_count")
+    )
 
-releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= daily_downloads_df['date'].min() - datetime.timedelta(days=7))
+releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= downloads_df['date'].min() - datetime.timedelta(days=7))
 
 (
-    ggplot(data = daily_downloads_df) +
-    aes(x="date", y="daily_count") +
+    ggplot(data = downloads_df) +
+    aes(x="date", y="monthly_count") +
     geom_vline(
         data=releases_dates_df_period,
         mapping=aes(xintercept="created"),
@@ -337,14 +339,31 @@ releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= daily_d
         va="top",
         ha="left"
     ) +
-    geom_area(mapping=aes(colour="version", fill="version")) +
-    scale_x_date(
-        date_breaks=count_days(daily_downloads_df["date"]),
-        date_labels="%d %b\n%Y"
+    geom_area(mapping=aes(fill="version", colour="type")) +
+    geom_hline(yintercept=0, colour="#ffffff") +
+    geom_text(
+        data = pl.DataFrame({
+            "x": [
+                downloads_df["date"].min() + (downloads_df["date"].max() - downloads_df["date"].min()) / 2,
+                downloads_df["date"].min() + (downloads_df["date"].max() - downloads_df["date"].min()) / 2
+            ],
+            "y": [
+                downloads_df["monthly_count"].abs().max() * 0.1,
+                - downloads_df["monthly_count"].abs().max() * 0.1
+            ],
+            "label": ["Release", "Pre-Release"],
+            "va": ["bottom", "top"]
+        }),
+        mapping = aes(x = "x", y = "y", label = "label", va = "va"),
+        colour = "#ffffff"
     ) +
-    scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
-    scale_colour_brewer(type="qualitative", palette=2, direction=-1) +
+    scale_x_date(
+        date_breaks=count_days(downloads_df["date"]),
+        date_labels="%b\n%Y"
+    ) +
+    scale_y_continuous(labels=number_formatter_abs, trans) +
     scale_fill_brewer(type="qualitative", palette=2, direction=-1) +
+    scale_colour_manual(values = ["none", "none"]) +
     expand_limits(y=0) +
     labs(
         x="",
@@ -357,8 +376,10 @@ releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= daily_d
         panel_grid_minor_y=element_blank(),
         plot_caption=element_text(size=6, ha="right")
     ) +
-    guides(fill=guide_legend(byrow=True)) +
-    facet_grid(rows="type")
+    guides(
+        fill=guide_legend(byrow=True),
+        colour=False
+    )
 )
 ```
 

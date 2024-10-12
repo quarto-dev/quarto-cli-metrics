@@ -29,7 +29,7 @@ jobs:
 
       - name: Install dependencies
         shell: bash
-        run: pip install polars
+        run: pip install -r requirements.txt
 
       - name: Update data
         shell: bash
@@ -65,4 +65,4 @@ jobs:
           git commit -m "${{ env.COMMIT }}" || echo "No changes to commit"
           git push --force origin ${{ env.BRANCH }} || echo "No changes to push"
           gh pr create --fill-first --base "main" --head "${{ env.BRANCH }}" --label "Type: CI/CD :robot:"
-          gh pr merge --auto --squash --delete-branch
+          gh pr merge --auto --squash --delete-branch || echo "No changes to merge"

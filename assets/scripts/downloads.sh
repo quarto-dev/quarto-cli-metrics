@@ -53,7 +53,12 @@ mkdir -p "${OUTPUT_DIR}/json"
 last_json_file=$(ls -t "${OUTPUT_DIR}/json/"*.json | head -n 1)
 last_date=$(basename "${last_json_file}" .json)
 next_date=$(date -d "${last_date} +1 day" "+%Y-%m-%d")
-current_date=$(date "+%Y-%m-%d")
+current_date=$(date "+%Y-%m-%d" -d "-1 day")
+
+if [ "$(date -d "${current_date}" "+%s")" -gt "$(date -d "${next_date}" "+%s")" ]; then
+  next_date="${current_date}"
+fi
+
 next_date_epoch=$(date -d "${next_date}" "+%s")
 current_date_epoch=$(date -d "${current_date}" "+%s")
 
@@ -62,6 +67,7 @@ if [ "${next_date_epoch}" -gt "${current_date_epoch}" ]; then
 else
   OUTPUT_JSON="${OUTPUT_DIR}/json/${next_date}.json"
   if [ ! -f "${OUTPUT_JSON}" ]; then
+    echo "Writing JSON to ${OUTPUT_JSON}"
     echo "${RESULTS}" > "${OUTPUT_JSON}"
   else
     echo "JSON already exists."

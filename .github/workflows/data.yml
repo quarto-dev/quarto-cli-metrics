@@ -65,5 +65,5 @@ jobs:
           git commit -m "${{ env.COMMIT }}" || echo "No changes to commit"
           git push --force origin ${{ env.BRANCH }} || echo "No changes to push"
           gh pr create --fill-first --base "main" --head "${{ env.BRANCH }}" --label "Type: CI/CD :robot:"
-          sleep 5
+          sleep 25
           gh pr merge --auto --squash --delete-branch || echo "No changes to merge"

@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone
+11117,2024-10-19t15:17:34z,null,open,bug,none
+11117,2024-10-19t15:17:34z,null,open,crossref,none
+11117,2024-10-19t15:17:34z,null,open,regression,none
+11117,2024-10-19t15:17:34z,null,open,manuscript,none
+11119,2024-10-19t14:54:47z,2024-10-19t17:33:42z,closed,support,none
+11115,2024-10-19t09:25:48z,2024-10-19t12:23:47z,closed,support,none
 11112,2024-10-18t19:13:37z,null,open,enhancement,v1.7
 11112,2024-10-18t19:13:37z,null,open,revealjs,v1.7
 11112,2024-10-18t19:13:37z,null,open,callouts,v1.7
@@ -45,7 +51,8 @@ number,created,closed,state,label,milestone
 11029,2024-10-10t22:30:24z,null,open,bug,future
 11029,2024-10-10t22:30:24z,null,open,listings,future
 11029,2024-10-10t22:30:24z,null,open,themes,future
-11024,2024-10-10t08:06:12z,null,open,support,none
+11024,2024-10-10t08:06:12z,null,open,bug,none
+11024,2024-10-10t08:06:12z,null,open,needs-repro,none
 11022,2024-10-09t22:30:35z,2024-10-09t23:23:21z,closed,support,none
 11021,2024-10-09t18:14:36z,null,open,lint,future
 11019,2024-10-09t17:44:44z,2024-10-09t18:30:02z,closed,bug,none

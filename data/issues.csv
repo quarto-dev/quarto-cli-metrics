@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone
+11123,2024-10-20t15:15:46z,null,open,enhancement,v1.7
+11123,2024-10-20t15:15:46z,null,open,builds,v1.7
+11122,2024-10-20t11:49:32z,null,open,enhancement,none
+11122,2024-10-20t11:49:32z,null,open,lightbox,none
+11121,2024-10-20t04:34:42z,null,open,bug,v1.6
+11121,2024-10-20t04:34:42z,null,open,themes,v1.6
 11117,2024-10-19t15:17:34z,null,open,bug,none
 11117,2024-10-19t15:17:34z,null,open,crossref,none
 11117,2024-10-19t15:17:34z,null,open,regression,none
@@ -7662,6 +7668,7 @@ number,created,closed,state,label,milestone
 1710,2022-08-06t12:56:33z,null,open,bug,future
 1710,2022-08-06t12:56:33z,null,open,tables,future
 1708,2022-08-06t05:55:23z,null,open,enhancement,future
+1708,2022-08-06t05:55:23z,null,open,math,future
 1707,2022-08-06t00:18:32z,null,open,bug,future
 1707,2022-08-06t00:18:32z,null,open,crossref,future
 1706,2022-08-06t00:16:39z,null,open,bug,future

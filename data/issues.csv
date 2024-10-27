@@ -1,6 +1,14 @@
 number,created,closed,state,label,milestone
+11206,2024-10-26t18:02:28z,null,open,bug,none
+11206,2024-10-26t18:02:28z,null,open,books,none
+11205,2024-10-26t16:01:36z,null,open,bug,none
+11205,2024-10-26t16:01:36z,null,open,triaged-to,none
+11203,2024-10-26t02:00:42z,null,open,bug,none
 11202,2024-10-26t00:01:37z,null,open,bug,none
+11202,2024-10-26t00:01:37z,null,open,needs-repro,none
+11202,2024-10-26t00:01:37z,null,open,diagrams-mermaid,none
 11200,2024-10-25t22:18:40z,null,open,bug,none
+11200,2024-10-25t22:18:40z,null,open,needs-repro,none
 11196,2024-10-25t14:16:07z,null,open,bug,v1.7
 11196,2024-10-25t14:16:07z,null,open,chromium,v1.7
 11194,2024-10-25t12:56:29z,null,open,documentation,v1.6

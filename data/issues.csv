@@ -1,4 +1,11 @@
 number,created,closed,state,label,milestone
+11291,2024-11-02t23:34:27z,null,open,bug,none
+11290,2024-11-02t20:01:55z,null,open,bug,none
+11290,2024-11-02t20:01:55z,null,open,crossref,none
+11290,2024-11-02t20:01:55z,null,open,jupyter,none
+11290,2024-11-02t20:01:55z,null,open,triaged-to,none
+11286,2024-11-02t15:53:19z,null,open,bug,none
+11285,2024-11-02t15:30:58z,null,open,bug,none
 11282,2024-11-01t21:26:50z,2024-11-01t21:45:16z,closed,none,none
 11278,2024-11-01t19:11:05z,null,open,bug,none
 11278,2024-11-01t19:11:05z,null,open,triaged-to,none
@@ -26,8 +33,10 @@ number,created,closed,state,label,milestone
 11254,2024-10-30t20:38:15z,2024-11-01t21:23:49z,closed,triaged-to,v1.6
 11254,2024-10-30t20:38:15z,2024-11-01t21:23:49z,closed,brand,v1.6
 11248,2024-10-30t15:40:31z,null,open,bug,none
+11248,2024-10-30t15:40:31z,null,open,julia,none
 11247,2024-10-30t15:11:02z,2024-10-30t16:18:17z,closed,support,none
 11242,2024-10-29t22:42:13z,null,open,bug,none
+11242,2024-10-29t22:42:13z,null,open,needs-repro,none
 11240,2024-10-29t20:29:48z,null,open,bug,none
 11240,2024-10-29t20:29:48z,null,open,jupyter,none
 11240,2024-10-29t20:29:48z,null,open,article-layout,none

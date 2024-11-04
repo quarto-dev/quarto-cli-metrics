@@ -1,4 +1,7 @@
 number,created,closed,state,label,milestone
+11294,2024-11-03t20:33:01z,2024-11-03t20:42:14z,closed,duplicate,none
+11293,2024-11-03t19:08:12z,null,open,bug,none
+11292,2024-11-03t17:49:20z,null,open,bug,none
 11291,2024-11-02t23:34:27z,null,open,bug,none
 11290,2024-11-02t20:01:55z,null,open,bug,none
 11290,2024-11-02t20:01:55z,null,open,crossref,none
@@ -7,10 +10,10 @@ number,created,closed,state,label,milestone
 11286,2024-11-02t15:53:19z,null,open,bug,none
 11285,2024-11-02t15:30:58z,null,open,bug,none
 11282,2024-11-01t21:26:50z,2024-11-01t21:45:16z,closed,none,none
-11278,2024-11-01t19:11:05z,null,open,bug,none
-11278,2024-11-01t19:11:05z,null,open,triaged-to,none
-11278,2024-11-01t19:11:05z,null,open,typst,none
-11278,2024-11-01t19:11:05z,null,open,brand,none
+11278,2024-11-01t19:11:05z,null,open,documentation,v1.6
+11278,2024-11-01t19:11:05z,null,open,triaged-to,v1.6
+11278,2024-11-01t19:11:05z,null,open,typst,v1.6
+11278,2024-11-01t19:11:05z,null,open,brand,v1.6
 11277,2024-11-01t19:01:04z,null,open,bug,none
 11277,2024-11-01t19:01:04z,null,open,brand,none
 11276,2024-11-01t18:09:51z,null,open,enhancement,none

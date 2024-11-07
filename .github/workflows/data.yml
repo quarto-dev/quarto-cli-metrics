@@ -32,6 +32,8 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Update data
+        env:
+          GH_TOKEN: ${{ secrets.QUARTO_CLI_TOKEN }}
         shell: bash
         run: |
           mkdir -p ./data

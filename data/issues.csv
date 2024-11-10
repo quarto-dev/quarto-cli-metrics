@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone
+11354,2024-11-09t10:05:10z,2024-11-09t10:20:27z,closed,invalid,none
 11348,2024-11-08t16:59:58z,2024-11-08t19:32:27z,closed,tables,v1.6
 11348,2024-11-08t16:59:58z,2024-11-08t19:32:27z,closed,regression,v1.6
 11348,2024-11-08t16:59:58z,2024-11-08t19:32:27z,closed,themes,v1.6

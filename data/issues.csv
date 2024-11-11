@@ -142,6 +142,7 @@ number,created,closed,state,label,milestone
 11202,2024-10-26t00:01:37z,2024-10-28t13:49:25z,closed,chromium,v1.6
 11200,2024-10-25t22:18:40z,null,open,bug,none
 11200,2024-10-25t22:18:40z,null,open,needs-repro,none
+11200,2024-10-25t22:18:40z,null,open,stale,none
 11196,2024-10-25t14:16:07z,null,open,bug,v1.7
 11196,2024-10-25t14:16:07z,null,open,chromium,v1.7
 11194,2024-10-25t12:56:29z,null,open,documentation,v1.6

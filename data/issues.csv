@@ -1,6 +1,5 @@
 number,created,closed,state,label,milestone
-11486,2024-11-19t18:52:39z,null,open,bug,none
-11486,2024-11-19t18:52:39z,null,open,needs-repro,none
+11486,2024-11-19t18:52:39z,2024-11-20t15:20:50z,closed,support,none
 11485,2024-11-19t17:36:08z,null,open,bug,v1.7
 11485,2024-11-19t17:36:08z,null,open,typst,v1.7
 11485,2024-11-19t17:36:08z,null,open,brand,v1.7
@@ -179,8 +178,8 @@ number,created,closed,state,label,milestone
 11230,2024-10-29t03:53:02z,null,open,needs-discussion,none
 11230,2024-10-29t03:53:02z,null,open,needs-design,none
 11225,2024-10-28t21:43:23z,null,open,documentation,v1.6
-11219,2024-10-28t12:33:27z,2024-10-28t18:42:34z,closed,bug,v1.6
-11219,2024-10-28t12:33:27z,2024-10-28t18:42:34z,closed,deno,v1.6
+11219,2024-10-28t12:33:27z,2024-11-20t18:34:16z,closed,bug,v1.6
+11219,2024-10-28t12:33:27z,2024-11-20t18:34:16z,closed,deno,v1.6
 11218,2024-10-28t11:22:59z,2024-11-14t01:52:53z,closed,bug,none
 11218,2024-10-28t11:22:59z,2024-11-14t01:52:53z,closed,needs-repro,none
 11218,2024-10-28t11:22:59z,2024-11-14t01:52:53z,closed,stale,none
@@ -6758,9 +6757,9 @@ number,created,closed,state,label,milestone
 3795,2022-12-29t20:29:41z,null,open,enhancement,v1.7
 3795,2022-12-29t20:29:41z,null,open,website-navigation,v1.7
 3802,2022-12-29t20:12:46z,2023-01-10t16:28:43z,closed,none,none
-3794,2022-12-29t20:11:45z,null,open,bug,future
-3794,2022-12-29t20:11:45z,null,open,needs-repro,future
-3794,2022-12-29t20:11:45z,null,open,latex,future
+3794,2022-12-29t20:11:45z,2024-11-20t15:05:50z,closed,bug,future
+3794,2022-12-29t20:11:45z,2024-11-20t15:05:50z,closed,needs-repro,future
+3794,2022-12-29t20:11:45z,2024-11-20t15:05:50z,closed,latex,future
 3796,2022-12-29t19:11:42z,2023-01-11t15:13:37z,closed,bug,v1.3
 3797,2022-12-29t19:07:10z,2023-01-11t15:10:10z,closed,bug,v1.3
 3788,2022-12-29t13:48:39z,null,open,documentation,future

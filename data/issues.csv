@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone
+11515,2024-11-23t16:58:46z,2024-11-23t17:35:12z,closed,editors,none
+11515,2024-11-23t16:58:46z,2024-11-23t17:35:12z,closed,support,none
 11509,2024-11-22t15:36:40z,null,open,bug,v1.6
 11509,2024-11-22t15:36:40z,null,open,regression,v1.6
 11509,2024-11-22t15:36:40z,null,open,html,v1.6
@@ -98,6 +100,7 @@ number,created,closed,state,label,milestone
 11338,2024-11-07t17:16:50z,null,open,dashboards,v1.7
 11344,2024-11-07t14:30:02z,null,open,ojs-engine,none
 11344,2024-11-07t14:30:02z,null,open,needs-repro,none
+11344,2024-11-07t14:30:02z,null,open,stale,none
 11336,2024-11-07t09:42:38z,2024-11-08t16:51:16z,closed,documentation,v1.6
 11335,2024-11-07t08:42:07z,null,open,bug,none
 11335,2024-11-07t08:42:07z,null,open,needs-repro,none

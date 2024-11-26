@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone
+11531,2024-11-25t16:06:53z,2024-11-25t23:00:41z,closed,enhancement,v1.7
+11531,2024-11-25t16:06:53z,2024-11-25t23:00:41z,closed,latex,v1.7
+11529,2024-11-25t14:59:49z,null,open,enhancement,v1.7
+11529,2024-11-25t14:59:49z,null,open,listings,v1.7
+11527,2024-11-25t13:44:05z,null,open,bug,v1.7
+11527,2024-11-25t13:44:05z,null,open,websites,v1.7
 11520,2024-11-24t15:20:43z,null,open,bug,none
 11520,2024-11-24t15:20:43z,null,open,needs-repro,none
 11515,2024-11-23t16:58:46z,2024-11-23t17:35:12z,closed,editors,none
@@ -100,9 +106,9 @@ number,created,closed,state,label,milestone
 11342,2024-11-08t12:23:33z,null,open,figures,future
 11338,2024-11-07t17:16:50z,null,open,bug,v1.7
 11338,2024-11-07t17:16:50z,null,open,dashboards,v1.7
-11344,2024-11-07t14:30:02z,null,open,ojs-engine,none
-11344,2024-11-07t14:30:02z,null,open,needs-repro,none
-11344,2024-11-07t14:30:02z,null,open,stale,none
+11344,2024-11-07t14:30:02z,2024-11-25t15:11:57z,closed,ojs-engine,none
+11344,2024-11-07t14:30:02z,2024-11-25t15:11:57z,closed,needs-repro,none
+11344,2024-11-07t14:30:02z,2024-11-25t15:11:57z,closed,stale,none
 11336,2024-11-07t09:42:38z,2024-11-08t16:51:16z,closed,documentation,v1.6
 11335,2024-11-07t08:42:07z,null,open,bug,none
 11335,2024-11-07t08:42:07z,null,open,needs-repro,none
@@ -139,7 +145,7 @@ number,created,closed,state,label,milestone
 11299,2024-11-04t14:42:31z,null,open,enhancement,future
 11299,2024-11-04t14:42:31z,null,open,knitr,future
 11299,2024-11-04t14:42:31z,null,open,needs-design,future
-11298,2024-11-04t10:48:08z,null,open,documentation,v1.6
+11298,2024-11-04t10:48:08z,2024-11-25t17:09:47z,closed,documentation,v1.6
 11297,2024-11-04t10:37:28z,2024-11-05t13:22:50z,closed,needs-repro,v1.7
 11297,2024-11-04t10:37:28z,2024-11-05t13:22:50z,closed,needs-discussion,v1.7
 11297,2024-11-04t10:37:28z,2024-11-05t13:22:50z,closed,revealjs,v1.7
@@ -3382,7 +3388,8 @@ number,created,closed,state,label,milestone
 7892,2023-12-12t17:42:34z,2023-12-16t14:02:21z,closed,julia,v1.4
 7890,2023-12-12t15:17:58z,2024-01-08t15:44:46z,closed,documentation,v1.4
 7890,2023-12-12t15:17:58z,2024-01-08t15:44:46z,closed,lua,v1.4
-7888,2023-12-12t14:33:03z,null,open,enhancement,future
+7888,2023-12-12t14:33:03z,null,open,enhancement,v1.7
+7888,2023-12-12t14:33:03z,null,open,lua,v1.7
 7886,2023-12-12t09:42:00z,2023-12-13t21:40:08z,closed,enhancement,v1.4
 7886,2023-12-12t09:42:00z,2023-12-13t21:40:08z,closed,extensions,v1.4
 7883,2023-12-12t00:22:39z,2023-12-13t14:21:07z,closed,bug,v1.4

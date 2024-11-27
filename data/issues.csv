@@ -1,6 +1,14 @@
 number,created,closed,state,label,milestone
-11531,2024-11-25t16:06:53z,2024-11-25t23:00:41z,closed,enhancement,v1.7
+11537,2024-11-26t15:05:11z,null,open,enhancement,none
+11537,2024-11-26t15:05:11z,null,open,needs-discussion,none
+11537,2024-11-26t15:05:11z,null,open,installers,none
+11535,2024-11-26t13:41:58z,2024-11-26t19:31:20z,closed,bug,v1.6
+11535,2024-11-26t13:41:58z,2024-11-26t19:31:20z,closed,publishing-quartopub,v1.6
+11532,2024-11-26t03:08:25z,null,open,bug,hot-fix
+11532,2024-11-26t03:08:25z,null,open,backport,hot-fix
+11532,2024-11-26t03:08:25z,null,open,themes,hot-fix
 11531,2024-11-25t16:06:53z,2024-11-25t23:00:41z,closed,latex,v1.7
+11531,2024-11-25t16:06:53z,2024-11-25t23:00:41z,closed,support,v1.7
 11529,2024-11-25t14:59:49z,null,open,enhancement,v1.7
 11529,2024-11-25t14:59:49z,null,open,listings,v1.7
 11527,2024-11-25t13:44:05z,null,open,bug,v1.7

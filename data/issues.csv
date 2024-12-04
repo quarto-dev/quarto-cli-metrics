@@ -1,6 +1,9 @@
 number,created,closed,state,label,milestone
-11604,2024-12-02t16:39:46z,null,open,documentation,hot-fix
-11604,2024-12-02t16:39:46z,null,open,brand,hot-fix
+11609,2024-12-03t22:42:13z,null,open,bug,none
+11609,2024-12-03t22:42:13z,null,open,markdown,none
+11609,2024-12-03t22:42:13z,null,open,math,none
+11604,2024-12-02t16:39:46z,2024-12-03t19:12:43z,closed,documentation,hot-fix
+11604,2024-12-02t16:39:46z,2024-12-03t19:12:43z,closed,brand,hot-fix
 11597,2024-12-02t16:12:57z,null,open,bug,none
 11597,2024-12-02t16:12:57z,null,open,publishing,none
 11597,2024-12-02t16:12:57z,null,open,files,none
@@ -24,8 +27,8 @@ number,created,closed,state,label,milestone
 11585,2024-11-30t18:35:05z,null,open,revealjs,none
 11583,2024-11-30t12:32:15z,2024-12-02t07:55:17z,closed,support,none
 11581,2024-11-30t02:31:46z,2024-12-02t17:33:44z,closed,duplicate,none
-11580,2024-11-29t23:58:26z,null,open,bug,none
-11580,2024-11-29t23:58:26z,null,open,needs-repro,none
+11580,2024-11-29t23:58:26z,2024-12-03t18:26:53z,closed,bug,hot-fix
+11580,2024-11-29t23:58:26z,2024-12-03t18:26:53z,closed,regression,hot-fix
 11578,2024-11-29t20:53:40z,null,open,bug,v1.7
 11578,2024-11-29t20:53:40z,null,open,typst,v1.7
 11578,2024-11-29t20:53:40z,null,open,layout,v1.7

@@ -1,4 +1,11 @@
 number,created,closed,state,label,milestone
+11612,2024-12-04t09:36:22z,null,open,enhancement,future
+11612,2024-12-04t09:36:22z,null,open,beamer,future
+11612,2024-12-04t09:36:22z,null,open,templates,future
+11611,2024-12-04t01:46:56z,null,open,bug,none
+11610,2024-12-04t01:38:57z,null,open,bug,v1.7
+11610,2024-12-04t01:38:57z,null,open,tables,v1.7
+11610,2024-12-04t01:38:57z,null,open,typst,v1.7
 11609,2024-12-03t22:42:13z,null,open,bug,none
 11609,2024-12-03t22:42:13z,null,open,markdown,none
 11609,2024-12-03t22:42:13z,null,open,math,none
@@ -15,7 +22,7 @@ number,created,closed,state,label,milestone
 11595,2024-12-02t13:00:37z,null,open,projects,v1.7
 11595,2024-12-02t13:00:37z,null,open,files,v1.7
 11598,2024-12-02t11:06:10z,2024-12-02t16:20:48z,closed,support,none
-11594,2024-12-02t10:03:15z,2024-12-02t10:18:41z,closed,support,none
+11594,2024-12-02t10:03:15z,null,open,bug,none
 11600,2024-12-02t09:28:39z,2024-12-02t16:23:31z,closed,support,none
 11602,2024-12-02t06:33:53z,2024-12-02t16:24:30z,closed,support,none
 11589,2024-12-01t15:26:53z,null,open,bug,none
@@ -72,9 +79,9 @@ number,created,closed,state,label,milestone
 11549,2024-11-27t16:57:41z,null,open,dashboards,hot-fix
 11547,2024-11-27t10:13:49z,null,open,bug,none
 11547,2024-11-27t10:13:49z,null,open,shiny,none
-11537,2024-11-26t15:05:11z,null,open,enhancement,none
-11537,2024-11-26t15:05:11z,null,open,needs-discussion,none
-11537,2024-11-26t15:05:11z,null,open,installers,none
+11537,2024-11-26t15:05:11z,2024-12-04t17:10:01z,closed,enhancement,none
+11537,2024-11-26t15:05:11z,2024-12-04t17:10:01z,closed,needs-discussion,none
+11537,2024-11-26t15:05:11z,2024-12-04t17:10:01z,closed,installers,none
 11535,2024-11-26t13:41:58z,2024-11-26t19:31:20z,closed,bug,v1.6
 11535,2024-11-26t13:41:58z,2024-11-26t19:31:20z,closed,publishing-quartopub,v1.6
 11532,2024-11-26t03:08:25z,2024-11-27t10:17:27z,closed,bug,hot-fix
@@ -193,6 +200,7 @@ number,created,closed,state,label,milestone
 11336,2024-11-07t09:42:38z,2024-11-08t16:51:16z,closed,documentation,v1.6
 11335,2024-11-07t08:42:07z,null,open,bug,none
 11335,2024-11-07t08:42:07z,null,open,needs-repro,none
+11335,2024-11-07t08:42:07z,null,open,stale,none
 11335,2024-11-07t08:42:07z,null,open,shiny,none
 11332,2024-11-07t00:41:13z,2024-11-14t15:17:05z,closed,bug,v1.6
 11332,2024-11-07t00:41:13z,2024-11-14t15:17:05z,closed,deno,v1.6

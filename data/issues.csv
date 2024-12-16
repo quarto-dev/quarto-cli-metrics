@@ -1,5 +1,5 @@
 number,created,closed,state,label,milestone
-11686,2024-12-15t06:24:55z,null,open,bug,none
+11686,2024-12-15t06:24:55z,2024-12-15t09:15:32z,closed,duplicate,none
 11684,2024-12-14t00:45:10z,null,open,bug,none
 11684,2024-12-14t00:45:10z,null,open,needs-repro,none
 11683,2024-12-13t20:39:15z,2024-12-14t05:56:47z,closed,bug,none

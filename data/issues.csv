@@ -1,6 +1,16 @@
 number,created,closed,state,label,milestone
+11715,2024-12-19t17:03:26z,null,open,enhancement,none
+11715,2024-12-19t17:03:26z,null,open,jats,none
+11713,2024-12-19t11:47:32z,null,open,bug,none
+11713,2024-12-19t11:47:32z,null,open,jupyter,none
+11712,2024-12-19t11:04:40z,null,open,enhancement,future
+11712,2024-12-19t11:04:40z,null,open,needs-discussion,future
+11712,2024-12-19t11:04:40z,null,open,knitr,future
+11712,2024-12-19t11:04:40z,null,open,figures,future
+11712,2024-12-19t11:04:40z,null,open,typst,future
 11709,2024-12-18t19:15:00z,null,open,enhancement,none
 11709,2024-12-18t19:15:00z,null,open,typst,none
+11709,2024-12-18t19:15:00z,null,open,templates,none
 11708,2024-12-18t18:44:32z,2024-12-18t18:47:54z,closed,rstudio,none
 11708,2024-12-18t18:44:32z,2024-12-18t18:47:54z,closed,support,none
 11703,2024-12-18t11:52:13z,null,open,enhancement,v1.7
@@ -1241,6 +1251,7 @@ number,created,closed,state,label,milestone
 10277,2024-07-11t17:10:48z,2024-10-23t20:52:42z,closed,documentation,v1.6
 10277,2024-07-11t17:10:48z,2024-10-23t20:52:42z,closed,enhancement,v1.6
 10276,2024-07-11t17:02:06z,null,open,bug,none
+10276,2024-07-11t17:02:06z,null,open,needs-discussion,none
 10276,2024-07-11t17:02:06z,null,open,file-systems,none
 10275,2024-07-11t16:40:44z,null,open,enhancement,future
 10275,2024-07-11t16:40:44z,null,open,html,future

@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone
+11727,2024-12-22t17:50:37z,null,open,bug,none
+11726,2024-12-22t06:26:03z,null,open,bug,none
+11726,2024-12-22t06:26:03z,null,open,typst,none
+11726,2024-12-22t06:26:03z,null,open,brand,none
 11724,2024-12-20t19:08:53z,null,open,support,none
 11715,2024-12-19t17:03:26z,null,open,enhancement,none
 11715,2024-12-19t17:03:26z,null,open,jats,none

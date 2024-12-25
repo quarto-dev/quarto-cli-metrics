@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone
+11739,2024-12-24t11:59:21z,2024-12-24t13:07:03z,closed,support,none
+11737,2024-12-23t19:48:27z,2024-12-24t10:57:51z,closed,support,none
 11733,2024-12-23t17:28:52z,null,open,bug,hot-fix
 11733,2024-12-23t17:28:52z,null,open,tables,hot-fix
 11733,2024-12-23t17:28:52z,null,open,regression,hot-fix
@@ -40,6 +42,7 @@ number,created,closed,state,label,milestone
 11695,2024-12-17t12:48:52z,null,open,latex,v1.7
 11694,2024-12-17t10:42:27z,null,open,bug,none
 11694,2024-12-17t10:42:27z,null,open,latex,none
+11694,2024-12-17t10:42:27z,null,open,templates,none
 11693,2024-12-17t09:12:11z,2024-12-17t12:35:17z,closed,support,none
 11690,2024-12-16t16:13:29z,null,open,enhancement,v1.7
 11690,2024-12-16t16:13:29z,null,open,jupyter,v1.7
@@ -1070,10 +1073,10 @@ number,created,closed,state,label,milestone
 10437,2024-07-31t20:47:50z,null,open,bug,none
 10437,2024-07-31t20:47:50z,null,open,websites,none
 10437,2024-07-31t20:47:50z,null,open,about-page,none
-10436,2024-07-31t19:01:46z,null,open,bug,none
-10436,2024-07-31t19:01:46z,null,open,jupyter,none
-10436,2024-07-31t19:01:46z,null,open,triaged-to,none
-10436,2024-07-31t19:01:46z,null,open,regression,none
+10436,2024-07-31t19:01:46z,null,open,bug,v1.7
+10436,2024-07-31t19:01:46z,null,open,jupyter,v1.7
+10436,2024-07-31t19:01:46z,null,open,triaged-to,v1.7
+10436,2024-07-31t19:01:46z,null,open,regression,v1.7
 10435,2024-07-31t17:50:59z,2024-08-27t14:52:44z,closed,bug,none
 10435,2024-07-31t17:50:59z,2024-08-27t14:52:44z,closed,needs-repro,none
 10435,2024-07-31t17:50:59z,2024-08-27t14:52:44z,closed,stale,none

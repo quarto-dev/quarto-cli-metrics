@@ -1,10 +1,12 @@
 number,created,closed,state,label,milestone
+11752,2024-12-29t19:56:01z,null,open,bug,none
+11752,2024-12-29t19:56:01z,null,open,listings,none
 11750,2024-12-28t15:20:34z,null,open,bug,none
 11750,2024-12-28t15:20:34z,null,open,extensions,none
 11747,2024-12-28t02:37:23z,null,open,bug,none
 11747,2024-12-28t02:37:23z,null,open,rstudio,none
 11745,2024-12-27t18:06:36z,null,open,bug,none
-11745,2024-12-27t18:06:36z,null,open,needs-repro,none
+11745,2024-12-27t18:06:36z,null,open,listings,none
 11744,2024-12-27t17:11:30z,null,open,enhancement,none
 11744,2024-12-27t17:11:30z,null,open,preview,none
 11743,2024-12-27t04:32:07z,2024-12-27t08:20:26z,closed,invalid,none

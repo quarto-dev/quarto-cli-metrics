@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone
+11761,2024-12-31t06:13:22z,null,open,documentation,none
 11758,2024-12-30t18:22:01z,null,open,bug,none
 11758,2024-12-30t18:22:01z,null,open,triaged-to,none
 11758,2024-12-30t18:22:01z,null,open,regression,none
@@ -30,9 +31,9 @@ number,created,closed,state,label,milestone
 11727,2024-12-22t17:50:37z,null,open,bug,v1.7
 11727,2024-12-22t17:50:37z,null,open,regression,v1.7
 11727,2024-12-22t17:50:37z,null,open,lightbox,v1.7
-11726,2024-12-22t06:26:03z,null,open,bug,v1.7
-11726,2024-12-22t06:26:03z,null,open,typst,v1.7
-11726,2024-12-22t06:26:03z,null,open,brand,v1.7
+11726,2024-12-22t06:26:03z,null,open,bug,hot-fix
+11726,2024-12-22t06:26:03z,null,open,typst,hot-fix
+11726,2024-12-22t06:26:03z,null,open,brand,hot-fix
 11724,2024-12-20t19:08:53z,null,open,support,none
 11715,2024-12-19t17:03:26z,null,open,enhancement,none
 11715,2024-12-19t17:03:26z,null,open,jats,none
@@ -70,9 +71,9 @@ number,created,closed,state,label,milestone
 11690,2024-12-16t16:13:29z,null,open,jupyter,v1.7
 11686,2024-12-15t06:24:55z,2024-12-15t09:15:32z,closed,duplicate,none
 11684,2024-12-14t00:45:10z,2024-12-18t07:50:01z,closed,support,none
-11683,2024-12-13t20:39:15z,null,open,bug,none
-11683,2024-12-13t20:39:15z,null,open,tables,none
-11683,2024-12-13t20:39:15z,null,open,typst,none
+11683,2024-12-13t20:39:15z,null,open,bug,v1.7
+11683,2024-12-13t20:39:15z,null,open,tables,v1.7
+11683,2024-12-13t20:39:15z,null,open,typst,v1.7
 11682,2024-12-13t18:28:28z,null,open,bug,none
 11682,2024-12-13t18:28:28z,null,open,jupyter,none
 11679,2024-12-13t14:28:52z,null,open,maintenance,v1.7
@@ -241,9 +242,9 @@ number,created,closed,state,label,milestone
 11495,2024-11-21t03:25:52z,null,open,ojs-engine,future
 11495,2024-11-21t03:25:52z,null,open,dashboards,future
 11486,2024-11-19t18:52:39z,2024-11-20t15:20:50z,closed,support,none
-11485,2024-11-19t17:36:08z,null,open,bug,v1.7
-11485,2024-11-19t17:36:08z,null,open,typst,v1.7
-11485,2024-11-19t17:36:08z,null,open,brand,v1.7
+11485,2024-11-19t17:36:08z,null,open,bug,hot-fix
+11485,2024-11-19t17:36:08z,null,open,typst,hot-fix
+11485,2024-11-19t17:36:08z,null,open,brand,hot-fix
 11481,2024-11-19t14:56:09z,null,open,bug,none
 11481,2024-11-19t14:56:09z,null,open,websites,none
 11481,2024-11-19t14:56:09z,null,open,website-navigation,none

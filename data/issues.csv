@@ -1,4 +1,7 @@
 number,created,closed,state,label,milestone
+11782,2025-01-03t19:37:15z,null,open,bug,none
+11776,2025-01-03t12:52:42z,null,open,lint,future
+11775,2025-01-03t09:26:24z,2025-01-03t12:57:31z,closed,duplicate,none
 11772,2025-01-02t17:12:03z,null,open,enhancement,future
 11772,2025-01-02t17:12:03z,null,open,books,future
 11772,2025-01-02t17:12:03z,null,open,latex,future
@@ -24,8 +27,9 @@ number,created,closed,state,label,milestone
 11756,2024-12-30t09:07:05z,null,open,crossref,none
 11756,2024-12-30t09:07:05z,null,open,docx,none
 11756,2024-12-30t09:07:05z,null,open,triaged-to,none
-11752,2024-12-29t19:56:01z,null,open,bug,none
-11752,2024-12-29t19:56:01z,null,open,listings,none
+11752,2024-12-29t19:56:01z,2025-01-03t10:17:49z,closed,bug,hot-fix
+11752,2024-12-29t19:56:01z,2025-01-03t10:17:49z,closed,regression,hot-fix
+11752,2024-12-29t19:56:01z,2025-01-03t10:17:49z,closed,listings,hot-fix
 11750,2024-12-28t15:20:34z,null,open,bug,v1.7
 11750,2024-12-28t15:20:34z,null,open,extensions,v1.7
 11747,2024-12-28t02:37:23z,2025-01-02t17:13:08z,closed,bug,none
@@ -45,9 +49,9 @@ number,created,closed,state,label,milestone
 11727,2024-12-22t17:50:37z,null,open,bug,v1.7
 11727,2024-12-22t17:50:37z,null,open,regression,v1.7
 11727,2024-12-22t17:50:37z,null,open,lightbox,v1.7
-11726,2024-12-22t06:26:03z,null,open,bug,hot-fix
-11726,2024-12-22t06:26:03z,null,open,typst,hot-fix
-11726,2024-12-22t06:26:03z,null,open,brand,hot-fix
+11726,2024-12-22t06:26:03z,2025-01-03t18:03:56z,closed,bug,hot-fix
+11726,2024-12-22t06:26:03z,2025-01-03t18:03:56z,closed,typst,hot-fix
+11726,2024-12-22t06:26:03z,2025-01-03t18:03:56z,closed,brand,hot-fix
 11724,2024-12-20t19:08:53z,null,open,support,none
 11715,2024-12-19t17:03:26z,null,open,enhancement,none
 11715,2024-12-19t17:03:26z,null,open,jats,none
@@ -255,9 +259,9 @@ number,created,closed,state,label,milestone
 11495,2024-11-21t03:25:52z,null,open,ojs-engine,future
 11495,2024-11-21t03:25:52z,null,open,dashboards,future
 11486,2024-11-19t18:52:39z,2024-11-20t15:20:50z,closed,support,none
-11485,2024-11-19t17:36:08z,null,open,bug,hot-fix
-11485,2024-11-19t17:36:08z,null,open,typst,hot-fix
-11485,2024-11-19t17:36:08z,null,open,brand,hot-fix
+11485,2024-11-19t17:36:08z,2025-01-03t18:04:21z,closed,bug,hot-fix
+11485,2024-11-19t17:36:08z,2025-01-03t18:04:21z,closed,typst,hot-fix
+11485,2024-11-19t17:36:08z,2025-01-03t18:04:21z,closed,brand,hot-fix
 11481,2024-11-19t14:56:09z,null,open,bug,none
 11481,2024-11-19t14:56:09z,null,open,websites,none
 11481,2024-11-19t14:56:09z,null,open,website-navigation,none
@@ -1281,7 +1285,6 @@ number,created,closed,state,label,milestone
 10291,2024-07-14t12:34:32z,2024-08-30t14:42:50z,closed,latex,v1.6
 10290,2024-07-13t20:34:30z,2024-07-22t14:48:13z,closed,bug,none
 10290,2024-07-13t20:34:30z,2024-07-22t14:48:13z,closed,needs-repro,none
-10289,2024-07-13t19:04:34z,null,open,bug,none
 10289,2024-07-13t19:04:34z,null,open,enhancement,none
 10285,2024-07-12t20:40:25z,2024-10-24t21:44:04z,closed,bug,v1.6
 10285,2024-07-12t20:40:25z,2024-10-24t21:44:04z,closed,books,v1.6

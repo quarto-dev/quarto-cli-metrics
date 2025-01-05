@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone
+11789,2025-01-04t20:24:25z,null,open,bug,none
+11789,2025-01-04t20:24:25z,null,open,hugo,none
+11788,2025-01-04t17:46:57z,null,open,bug,none
+11787,2025-01-04t16:28:47z,null,open,bug,none
 11782,2025-01-03t19:37:15z,null,open,bug,none
 11776,2025-01-03t12:52:42z,null,open,lint,future
 11775,2025-01-03t09:26:24z,2025-01-03t12:57:31z,closed,duplicate,none
@@ -620,6 +624,7 @@ number,created,closed,state,label,milestone
 10977,2024-10-04t20:55:28z,null,open,enhancement,none
 10977,2024-10-04t20:55:28z,null,open,julia,none
 10971,2024-10-04t10:26:56z,2024-10-04t15:28:36z,closed,support,none
+10969,2024-10-04t08:19:17z,null,open,bug,future
 10969,2024-10-04t08:19:17z,null,open,diagrams-mermaid,future
 10969,2024-10-04t08:19:17z,null,open,publishing-confluence,future
 10968,2024-10-04t01:19:36z,2024-10-04t15:32:02z,closed,support,none

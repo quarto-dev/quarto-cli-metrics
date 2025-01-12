@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone
+11845,2025-01-11t17:20:48z,2025-01-11t18:13:10z,closed,bug,none
+11845,2025-01-11t17:20:48z,2025-01-11t18:13:10z,closed,upstream,none
+11845,2025-01-11t17:20:48z,2025-01-11t18:13:10z,closed,pandoc,none
+11845,2025-01-11t17:20:48z,2025-01-11t18:13:10z,closed,math,none
 11839,2025-01-10t13:49:30z,null,open,bug,none
 11839,2025-01-10t13:49:30z,null,open,needs-repro,none
 11836,2025-01-10t10:33:54z,null,open,enhancement,future

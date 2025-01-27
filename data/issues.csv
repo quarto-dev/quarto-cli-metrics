@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone
+11955,2025-01-26t09:09:10z,2025-01-26t09:31:27z,closed,support,none
 11953,2025-01-25t10:56:53z,2025-01-25t14:20:36z,closed,support,none
 11951,2025-01-24t20:18:23z,null,open,crossref,future
 11951,2025-01-24t20:18:23z,null,open,tables,future
@@ -30,7 +31,6 @@ number,created,closed,state,label,milestone
 11929,2025-01-22t15:45:32z,null,open,bug,none
 11929,2025-01-22t15:45:32z,null,open,backport,none
 11929,2025-01-22t15:45:32z,null,open,brand,none
-11931,2025-01-22t09:03:11z,2025-01-24t09:24:45z,closed,knitr,none
 11931,2025-01-22t09:03:11z,2025-01-24t09:24:45z,closed,support,none
 11923,2025-01-21t21:25:20z,null,open,bug,none
 11923,2025-01-21t21:25:20z,null,open,html,none
@@ -3738,7 +3738,6 @@ number,created,closed,state,label,milestone
 7953,2023-12-18t17:00:54z,null,open,crossref,future
 7945,2023-12-18t11:34:32z,2023-12-18t17:02:34z,closed,bug,v1.4
 7945,2023-12-18t11:34:32z,2023-12-18t17:02:34z,closed,lua,v1.4
-7941,2023-12-18t05:05:48z,2023-12-18t05:43:33z,closed,computations,none
 7941,2023-12-18t05:05:48z,2023-12-18t05:43:33z,closed,support,none
 7939,2023-12-18t00:29:52z,2024-10-22t22:13:39z,closed,documentation,v1.6
 7937,2023-12-17t17:21:46z,2023-12-18t18:50:03z,closed,bug,v1.4

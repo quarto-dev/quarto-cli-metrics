@@ -1,5 +1,7 @@
 number,created,closed,state,label,milestone
+12004,2025-02-01t05:06:00z,null,open,bug,none
 12003,2025-01-31t22:39:36z,null,open,bug,none
+12003,2025-01-31t22:39:36z,null,open,publishing-github,none
 11996,2025-01-31t05:37:22z,2025-01-31t05:38:08z,closed,duplicate,none
 11994,2025-01-30t19:40:58z,null,open,enhancement,future
 11994,2025-01-30t19:40:58z,null,open,websites,future
@@ -119,7 +121,6 @@ number,created,closed,state,label,milestone
 11878,2025-01-15t19:32:02z,2025-01-24t19:48:14z,closed,tables,none
 11878,2025-01-15t19:32:02z,2025-01-24t19:48:14z,closed,latex,none
 11868,2025-01-15t19:21:33z,null,open,bug,none
-11868,2025-01-15t19:21:33z,null,open,needs-repro,none
 11868,2025-01-15t19:21:33z,null,open,brand,none
 11867,2025-01-15t18:24:04z,null,open,bug,none
 11867,2025-01-15t18:24:04z,null,open,tables,none
@@ -151,7 +152,6 @@ number,created,closed,state,label,milestone
 11845,2025-01-11t17:20:48z,2025-01-11t18:13:10z,closed,pandoc,none
 11845,2025-01-11t17:20:48z,2025-01-11t18:13:10z,closed,math,none
 11839,2025-01-10t13:49:30z,null,open,bug,none
-11839,2025-01-10t13:49:30z,null,open,needs-repro,none
 11836,2025-01-10t10:33:54z,null,open,enhancement,future
 11836,2025-01-10t10:33:54z,null,open,books,future
 11835,2025-01-10t10:19:40z,2025-01-10t22:11:33z,closed,bug,v1.7

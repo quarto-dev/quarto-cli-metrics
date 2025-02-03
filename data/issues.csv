@@ -1,7 +1,6 @@
 number,created,closed,state,label,milestone
-12004,2025-02-01t05:06:00z,null,open,bug,none
-12003,2025-01-31t22:39:36z,null,open,bug,none
-12003,2025-01-31t22:39:36z,null,open,publishing-github,none
+12004,2025-02-01t05:06:00z,2025-02-02t18:17:42z,closed,support,none
+12003,2025-01-31t22:39:36z,2025-02-02t19:03:38z,closed,support,none
 11996,2025-01-31t05:37:22z,2025-01-31t05:38:08z,closed,duplicate,none
 11994,2025-01-30t19:40:58z,null,open,enhancement,future
 11994,2025-01-30t19:40:58z,null,open,websites,future

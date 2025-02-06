@@ -1,5 +1,14 @@
 number,created,closed,state,label,milestone
+12029,2025-02-05t16:08:29z,2025-02-05t17:22:09z,closed,support,none
+12028,2025-02-05t13:18:42z,null,open,bug,none
+12028,2025-02-05t13:18:42z,null,open,needs-repro,none
+12028,2025-02-05t13:18:42z,null,open,julia,none
+12027,2025-02-05t07:11:33z,null,open,bug,none
+12027,2025-02-05t07:11:33z,null,open,listings,none
+12027,2025-02-05t07:11:33z,null,open,themes,none
 12022,2025-02-04t17:52:52z,null,open,bug,none
+12022,2025-02-04t17:52:52z,null,open,tables,none
+12022,2025-02-04t17:52:52z,null,open,docx,none
 12021,2025-02-04t16:12:50z,2025-02-04t16:45:01z,closed,support,none
 12018,2025-02-03t23:49:01z,null,open,none,none
 12017,2025-02-03t22:46:58z,null,open,bug,none

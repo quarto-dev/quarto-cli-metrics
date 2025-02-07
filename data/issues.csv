@@ -1,4 +1,9 @@
 number,created,closed,state,label,milestone
+12041,2025-02-06t21:03:23z,null,open,support,none
+12038,2025-02-06t19:30:10z,null,open,bug,none
+12038,2025-02-06t19:30:10z,null,open,needs-repro,none
+12036,2025-02-06t18:22:12z,2025-02-06t19:09:18z,closed,support,none
+12035,2025-02-06t11:22:45z,null,open,bug,none
 12029,2025-02-05t16:08:29z,2025-02-05t17:22:09z,closed,support,none
 12028,2025-02-05t13:18:42z,null,open,bug,none
 12028,2025-02-05t13:18:42z,null,open,needs-repro,none
@@ -15,6 +20,7 @@ number,created,closed,state,label,milestone
 12017,2025-02-03t22:46:58z,null,open,observable-js,none
 12017,2025-02-03t22:46:58z,null,open,dashboards,none
 12016,2025-02-03t17:23:21z,null,open,bug,none
+12016,2025-02-03t17:23:21z,null,open,websites,none
 12016,2025-02-03t17:23:21z,null,open,html,none
 12014,2025-02-03t15:58:03z,null,open,bug,none
 12014,2025-02-03t15:58:03z,null,open,html,none
@@ -113,9 +119,9 @@ number,created,closed,state,label,milestone
 11897,2025-01-18t22:16:53z,null,open,enhancement,none
 11897,2025-01-18t22:16:53z,null,open,yaml-validation,none
 11895,2025-01-18t09:58:19z,2025-01-18t10:52:15z,closed,support,none
-11893,2025-01-17t20:26:56z,null,open,enhancement,v1.7
-11893,2025-01-17t20:26:56z,null,open,pptx,v1.7
-11893,2025-01-17t20:26:56z,null,open,shortcodes,v1.7
+11893,2025-01-17t20:26:56z,2025-02-06t21:17:48z,closed,enhancement,v1.7
+11893,2025-01-17t20:26:56z,2025-02-06t21:17:48z,closed,pptx,v1.7
+11893,2025-01-17t20:26:56z,2025-02-06t21:17:48z,closed,shortcodes,v1.7
 11892,2025-01-17t19:07:23z,null,open,documentation,none
 11890,2025-01-17t15:31:26z,null,open,bug,v1.7
 11890,2025-01-17t15:31:26z,null,open,crossref,v1.7

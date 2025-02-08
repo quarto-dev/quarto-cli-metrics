@@ -1,7 +1,11 @@
 number,created,closed,state,label,milestone
+12044,2025-02-07t09:52:59z,null,open,bug,none
+12044,2025-02-07t09:52:59z,null,open,yaml-validation,none
+12044,2025-02-07t09:52:59z,null,open,triaged-to,none
+12042,2025-02-07t08:04:37z,null,open,bug,none
+12042,2025-02-07t08:04:37z,null,open,jupyter,none
 12041,2025-02-06t21:03:23z,null,open,support,none
-12038,2025-02-06t19:30:10z,null,open,bug,none
-12038,2025-02-06t19:30:10z,null,open,needs-repro,none
+12038,2025-02-06t19:30:10z,2025-02-07t16:47:47z,closed,duplicate,none
 12036,2025-02-06t18:22:12z,2025-02-06t19:09:18z,closed,support,none
 12035,2025-02-06t11:22:45z,null,open,bug,none
 12029,2025-02-05t16:08:29z,2025-02-05t17:22:09z,closed,support,none

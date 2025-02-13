@@ -1,10 +1,15 @@
 number,created,closed,state,label,milestone
+12069,2025-02-12t15:53:02z,2025-02-12t16:13:21z,closed,duplicate,none
+12067,2025-02-12t09:56:00z,2025-02-12t10:05:22z,closed,duplicate,none
+12066,2025-02-12t03:03:32z,null,open,bug,none
+12066,2025-02-12t03:03:32z,null,open,listings,none
 12065,2025-02-11t20:27:44z,null,open,bug,none
 12065,2025-02-11t20:27:44z,null,open,triaged-to,none
 12065,2025-02-11t20:27:44z,null,open,shortcodes,none
 12063,2025-02-11t16:29:23z,null,open,bug,none
 12063,2025-02-11t16:29:23z,null,open,books,none
 12061,2025-02-11t13:21:46z,null,open,bug,v1.7
+12061,2025-02-11t13:21:46z,null,open,upstream,v1.7
 12061,2025-02-11t13:21:46z,null,open,jupyter,v1.7
 12059,2025-02-11t11:11:09z,null,open,bug,none
 12059,2025-02-11t11:11:09z,null,open,needs-repro,none
@@ -17,7 +22,8 @@ number,created,closed,state,label,milestone
 12053,2025-02-10t14:46:26z,null,open,python-setup,none
 12052,2025-02-10t12:55:21z,null,open,bug,none
 12052,2025-02-10t12:55:21z,null,open,listings,none
-12060,2025-02-10t08:18:13z,null,open,none,none
+12060,2025-02-10t08:18:13z,null,open,plotly,none
+12060,2025-02-10t08:18:13z,null,open,math,none
 12048,2025-02-09t00:44:08z,null,open,bug,none
 12044,2025-02-07t09:52:59z,null,open,bug,v1.7
 12044,2025-02-07t09:52:59z,null,open,yaml-validation,v1.7

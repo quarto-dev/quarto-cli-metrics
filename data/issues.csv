@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone
+12096,2025-02-15t15:57:09z,null,open,bug,none
+12096,2025-02-15t15:57:09z,null,open,latex,none
+12095,2025-02-15t15:30:38z,null,open,bug,none
+12095,2025-02-15t15:30:38z,null,open,docx,none
 12091,2025-02-14t14:31:59z,null,open,documentation,none
 12087,2025-02-14t10:29:48z,2025-02-14t10:42:08z,closed,support,none
 12085,2025-02-14t08:45:31z,2025-02-14t09:39:53z,closed,duplicate,none

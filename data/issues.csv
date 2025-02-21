@@ -3638,8 +3638,8 @@ number,created,closed,state,label,milestone
 8176,2024-01-08t21:30:44z,null,open,dashboards,v1.7
 8174,2024-01-08t19:56:19z,2024-01-09t19:10:58z,closed,bug,v1.4
 8173,2024-01-08t18:27:16z,2024-01-08t19:04:41z,closed,support,none
-8170,2024-01-08t16:46:53z,null,open,early-in-release,v1.7
-8170,2024-01-08t16:46:53z,null,open,maintenance,v1.7
+8170,2024-01-08t16:46:53z,null,open,early-in-release,future
+8170,2024-01-08t16:46:53z,null,open,maintenance,future
 8168,2024-01-08t16:28:53z,2024-01-08t18:26:23z,closed,bug,v1.4
 8168,2024-01-08t16:28:53z,2024-01-08t18:26:23z,closed,ojs-engine,v1.4
 8167,2024-01-08t16:23:51z,2024-02-26t15:12:02z,closed,enhancement,v1.5

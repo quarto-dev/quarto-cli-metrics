@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone
+12154,2025-02-25t17:08:41z,2025-02-25t17:24:06z,closed,duplicate,none
 12148,2025-02-24t16:20:52z,2025-02-24t16:52:23z,closed,bug,hot-fix
 12148,2025-02-24t16:20:52z,2025-02-24t16:52:23z,closed,backport,hot-fix
 12147,2025-02-24t13:36:44z,null,open,needs-discussion,v1.7
@@ -12,7 +13,7 @@ number,created,closed,state,label,milestone
 12138,2025-02-21t22:08:51z,2025-02-21t23:33:52z,closed,duplicate,none
 12137,2025-02-21t16:25:08z,2025-02-21t17:47:48z,closed,support,none
 12136,2025-02-21t15:11:30z,null,open,bug,none
-12136,2025-02-21t15:11:30z,null,open,needs-repro,none
+12136,2025-02-21t15:11:30z,null,open,books,none
 12134,2025-02-21t14:55:15z,2025-02-21t15:31:16z,closed,enhancement,v1.7
 12134,2025-02-21t14:55:15z,2025-02-21t15:31:16z,closed,brand,v1.7
 12133,2025-02-20t21:23:26z,2025-02-21t14:17:14z,closed,support,none
@@ -177,9 +178,9 @@ number,created,closed,state,label,milestone
 11933,2025-01-22t20:53:59z,null,open,backport,none
 11933,2025-01-22t20:53:59z,null,open,typst,none
 11933,2025-01-22t20:53:59z,null,open,brand,none
-11932,2025-01-22t19:07:43z,2025-02-24t18:16:58z,closed,bug,future
-11932,2025-01-22t19:07:43z,2025-02-24t18:16:58z,closed,upstream,future
-11932,2025-01-22t19:07:43z,2025-02-24t18:16:58z,closed,tables,future
+11932,2025-01-22t19:07:43z,2025-02-24t18:16:58z,closed,bug,v1.7
+11932,2025-01-22t19:07:43z,2025-02-24t18:16:58z,closed,upstream,v1.7
+11932,2025-01-22t19:07:43z,2025-02-24t18:16:58z,closed,tables,v1.7
 11929,2025-01-22t15:45:32z,null,open,bug,none
 11929,2025-01-22t15:45:32z,null,open,backport,none
 11929,2025-01-22t15:45:32z,null,open,brand,none
@@ -465,10 +466,10 @@ number,created,closed,state,label,milestone
 11612,2024-12-04t09:36:22z,null,open,templates,future
 11611,2024-12-04t01:46:56z,null,open,bug,none
 11611,2024-12-04t01:46:56z,null,open,third-party,none
-11610,2024-12-04t01:38:57z,2025-02-24t18:16:59z,closed,bug,future
-11610,2024-12-04t01:38:57z,2025-02-24t18:16:59z,closed,upstream,future
-11610,2024-12-04t01:38:57z,2025-02-24t18:16:59z,closed,tables,future
-11610,2024-12-04t01:38:57z,2025-02-24t18:16:59z,closed,typst,future
+11610,2024-12-04t01:38:57z,2025-02-24t18:16:59z,closed,bug,v1.7
+11610,2024-12-04t01:38:57z,2025-02-24t18:16:59z,closed,upstream,v1.7
+11610,2024-12-04t01:38:57z,2025-02-24t18:16:59z,closed,tables,v1.7
+11610,2024-12-04t01:38:57z,2025-02-24t18:16:59z,closed,typst,v1.7
 11609,2024-12-03t22:42:13z,2024-12-05t17:57:15z,closed,support,none
 11604,2024-12-02t16:39:46z,2024-12-03t19:12:43z,closed,documentation,hot-fix
 11604,2024-12-02t16:39:46z,2024-12-03t19:12:43z,closed,brand,hot-fix

@@ -1,4 +1,9 @@
 number,created,closed,state,label,milestone
+12159,2025-02-26t17:40:18z,null,open,enhancement,v1.7
+12159,2025-02-26t17:40:18z,null,open,themes,v1.7
+12159,2025-02-26t17:40:18z,null,open,brand,v1.7
+12158,2025-02-26t16:22:47z,null,open,bug,none
+12158,2025-02-26t16:22:47z,null,open,revealjs,none
 12154,2025-02-25t17:08:41z,2025-02-25t17:24:06z,closed,duplicate,none
 12148,2025-02-24t16:20:52z,2025-02-24t16:52:23z,closed,bug,hot-fix
 12148,2025-02-24t16:20:52z,2025-02-24t16:52:23z,closed,backport,hot-fix

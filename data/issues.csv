@@ -1,9 +1,15 @@
 number,created,closed,state,label,milestone
+12174,2025-02-27t18:44:55z,null,open,bug,v1.7
+12174,2025-02-27t18:44:55z,null,open,observable-js,v1.7
+12167,2025-02-27t14:03:59z,null,open,bug,future
+12166,2025-02-27t14:00:30z,2025-02-27t14:05:26z,closed,support,none
+12164,2025-02-27t13:01:11z,null,open,documentation,none
+12164,2025-02-27t13:01:11z,null,open,triaged-to,none
 12159,2025-02-26t17:40:18z,null,open,enhancement,v1.7
 12159,2025-02-26t17:40:18z,null,open,themes,v1.7
 12159,2025-02-26t17:40:18z,null,open,brand,v1.7
-12158,2025-02-26t16:22:47z,null,open,bug,none
-12158,2025-02-26t16:22:47z,null,open,revealjs,none
+12158,2025-02-26t16:22:47z,2025-02-27t15:03:39z,closed,needs-repro,none
+12158,2025-02-26t16:22:47z,2025-02-27t15:03:39z,closed,support,none
 12154,2025-02-25t17:08:41z,2025-02-25t17:24:06z,closed,duplicate,none
 12148,2025-02-24t16:20:52z,2025-02-24t16:52:23z,closed,bug,hot-fix
 12148,2025-02-24t16:20:52z,2025-02-24t16:52:23z,closed,backport,hot-fix
@@ -6999,6 +7005,8 @@ number,created,closed,state,label,milestone
 4376,2023-02-16t08:48:39z,2023-12-12t18:44:41z,closed,diagrams-mermaid,v1.4
 4374,2023-02-16t04:15:00z,null,open,bug,future
 4374,2023-02-16t04:15:00z,null,open,third-party,future
+4374,2023-02-16t04:15:00z,null,open,jupyter,future
+4374,2023-02-16t04:15:00z,null,open,figures,future
 4373,2023-02-16t00:43:04z,2023-12-12t15:50:20z,closed,bug,v1.4
 4373,2023-02-16t00:43:04z,2023-12-12t15:50:20z,closed,triaged-to,v1.4
 4371,2023-02-15t20:23:32z,2023-02-28t18:44:22z,closed,bug,v1.3

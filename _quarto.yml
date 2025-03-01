@@ -1,10 +1,6 @@
 project: 
   type: default
   output-dir: _site
-  pre-render:
-    - assets/scripts/issues.sh
-    - assets/scripts/discussions.sh
-    - assets/scripts/releases.sh
 
 theme:
   - cosmo

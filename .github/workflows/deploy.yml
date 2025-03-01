@@ -1,14 +1,14 @@
 name: Deploy
 
 on:
-  schedule:
-    - cron: '0 1 * * *'
+  workflow_run:
+    workflows: [Data]
+    types:
+      - completed
   workflow_dispatch:
-
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+  release:
+    types:
+      - published
 
 concurrency:
   group: "pages"
@@ -17,6 +17,10 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -34,11 +38,13 @@ jobs:
           python-version: '3.12'
           cache: 'pip'
 
+      - name: Install dependencies
+        shell: bash
+        run: pip install -r requirements.txt
+
       - name: Render Quarto Project and push to branch
         shell: bash
-        run: |
-          pip install -r requirements.txt
-          quarto render index.qmd
+        run: quarto render index.qmd
 
       - uses: actions/configure-pages@v5
 
@@ -49,6 +55,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-      
-      
-      

@@ -169,13 +169,16 @@ issues_df_period_labels = issues_df_period \
     ) \
     .with_columns(pl.col("label").str.to_uppercase()) \
     .group_by("label") \
-    .agg(pl.col("number").n_unique().alias("unique_count")) \
-    .sort("unique_count", descending=True) \
+    .agg(
+        pl.col("number").n_unique().alias("unique_count"),
+        pl.col("reactions").n_unique().alias("reactions_count")
+    ) \
+    .sort(["unique_count", "reactions_count"], descending=True) \
     .limit(10)
 
 gt.GT(data=issues_df_period_labels) \
-    .fmt_number(columns="unique_count", compact=True, decimals=0) \
-    .cols_label(unique_count="Count") \
+    .fmt_number(columns=["unique_count", "reactions_count"], compact=True, decimals=0) \
+    .cols_label(unique_count="Count", reactions_count="👍") \
     .opt_all_caps() \
     .tab_options(table_width="100%") \
     .tab_source_note(source_note = 'Only issues with labels "bug" and "enhancement" are included.')

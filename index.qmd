@@ -304,7 +304,7 @@ yearly_overview = issues_df \
     .with_columns(
         (
             pl.col("unique_count").map_elements(number) + "\n(" + pl.col("unique_count_normalised").round(2).cast(pl.Utf8) + " / day)"
-        ).alias("label")  
+        ).alias("label")
     )
 
 (
@@ -524,7 +524,6 @@ releases_dates_df_period = releases_dates_df \
 
 ### Column {width=50%}
 
-:::: {.card title="Top Labels by Number of Issues"}
 
 ```{python}
 labels_to_exclude = [
@@ -544,27 +543,42 @@ milestones_labels_df = issues_wide_df \
         pl.when(pl.col("label").is_in(["bug"])).then(pl.lit(True)).otherwise(pl.lit(False)).any().alias("bug"),
         pl.when(pl.col("label").is_in(["enhancement"])).then(pl.lit(True)).otherwise(pl.lit(False)).any().alias("enhancement"),
         pl.col("label").alias("label"),
-        pl.col("milestone").alias("milestone")
+        pl.col("milestone").alias("milestone"),
+        pl.col("reactions").alias("reactions")
     ) \
-    .explode(["label", "milestone"]) \
+    .explode(["label", "milestone", "reactions"]) \
     .filter(pl.col("label").is_in(labels_to_exclude).not_()) \
     .melt(
-        id_vars=["number", "label", "milestone"],
+        id_vars=["number", "label", "milestone", "reactions"],
         value_vars=["bug", "enhancement"],
         variable_name="type",
         value_name="value"
     ) \
     .filter(pl.col("value")) \
     .group_by(["label", "type"]) \
-    .agg(pl.col("number").count().alias("count")) \
+    .agg(
+        pl.col("number").count().alias("count"),
+        pl.col("reactions").sum().alias("reactions")
+    ) \
     .group_by(["label"]) \
     .agg(
         pl.col("count").sum().alias("count_label"),
         pl.col("type").alias("type"),
-        pl.col("count").alias("count")
+        pl.col("count").alias("count"),
+        pl.col("reactions").sum().alias("count_reactions")
     ) \
-    .explode(["type", "count"]) \
-    .sort(["count_label", "label"], descending=[False, True]) \
+    .explode(["type", "count"])
+```
+
+:::: {.card title="Top 25 Labels"}
+
+::::: {.panel-tabset}
+
+## By Number of Issues
+
+```{python}
+milestones_labels_number_df = milestones_labels_df \
+    .sort(["count_label", "count_reactions", "label"], descending=[False, False, True]) \
     .with_columns(
         (pl.col("label") + " (" + pl.col("count_label").cast(pl.String) + ")")
             .str.to_uppercase().cast(pl.datatypes.Categorical)
@@ -576,13 +590,12 @@ milestones_labels_df = issues_wide_df \
             .otherwise(pl.col("count"))
             .alias("count")
     )
-
 (
-    ggplot(data=milestones_labels_df) +
+    ggplot(data=milestones_labels_number_df) +
     aes(x="label", y="count") +
     geom_col(mapping=aes(fill="type"), width=0.5) +
     geom_text(
-        data=milestones_labels_df \
+        data=milestones_labels_number_df \
             .select(["label", "count_label"]) \
             .unique() \
             .with_columns(pl.lit(0).alias("count")),
@@ -591,7 +604,7 @@ milestones_labels_df = issues_wide_df \
         nudge_x=0.45
     ) +
     geom_text(
-        data=milestones_labels_df \
+        data=milestones_labels_number_df \
             .with_columns(
                 pl.when(pl.col("type").is_in(["bug"])).then((pl.col("count")) - 0.75).otherwise(pl.col("count") + 0.75).alias("count_type")
             ),
@@ -603,7 +616,7 @@ milestones_labels_df = issues_wide_df \
     scale_y_continuous(
         labels=number_formatter,
         expand=(0, 2, 0, 2),
-        limits=[-milestones_labels_df['count'].abs().max() + 1, milestones_labels_df['count'].abs().max() + 1]
+        limits=[-milestones_labels_number_df['count'].abs().max() + 1, milestones_labels_number_df['count'].abs().max() + 1]
     ) +
     scale_fill_manual(
         labels=to_title_case,
@@ -626,5 +639,73 @@ milestones_labels_df = issues_wide_df \
     )
 )
 ```
+
+## By Number of Reactions
+
+```{python}
+milestones_labels_reaction_df = milestones_labels_df \
+    .sort(["count_reactions", "count_label", "label"], descending=[False, False, True]) \
+    .with_columns(
+        (pl.col("label") + " (" + pl.col("count_label").cast(pl.String) + ")")
+            .str.to_uppercase().cast(pl.datatypes.Categorical)
+    ) \
+    .filter(pl.col("label").is_in(pl.col("label").cat.get_categories().tail(25))) \
+    .with_columns(
+        pl.when(pl.col("type").is_in(["bug"]))
+            .then((pl.col("count")) * -1)
+            .otherwise(pl.col("count"))
+            .alias("count")
+    )
+(
+    ggplot(data=milestones_labels_reaction_df) +
+    aes(x="label", y="count") +
+    geom_col(mapping=aes(fill="type"), width=0.5) +
+    geom_text(
+        data=milestones_labels_reaction_df \
+            .select(["label", "count_label"]) \
+            .unique() \
+            .with_columns(pl.lit(0).alias("count")),
+        mapping=aes(label="label"),
+        size=5,
+        nudge_x=0.45
+    ) +
+    geom_text(
+        data=milestones_labels_reaction_df \
+            .with_columns(
+                pl.when(pl.col("type").is_in(["bug"])).then((pl.col("count")) - 0.75).otherwise(pl.col("count") + 0.75).alias("count_type")
+            ),
+        mapping=aes(label="abs(count)", y="count_type", fill="type"),
+        format_string="{:,}",
+        size=5
+    ) +
+    scale_x_discrete(expand=(0, 0, 0.05, 0)) +
+    scale_y_continuous(
+        labels=number_formatter,
+        expand=(0, 2, 0, 2),
+        limits=[-milestones_labels_reaction_df['count'].abs().max() + 1, milestones_labels_reaction_df['count'].abs().max() + 1]
+    ) +
+    scale_fill_manual(
+        labels=to_title_case,
+        values=["#d73a4a", "#a2eeef"],
+        breaks=["bug", "enhancement"]
+    ) +
+    labs(
+        x="",
+        y="",
+        fill="",
+        caption='Only opened issues with milestone "future" or no milestone are included.'
+    ) +
+    coord_flip() +
+    theme(
+        axis_line=element_blank(),
+        axis_ticks=element_blank(),
+        axis_text=element_blank(),
+        panel_grid=element_blank(),
+        legend_title=element_blank()
+    )
+)
+```
+
+:::::
 
 ::::

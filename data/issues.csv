@@ -2692,8 +2692,8 @@ number,created,closed,state,label,milestone,reactions
 9233,2024-03-29t18:53:51z,null,open,needs-discussion,future,0
 9230,2024-03-29t15:41:44z,null,open,enhancement,future,0
 9230,2024-03-29t15:41:44z,null,open,projects,future,0
-9228,2024-03-29t11:22:19z,2024-05-31t10:58:57z,closed,bug,v1.5,1
-9228,2024-03-29t11:22:19z,2024-05-31t10:58:57z,closed,publishing-quartopub,v1.5,1
+9228,2024-03-29t11:22:19z,2024-05-31t10:58:57z,closed,bug,v1.5,2
+9228,2024-03-29t11:22:19z,2024-05-31t10:58:57z,closed,publishing-quartopub,v1.5,2
 9224,2024-03-28t23:58:41z,null,open,bug,future,0
 9224,2024-03-28t23:58:41z,null,open,file-systems,future,0
 9224,2024-03-28t23:58:41z,null,open,embed,future,0

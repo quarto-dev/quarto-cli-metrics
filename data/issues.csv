@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone,reactions
+12191,2025-03-02t16:19:33z,2025-03-02t16:53:06z,closed,support,none,0
 12187,2025-03-01t01:24:14z,null,open,support,none,0
 12186,2025-03-01t00:43:30z,2025-03-01t07:08:48z,closed,support,none,0
 12184,2025-02-28t15:10:34z,2025-02-28t15:53:26z,closed,duplicate,none,0
@@ -2893,8 +2894,8 @@ number,created,closed,state,label,milestone,reactions
 9031,2024-03-10t18:01:31z,2024-03-11t14:04:11z,closed,duplicate,none,0
 9016,2024-03-08t15:12:10z,null,open,bug,future,0
 9016,2024-03-08t15:12:10z,null,open,latex,future,0
-9015,2024-03-08t14:06:07z,null,open,enhancement,future,0
-9015,2024-03-08t14:06:07z,null,open,websites,future,0
+9015,2024-03-08t14:06:07z,null,open,enhancement,future,1
+9015,2024-03-08t14:06:07z,null,open,websites,future,1
 9017,2024-03-08t11:15:40z,2024-03-08t17:33:54z,closed,revealjs,none,0
 9017,2024-03-08t11:15:40z,2024-03-08t17:33:54z,closed,themes,none,0
 9017,2024-03-08t11:15:40z,2024-03-08t17:33:54z,closed,support,none,0
@@ -7318,7 +7319,7 @@ number,created,closed,state,label,milestone,reactions
 3919,2023-01-10t15:40:05z,null,open,documentation,future,0
 3919,2023-01-10t15:40:05z,null,open,enhancement,future,0
 3919,2023-01-10t15:40:05z,null,open,yaml-validation,future,0
-3917,2023-01-10t14:46:11z,null,open,enhancement,future,14
+3917,2023-01-10t14:46:11z,null,open,enhancement,future,15
 3915,2023-01-10t12:18:47z,2023-01-10t13:29:57z,closed,rstudio,none,0
 3915,2023-01-10t12:18:47z,2023-01-10t13:29:57z,closed,support,none,0
 3916,2023-01-10t11:59:57z,2023-01-25t09:07:48z,closed,needs-repro,v1.3,0

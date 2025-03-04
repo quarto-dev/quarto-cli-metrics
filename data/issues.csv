@@ -1,7 +1,14 @@
 number,created,closed,state,label,milestone,reactions
+12197,2025-03-03t17:01:00z,null,open,bug,future,0
+12197,2025-03-03t17:01:00z,null,open,jupyter,future,0
+12197,2025-03-03t17:01:00z,null,open,julia,future,0
+12197,2025-03-03t17:01:00z,null,open,ipynb-format,future,0
+12194,2025-03-03t10:17:17z,null,open,enhancement,v1.7,0
+12194,2025-03-03t10:17:17z,null,open,latex,v1.7,0
 12191,2025-03-02t16:19:33z,2025-03-02t16:53:06z,closed,support,none,0
 12187,2025-03-01t01:24:14z,null,open,support,none,0
 12186,2025-03-01t00:43:30z,2025-03-01t07:08:48z,closed,support,none,0
+12195,2025-02-28t15:15:04z,2025-03-03t15:07:43z,closed,none,none,0
 12184,2025-02-28t15:10:34z,2025-02-28t15:53:26z,closed,duplicate,none,0
 12181,2025-02-28t14:32:43z,null,open,documentation,v1.7,0
 12180,2025-02-28t14:29:10z,null,open,documentation,v1.7,0
@@ -5214,7 +5221,7 @@ number,created,closed,state,label,milestone,reactions
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,bug,v1.4,0
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,triaged-to,v1.4,0
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,includes,v1.4,0
-6518,2023-08-14t16:54:22z,null,open,epic,future,11
+6518,2023-08-14t16:54:22z,null,open,epic,future,12
 6516,2023-08-14t10:31:28z,2023-08-14t16:05:44z,closed,enhancement,v1.4,0
 6516,2023-08-14t10:31:28z,2023-08-14t16:05:44z,closed,ojs-engine,v1.4,0
 6509,2023-08-13t04:22:56z,null,open,enhancement,future,2
@@ -6841,7 +6848,7 @@ number,created,closed,state,label,milestone,reactions
 4586,2023-03-01t21:16:43z,2023-03-02t00:12:46z,closed,bug,v1.3,0
 4585,2023-03-01t19:54:37z,2023-03-06t13:30:13z,closed,bug,v1.3,0
 4585,2023-03-01t19:54:37z,2023-03-06t13:30:13z,closed,needs-repro,v1.3,0
-4583,2023-03-01t17:58:29z,null,open,bug,future,0
+4583,2023-03-01t17:58:29z,null,open,bug,future,1
 4578,2023-03-01t14:48:25z,2023-03-02t15:21:45z,closed,bug,v1.3,0
 4575,2023-03-01t04:36:33z,2023-03-01t19:09:14z,closed,bug,none,0
 4575,2023-03-01t04:36:33z,2023-03-01t19:09:14z,closed,needs-repro,none,0

@@ -1,4 +1,7 @@
 number,created,closed,state,label,milestone,reactions
+12245,2025-03-08t12:11:49z,null,open,bug,none,0
+12245,2025-03-08t12:11:49z,null,open,typst,none,0
+12245,2025-03-08t12:11:49z,null,open,bibliography,none,0
 12239,2025-03-07t21:55:45z,null,open,support,none,0
 12237,2025-03-07t16:55:04z,null,open,documentation,none,0
 12236,2025-03-07t16:30:09z,null,open,bug,v1.7,0
@@ -2383,7 +2386,7 @@ number,created,closed,state,label,milestone,reactions
 9601,2024-05-07t14:54:04z,null,open,crossref,future,0
 9601,2024-05-07t14:54:04z,null,open,pandoc,future,0
 9601,2024-05-07t14:54:04z,null,open,bibliography,future,0
-9598,2024-05-07t03:14:08z,2024-05-07t15:22:57z,closed,support,v1.5,0
+9598,2024-05-07t03:14:08z,2024-05-07t15:22:57z,closed,support,v1.5,1
 9593,2024-05-06t18:21:30z,2024-05-06t20:44:46z,closed,bug,v1.5,0
 9593,2024-05-06t18:21:30z,2024-05-06t20:44:46z,closed,latex,v1.5,0
 9593,2024-05-06t18:21:30z,2024-05-06t20:44:46z,closed,regression,v1.5,0

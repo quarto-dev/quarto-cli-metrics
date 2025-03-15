@@ -22,14 +22,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
         with:
-          python-version: '3.12'
-          cache: 'pip'
+          enable-cache: true
+          cache-dependency-glob: "uv.lock"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version-file: "pyproject.toml"
 
       - name: Install dependencies
         shell: bash
-        run: pip install -r requirements.txt
+        run: uv sync
 
       - name: Update data
         env:
@@ -50,7 +56,7 @@ jobs:
       - name: Tidy downloads data
         shell: bash
         run: |
-          ./assets/scripts/tidy_downloads.py
+          uv run ./assets/scripts/tidy_downloads.py
 
       - name: Commit / Push
         shell: bash

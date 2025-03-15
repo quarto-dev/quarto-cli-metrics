@@ -50,7 +50,7 @@ jobs:
 
       - name: Render Quarto Project and push to branch
         shell: bash
-        run: quarto render index.qmd
+        run: uv run quarto render index.qmd
 
       - uses: actions/configure-pages@v5
 

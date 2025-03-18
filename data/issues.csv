@@ -1,4 +1,16 @@
 number,created,closed,state,label,milestone,reactions
+12312,2025-03-17t20:30:36z,null,open,bug,none,0
+12310,2025-03-17t19:45:02z,null,open,bug,none,0
+12309,2025-03-17t16:43:23z,null,open,bug,v1.7,0
+12309,2025-03-17t16:43:23z,null,open,html,v1.7,0
+12309,2025-03-17t16:43:23z,null,open,themes,v1.7,0
+12308,2025-03-17t16:07:43z,null,open,bug,none,0
+12308,2025-03-17t16:07:43z,null,open,websites,none,0
+12308,2025-03-17t16:07:43z,null,open,shortcodes,none,0
+12307,2025-03-17t12:07:23z,null,open,bug,none,0
+12307,2025-03-17t12:07:23z,null,open,revealjs,none,0
+12307,2025-03-17t12:07:23z,null,open,tabsets,none,0
+12307,2025-03-17t12:07:23z,null,open,shiny,none,0
 12305,2025-03-16t22:31:06z,2025-03-16t23:23:48z,closed,support,none,0
 12303,2025-03-16t19:02:10z,null,open,bug,none,0
 12303,2025-03-16t19:02:10z,null,open,html,none,0
@@ -7198,8 +7210,8 @@ number,created,closed,state,label,milestone,reactions
 4233,2023-02-05t17:34:25z,null,open,revealjs,future,0
 4230,2023-02-05t10:57:50z,2023-02-07t13:54:01z,closed,bug,none,0
 4230,2023-02-05t10:57:50z,2023-02-07t13:54:01z,closed,needs-repro,none,0
-4227,2023-02-04t20:09:40z,null,open,enhancement,future,1
-4227,2023-02-04t20:09:40z,null,open,jupyter,future,1
+4227,2023-02-04t20:09:40z,null,open,enhancement,future,2
+4227,2023-02-04t20:09:40z,null,open,jupyter,future,2
 4225,2023-02-04t19:18:23z,2023-11-23t09:05:27z,closed,documentation,v1.4,1
 4224,2023-02-04t18:40:54z,2023-02-04t19:26:40z,closed,bug,none,0
 4223,2023-02-04t17:35:14z,2023-12-08t18:28:58z,closed,enhancement,v1.4,0

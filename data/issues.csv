@@ -146,9 +146,9 @@ number,created,closed,state,label,milestone,reactions
 12167,2025-02-27t14:03:59z,null,open,bug,future,0
 12166,2025-02-27t14:00:30z,2025-02-27t14:05:26z,closed,support,none,0
 12164,2025-02-27t13:01:11z,2025-02-28t10:47:26z,closed,documentation,none,0
-12159,2025-02-26t17:40:18z,null,open,enhancement,v1.7,0
-12159,2025-02-26t17:40:18z,null,open,themes,v1.7,0
-12159,2025-02-26t17:40:18z,null,open,brand,v1.7,0
+12159,2025-02-26t17:40:18z,2025-03-23t17:35:37z,closed,enhancement,v1.7,0
+12159,2025-02-26t17:40:18z,2025-03-23t17:35:37z,closed,themes,v1.7,0
+12159,2025-02-26t17:40:18z,2025-03-23t17:35:37z,closed,brand,v1.7,0
 12158,2025-02-26t16:22:47z,2025-02-27t15:03:39z,closed,needs-repro,none,0
 12158,2025-02-26t16:22:47z,2025-02-27t15:03:39z,closed,support,none,0
 12154,2025-02-25t17:08:41z,2025-02-25t17:24:06z,closed,duplicate,none,0

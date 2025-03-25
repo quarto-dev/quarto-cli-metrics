@@ -1,4 +1,12 @@
 number,created,closed,state,label,milestone,reactions
+12363,2025-03-24t20:36:34z,2025-03-24t20:56:08z,closed,support,none,0
+12362,2025-03-24t20:29:02z,null,open,bug,v1.7,0
+12362,2025-03-24t20:29:02z,null,open,knitr,v1.7,0
+12362,2025-03-24t20:29:02z,null,open,brand,v1.7,0
+12361,2025-03-24t20:20:32z,null,open,enhancement,none,0
+12360,2025-03-24t19:41:20z,null,open,bug,none,0
+12354,2025-03-24t14:17:41z,null,open,enhancement,v1.7,0
+12354,2025-03-24t14:17:41z,null,open,typst,v1.7,0
 12344,2025-03-21t18:48:29z,null,open,bug,v1.7,0
 12344,2025-03-21t18:48:29z,null,open,latex,v1.7,0
 12344,2025-03-21t18:48:29z,null,open,code-blocks,v1.7,0
@@ -5343,7 +5351,7 @@ number,created,closed,state,label,milestone,reactions
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,bug,v1.4,0
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,triaged-to,v1.4,0
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,includes,v1.4,0
-6518,2023-08-14t16:54:22z,null,open,epic,future,12
+6518,2023-08-14t16:54:22z,null,open,epic,future,13
 6516,2023-08-14t10:31:28z,2023-08-14t16:05:44z,closed,enhancement,v1.4,0
 6516,2023-08-14t10:31:28z,2023-08-14t16:05:44z,closed,ojs-engine,v1.4,0
 6509,2023-08-13t04:22:56z,null,open,enhancement,future,2

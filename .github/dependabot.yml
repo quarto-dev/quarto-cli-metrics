@@ -4,7 +4,11 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    labels:
+      - "Type: Dependencies :arrow_up:"
   - package-ecosystem: "uv"
     directory: "/"
     schedule:
       interval: "monthly"
+    labels:
+      - "Type: Dependencies :arrow_up:"

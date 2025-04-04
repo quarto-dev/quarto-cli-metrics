@@ -1,4 +1,18 @@
 number,created,closed,state,label,milestone,reactions
+12453,2025-04-03t21:34:45z,null,open,enhancement,v1.7,0
+12453,2025-04-03t21:34:45z,null,open,lua,v1.7,0
+12453,2025-04-03t21:34:45z,null,open,brand,v1.7,0
+12452,2025-04-03t18:56:09z,null,open,bug,none,0
+12452,2025-04-03t18:56:09z,null,open,needs-repro,none,0
+12449,2025-04-03t16:02:16z,null,open,bug,v1.7,0
+12449,2025-04-03t16:02:16z,null,open,lua,v1.7,0
+12449,2025-04-03t16:02:16z,null,open,asciidoc,v1.7,0
+12445,2025-04-03t12:30:35z,null,open,bug,none,0
+12441,2025-04-03t09:40:45z,2025-04-03t18:13:10z,closed,bug,v1.7,0
+12441,2025-04-03t09:40:45z,2025-04-03t18:13:10z,closed,asciidoc,v1.7,0
+12440,2025-04-03t03:31:58z,null,open,bug,none,0
+12440,2025-04-03t03:31:58z,null,open,jupyter,none,0
+12440,2025-04-03t03:31:58z,null,open,typst,none,0
 12434,2025-04-02t18:56:54z,null,open,bug,none,0
 12434,2025-04-02t18:56:54z,null,open,crossref,none,0
 12434,2025-04-02t18:56:54z,null,open,jupyter,none,0
@@ -1881,7 +1895,7 @@ number,created,closed,state,label,milestone,reactions
 10249,2024-07-08t20:00:00z,null,open,brand,v1.7,0
 10248,2024-07-08t19:08:57z,null,open,bug,future,0
 10248,2024-07-08t19:08:57z,null,open,jupyter,future,0
-10247,2024-07-08t18:56:26z,null,open,documentation,v1.7,0
+10247,2024-07-08t18:56:26z,2025-04-03t15:59:56z,closed,documentation,v1.7,0
 10237,2024-07-06t22:11:09z,null,open,bug,future,0
 10237,2024-07-06t22:11:09z,null,open,docx,future,0
 10236,2024-07-06t21:58:30z,null,open,bug,future,0

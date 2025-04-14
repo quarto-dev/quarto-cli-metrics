@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone,reactions
+12530,2025-04-13t21:32:52z,2025-04-13t21:55:11z,closed,support,none,0
 12528,2025-04-12t16:45:29z,null,open,documentation,none,0
 12528,2025-04-12t16:45:29z,null,open,extensions,none,0
 12527,2025-04-12t14:26:36z,2025-04-12t15:07:44z,closed,invalid,none,0
@@ -6757,10 +6758,10 @@ number,created,closed,state,label,milestone,reactions
 4961,2023-03-25t10:46:55z,2023-12-04t20:29:53z,closed,enhancement,v1.4,0
 4956,2023-03-24t21:14:28z,2023-11-28t16:16:48z,closed,bug,v1.4,0
 4956,2023-03-24t21:14:28z,2023-11-28t16:16:48z,closed,quarto-check,v1.4,0
-4955,2023-03-24t19:45:56z,null,open,enhancement,future,2
-4955,2023-03-24t19:45:56z,null,open,deno,future,2
-4955,2023-03-24t19:45:56z,null,open,installers,future,2
-4955,2023-03-24t19:45:56z,null,open,early-in-release,future,2
+4955,2023-03-24t19:45:56z,null,open,enhancement,future,3
+4955,2023-03-24t19:45:56z,null,open,deno,future,3
+4955,2023-03-24t19:45:56z,null,open,installers,future,3
+4955,2023-03-24t19:45:56z,null,open,early-in-release,future,3
 4954,2023-03-24t16:51:44z,2023-07-17t16:59:21z,closed,documentation,v1.4,0
 4953,2023-03-24t16:31:05z,2023-03-28t13:45:43z,closed,bug,none,1
 4953,2023-03-24t16:31:05z,2023-03-28t13:45:43z,closed,needs-discussion,none,1

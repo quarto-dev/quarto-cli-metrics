@@ -665,10 +665,10 @@ number,created,closed,state,label,milestone,reactions
 11757,2024-12-30t09:51:05z,null,open,revealjs,future,0
 11757,2024-12-30t09:51:05z,null,open,code-blocks,future,0
 11757,2024-12-30t09:51:05z,null,open,code-annotation,future,0
-11756,2024-12-30t09:07:05z,null,open,enhancement,none,0
-11756,2024-12-30t09:07:05z,null,open,crossref,none,0
-11756,2024-12-30t09:07:05z,null,open,docx,none,0
-11756,2024-12-30t09:07:05z,null,open,triaged-to,none,0
+11756,2024-12-30t09:07:05z,null,open,enhancement,none,1
+11756,2024-12-30t09:07:05z,null,open,crossref,none,1
+11756,2024-12-30t09:07:05z,null,open,docx,none,1
+11756,2024-12-30t09:07:05z,null,open,triaged-to,none,1
 11752,2024-12-29t19:56:01z,2025-01-03t10:17:49z,closed,bug,hot-fix,0
 11752,2024-12-29t19:56:01z,2025-01-03t10:17:49z,closed,regression,hot-fix,0
 11752,2024-12-29t19:56:01z,2025-01-03t10:17:49z,closed,listings,hot-fix,0

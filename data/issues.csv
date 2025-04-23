@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+12598,2025-04-21t18:12:18z,null,open,bug,v1.8,0
+12598,2025-04-21t18:12:18z,null,open,revealjs,v1.8,0
 12590,2025-04-19t09:27:59z,2025-04-19t09:53:40z,closed,support,none,0
 12584,2025-04-18t07:18:35z,null,open,bug,future,0
 12584,2025-04-18t07:18:35z,null,open,crossref,future,0
@@ -81,13 +83,15 @@ number,created,closed,state,label,milestone,reactions
 12497,2025-04-08t22:56:43z,null,open,knitr,v1.8,0
 12497,2025-04-08t22:56:43z,null,open,ipynb-format,v1.8,0
 12491,2025-04-08t13:52:24z,2025-04-08t13:58:36z,closed,support,none,0
-12482,2025-04-07t17:38:41z,null,open,bug,none,0
-12482,2025-04-07t17:38:41z,null,open,needs-repro,none,0
+12482,2025-04-07t17:38:41z,2025-04-22t15:56:29z,closed,bug,none,0
+12482,2025-04-07t17:38:41z,2025-04-22t15:56:29z,closed,needs-repro,none,0
+12482,2025-04-07t17:38:41z,2025-04-22t15:56:29z,closed,stale,none,0
 12479,2025-04-07t16:25:21z,2025-04-07t16:43:53z,closed,support,none,0
 12470,2025-04-07t05:16:55z,null,open,bug,v1.8,0
 12470,2025-04-07t05:16:55z,null,open,pandoc,v1.8,0
-12468,2025-04-06t23:35:52z,null,open,bug,none,0
-12468,2025-04-06t23:35:52z,null,open,needs-repro,none,0
+12468,2025-04-06t23:35:52z,2025-04-22t15:55:30z,closed,bug,none,0
+12468,2025-04-06t23:35:52z,2025-04-22t15:55:30z,closed,needs-repro,none,0
+12468,2025-04-06t23:35:52z,2025-04-22t15:55:30z,closed,stale,none,0
 12463,2025-04-04t20:04:53z,null,open,enhancement,future,0
 12463,2025-04-04t20:04:53z,null,open,dashboards,future,0
 12456,2025-04-04t12:56:51z,null,open,bug,v1.8,0

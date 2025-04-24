@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+12604,2025-04-23t11:38:04z,null,open,enhancement,none,0
+12604,2025-04-23t11:38:04z,null,open,typst,none,0
 12598,2025-04-21t18:12:18z,null,open,bug,v1.8,0
 12598,2025-04-21t18:12:18z,null,open,revealjs,v1.8,0
 12590,2025-04-19t09:27:59z,2025-04-19t09:53:40z,closed,support,none,0
@@ -5944,9 +5946,9 @@ number,created,closed,state,label,milestone,reactions
 5967,2023-06-19t13:44:50z,null,open,bug,future,6
 5964,2023-06-18t18:01:29z,2023-12-12t18:21:26z,closed,bug,v1.4,0
 5964,2023-06-18t18:01:29z,2023-12-12t18:21:26z,closed,triaged-to,v1.4,0
-5961,2023-06-18t13:32:41z,null,open,enhancement,future,7
-5961,2023-06-18t13:32:41z,null,open,websites,future,7
-5961,2023-06-18t13:32:41z,null,open,html,future,7
+5961,2023-06-18t13:32:41z,null,open,enhancement,future,8
+5961,2023-06-18t13:32:41z,null,open,websites,future,8
+5961,2023-06-18t13:32:41z,null,open,html,future,8
 5960,2023-06-18t11:59:02z,null,open,bug,future,0
 5960,2023-06-18t11:59:02z,null,open,crossref,future,0
 5960,2023-06-18t11:59:02z,null,open,latex,future,0

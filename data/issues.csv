@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone,reactions
+12620,2025-04-24t19:23:33z,2025-04-24t20:22:20z,closed,support,none,0
+12618,2025-04-24t17:59:00z,null,open,enhancement,v1.8,0
+12618,2025-04-24t17:59:00z,null,open,books,v1.8,0
+12618,2025-04-24t17:59:00z,null,open,brand,v1.8,0
+12616,2025-04-24t17:46:47z,null,open,bug,v1.8,0
+12616,2025-04-24t17:46:47z,null,open,websites,v1.8,0
 12604,2025-04-23t11:38:04z,null,open,enhancement,none,0
 12604,2025-04-23t11:38:04z,null,open,typst,none,0
 12598,2025-04-21t18:12:18z,null,open,bug,v1.8,0

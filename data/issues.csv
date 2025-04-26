@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone,reactions
+12628,2025-04-25t20:11:37z,null,open,bug,none,0
+12628,2025-04-25t20:11:37z,null,open,docx,none,0
+12627,2025-04-25t16:46:24z,null,open,bug,none,0
+12627,2025-04-25t16:46:24z,null,open,extensions,none,0
+12627,2025-04-25t16:46:24z,null,open,triaged-to,none,0
+12624,2025-04-25t02:18:37z,2025-04-25t07:27:34z,closed,support,none,0
 12620,2025-04-24t19:23:33z,2025-04-24t20:22:20z,closed,support,none,0
 12618,2025-04-24t17:59:00z,null,open,enhancement,v1.8,0
 12618,2025-04-24t17:59:00z,null,open,books,v1.8,0
@@ -1173,9 +1179,10 @@ number,created,closed,state,label,milestone,reactions
 11129,2024-10-21t07:42:56z,2024-11-07t12:55:57z,closed,crossref,none,0
 11129,2024-10-21t07:42:56z,2024-11-07t12:55:57z,closed,books,none,0
 11129,2024-10-21t07:42:56z,2024-11-07t12:55:57z,closed,support,none,0
-11127,2024-10-21t00:38:04z,null,open,enhancement,v1.8,0
-11127,2024-10-21t00:38:04z,null,open,needs-discussion,v1.8,0
-11127,2024-10-21t00:38:04z,null,open,needs-design,v1.8,0
+11127,2024-10-21t00:38:04z,null,open,enhancement,v1.8,1
+11127,2024-10-21t00:38:04z,null,open,needs-discussion,v1.8,1
+11127,2024-10-21t00:38:04z,null,open,extensions,v1.8,1
+11127,2024-10-21t00:38:04z,null,open,needs-design,v1.8,1
 11154,2024-10-20t21:18:05z,2025-01-06t15:14:41z,closed,enhancement,future,0
 11154,2024-10-20t21:18:05z,2025-01-06t15:14:41z,closed,revealjs,future,0
 11123,2024-10-20t15:15:46z,null,open,enhancement,v1.8,0

@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+12637,2025-04-28t20:36:26z,null,open,bug,none,0
+12637,2025-04-28t20:36:26z,null,open,needs-repro,none,0
+12636,2025-04-28t11:40:09z,null,open,bug,none,0
+12636,2025-04-28t11:40:09z,null,open,publishing,none,0
 12630,2025-04-26t13:27:52z,null,open,enhancement,v1.8,0
 12630,2025-04-26t13:27:52z,null,open,video,v1.8,0
 12630,2025-04-26t13:27:52z,null,open,shortcodes,v1.8,0
@@ -2958,8 +2962,8 @@ number,created,closed,state,label,milestone,reactions
 9312,2024-04-09t09:32:21z,2024-04-09t09:33:56z,closed,duplicate,none,0
 9308,2024-04-08t20:24:29z,2024-04-10t16:41:03z,closed,enhancement,v1.5,1
 9308,2024-04-08t20:24:29z,2024-04-10t16:41:03z,closed,publishing-github,v1.5,1
-9305,2024-04-08t18:45:35z,null,open,documentation,future,1
-9305,2024-04-08t18:45:35z,null,open,enhancement,future,1
+9305,2024-04-08t18:45:35z,null,open,documentation,future,2
+9305,2024-04-08t18:45:35z,null,open,enhancement,future,2
 9304,2024-04-08t18:09:12z,null,open,bug,v1.8,0
 9304,2024-04-08t18:09:12z,null,open,crossref,v1.8,0
 9302,2024-04-08t16:42:42z,2024-04-23t11:45:11z,closed,documentation,none,0
@@ -6814,8 +6818,8 @@ number,created,closed,state,label,milestone,reactions
 4991,2023-03-28t07:33:13z,2023-03-28t20:10:20z,closed,bug,v1.3,0
 4991,2023-03-28t07:33:13z,2023-03-28t20:10:20z,closed,windows,v1.3,0
 4991,2023-03-28t07:33:13z,2023-03-28t20:10:20z,closed,diagrams-mermaid,v1.3,0
-4989,2023-03-27t23:29:00z,null,open,enhancement,future,0
-4989,2023-03-27t23:29:00z,null,open,code-annotation,future,0
+4989,2023-03-27t23:29:00z,null,open,enhancement,future,1
+4989,2023-03-27t23:29:00z,null,open,code-annotation,future,1
 4988,2023-03-27t23:05:57z,2023-12-06t15:02:07z,closed,bug,v1.4,0
 4988,2023-03-27t23:05:57z,2023-12-06t15:02:07z,closed,revealjs,v1.4,0
 4987,2023-03-27t20:09:47z,null,open,bug,future,0

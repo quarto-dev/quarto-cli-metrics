@@ -1,4 +1,9 @@
 number,created,closed,state,label,milestone,reactions
+12646,2025-04-29t20:37:45z,null,open,bug,none,0
+12643,2025-04-29t18:43:46z,null,open,bug,none,0
+12643,2025-04-29t18:43:46z,null,open,brand,none,0
+12641,2025-04-29t15:15:13z,null,open,testing,v1.8,0
+12640,2025-04-29t14:44:45z,2025-04-29t14:57:35z,closed,support,none,0
 12637,2025-04-28t20:36:26z,null,open,bug,none,0
 12637,2025-04-28t20:36:26z,null,open,needs-repro,none,0
 12636,2025-04-28t11:40:09z,null,open,bug,none,0
@@ -19,12 +24,12 @@ number,created,closed,state,label,milestone,reactions
 12618,2025-04-24t17:59:00z,null,open,enhancement,v1.8,0
 12618,2025-04-24t17:59:00z,null,open,books,v1.8,0
 12618,2025-04-24t17:59:00z,null,open,brand,v1.8,0
-12616,2025-04-24t17:46:47z,null,open,bug,v1.8,0
-12616,2025-04-24t17:46:47z,null,open,websites,v1.8,0
-12604,2025-04-23t11:38:04z,null,open,enhancement,none,0
-12604,2025-04-23t11:38:04z,null,open,typst,none,0
-12598,2025-04-21t18:12:18z,null,open,bug,v1.8,0
-12598,2025-04-21t18:12:18z,null,open,revealjs,v1.8,0
+12616,2025-04-24t17:46:47z,2025-04-29t15:19:42z,closed,bug,v1.8,0
+12616,2025-04-24t17:46:47z,2025-04-29t15:19:42z,closed,websites,v1.8,0
+12604,2025-04-23t11:38:04z,2025-04-29t13:02:01z,closed,enhancement,v1.8,0
+12604,2025-04-23t11:38:04z,2025-04-29t13:02:01z,closed,typst,v1.8,0
+12598,2025-04-21t18:12:18z,2025-04-29t15:17:50z,closed,bug,v1.8,0
+12598,2025-04-21t18:12:18z,2025-04-29t15:17:50z,closed,revealjs,v1.8,0
 12590,2025-04-19t09:27:59z,2025-04-19t09:53:40z,closed,support,none,0
 12584,2025-04-18t07:18:35z,null,open,bug,future,0
 12584,2025-04-18t07:18:35z,null,open,crossref,future,0
@@ -6350,6 +6355,7 @@ number,created,closed,state,label,milestone,reactions
 5515,2023-05-12t12:54:53z,null,open,enhancement,future,0
 5515,2023-05-12t12:54:53z,null,open,extensions,future,0
 5514,2023-05-12t12:15:32z,null,open,bug,v1.8,2
+5514,2023-05-12t12:15:32z,null,open,accessibility,v1.8,2
 5514,2023-05-12t12:15:32z,null,open,pandoc-lua,v1.8,2
 5514,2023-05-12t12:15:32z,null,open,docx,v1.8,2
 5514,2023-05-12t12:15:32z,null,open,figures,v1.8,2

@@ -7759,8 +7759,8 @@ number,created,closed,state,label,milestone,reactions
 3809,2022-12-31t03:24:03z,2023-02-28t16:50:42z,closed,puppeteer,v1.3,1
 3804,2022-12-30t13:39:47z,2022-12-30t13:58:56z,closed,none,none,0
 3801,2022-12-30t03:42:33z,2022-12-30t15:58:17z,closed,bug,v1.3,0
-3795,2022-12-29t20:29:41z,null,open,enhancement,v1.8,24
-3795,2022-12-29t20:29:41z,null,open,website-navigation,v1.8,24
+3795,2022-12-29t20:29:41z,null,open,enhancement,v1.8,25
+3795,2022-12-29t20:29:41z,null,open,website-navigation,v1.8,25
 3802,2022-12-29t20:12:46z,2023-01-10t16:28:43z,closed,none,none,0
 3794,2022-12-29t20:11:45z,2024-11-20t15:05:50z,closed,bug,v1.6,0
 3794,2022-12-29t20:11:45z,2024-11-20t15:05:50z,closed,needs-repro,v1.6,0
@@ -8693,8 +8693,8 @@ number,created,closed,state,label,milestone,reactions
 2071,2022-08-23t13:47:26z,null,open,enhancement,future,1
 2071,2022-08-23t13:47:26z,null,open,installers,future,1
 2066,2022-08-23t09:42:54z,2022-09-15t00:03:49z,closed,support,none,0
-2065,2022-08-23t09:02:29z,null,open,enhancement,future,10
-2065,2022-08-23t09:02:29z,null,open,websites,future,10
+2065,2022-08-23t09:02:29z,null,open,enhancement,future,11
+2065,2022-08-23t09:02:29z,null,open,websites,future,11
 2064,2022-08-23t07:41:08z,null,open,enhancement,future,2
 2063,2022-08-23t06:10:17z,null,open,enhancement,future,0
 2058,2022-08-22t19:45:45z,2022-08-29t16:27:05z,closed,bug,v1.2,0

@@ -1,4 +1,7 @@
 number,created,closed,state,label,milestone,reactions
+12676,2025-05-04t18:53:07z,null,open,bug,none,0
+12676,2025-05-04t18:53:07z,null,open,hugo,none,0
+12674,2025-05-04t03:35:42z,2025-05-04t05:19:06z,closed,duplicate,none,0
 12662,2025-05-02t08:49:28z,null,open,bug,none,0
 12662,2025-05-02t08:49:28z,null,open,tabsets,none,0
 12662,2025-05-02t08:49:28z,null,open,dashboards,none,0
@@ -7070,8 +7073,8 @@ number,created,closed,state,label,milestone,reactions
 4740,2023-03-09t20:28:08z,null,open,lint,future,0
 4739,2023-03-09t17:31:58z,2023-11-30t15:33:40z,closed,bug,v1.4,0
 4739,2023-03-09t17:31:58z,2023-11-30t15:33:40z,closed,books,v1.4,0
-4738,2023-03-09t17:26:23z,null,open,enhancement,future,0
-4738,2023-03-09t17:26:23z,null,open,revealjs,future,0
+4738,2023-03-09t17:26:23z,null,open,enhancement,future,1
+4738,2023-03-09t17:26:23z,null,open,revealjs,future,1
 4737,2023-03-09t15:59:07z,null,open,documentation,v1.8,0
 4737,2023-03-09t15:59:07z,null,open,windows,v1.8,0
 4737,2023-03-09t15:59:07z,null,open,python-setup,v1.8,0

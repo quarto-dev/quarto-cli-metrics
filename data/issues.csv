@@ -1,6 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+12716,2025-05-09t22:39:18z,2025-05-09t22:54:21z,closed,support,none,0
+12711,2025-05-09t08:44:01z,null,open,documentation,none,1
 12709,2025-05-08t14:53:35z,2025-05-08t16:11:24z,closed,support,none,0
-12708,2025-05-08t13:41:43z,null,open,documentation,none,0
+12708,2025-05-08t13:41:43z,2025-05-09t11:40:18z,closed,documentation,none,0
 12700,2025-05-07t10:41:12z,2025-05-07t11:17:09z,closed,bug,hot-fix,0
 12700,2025-05-07t10:41:12z,2025-05-07t11:17:09z,closed,backport,hot-fix,0
 12700,2025-05-07t10:41:12z,2025-05-07t11:17:09z,closed,themes,hot-fix,0
@@ -95,7 +97,8 @@ number,created,closed,state,label,milestone,reactions
 12559,2025-04-16t10:01:50z,null,open,enhancement,none,0
 12559,2025-04-16t10:01:50z,null,open,extensions,none,0
 12559,2025-04-16t10:01:50z,null,open,brand,none,0
-12558,2025-04-16t08:42:26z,2025-04-16t12:47:31z,closed,none,none,0
+12558,2025-04-16t08:42:26z,null,open,bug,future,0
+12558,2025-04-16t08:42:26z,null,open,publishing-confluence,future,0
 12556,2025-04-15t22:23:23z,null,open,enhancement,v1.8,0
 12556,2025-04-15t22:23:23z,null,open,typst,v1.8,0
 12553,2025-04-15t21:45:56z,null,open,bug,v1.8,1

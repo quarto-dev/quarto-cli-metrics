@@ -1,4 +1,11 @@
 number,created,closed,state,label,milestone,reactions
+12737,2025-05-14t21:27:24z,null,open,none,none,0
+12736,2025-05-14t16:50:16z,2025-05-14t17:26:34z,closed,support,none,0
+12733,2025-05-14t13:30:36z,2025-05-14t16:02:34z,closed,enhancement,v1.8,2
+12733,2025-05-14t13:30:36z,2025-05-14t16:02:34z,closed,extensions,v1.8,2
+12733,2025-05-14t13:30:36z,2025-05-14t16:02:34z,closed,inspect,v1.8,2
+12732,2025-05-14t10:27:54z,null,open,enhancement,v1.8,0
+12732,2025-05-14t10:27:54z,null,open,latex,v1.8,0
 12727,2025-05-13t17:07:20z,2025-05-13t18:45:04z,closed,bug,none,0
 12725,2025-05-13t09:33:15z,null,open,bug,none,0
 12725,2025-05-13t09:33:15z,null,open,latex,none,0
@@ -59,6 +66,7 @@ number,created,closed,state,label,milestone,reactions
 12640,2025-04-29t14:44:45z,2025-04-29t14:57:35z,closed,support,none,0
 12637,2025-04-28t20:36:26z,null,open,bug,none,0
 12637,2025-04-28t20:36:26z,null,open,needs-repro,none,0
+12637,2025-04-28t20:36:26z,null,open,stale,none,0
 12636,2025-04-28t11:40:09z,null,open,bug,none,0
 12636,2025-04-28t11:40:09z,null,open,publishing,none,0
 12630,2025-04-26t13:27:52z,null,open,enhancement,v1.8,0
@@ -721,7 +729,6 @@ number,created,closed,state,label,milestone,reactions
 11804,2025-01-06t21:45:27z,null,open,jupyter,none,0
 11800,2025-01-06t12:40:03z,null,open,enhancement,v1.8,2
 11800,2025-01-06t12:40:03z,null,open,latex,v1.8,2
-11800,2025-01-06t12:40:03z,null,open,early-in-release,v1.8,2
 11796,2025-01-05t10:48:01z,2025-01-05t10:56:01z,closed,support,none,0
 11793,2025-01-05t03:06:15z,2025-03-11t17:06:07z,closed,documentation,v1.7,0
 11789,2025-01-04t20:24:25z,null,open,bug,none,0
@@ -824,7 +831,6 @@ number,created,closed,state,label,milestone,reactions
 11683,2024-12-13t20:39:15z,null,open,typst,v1.8,2
 11682,2024-12-13t18:28:28z,null,open,bug,none,0
 11682,2024-12-13t18:28:28z,null,open,jupyter,none,0
-11679,2024-12-13t14:28:52z,null,open,early-in-release,v1.8,0
 11679,2024-12-13t14:28:52z,null,open,maintenance,v1.8,0
 11678,2024-12-13t13:44:01z,null,open,enhancement,v1.8,0
 11678,2024-12-13t13:44:01z,null,open,websites,v1.8,0
@@ -878,6 +884,8 @@ number,created,closed,state,label,milestone,reactions
 11612,2024-12-04t09:36:22z,null,open,templates,future,0
 11611,2024-12-04t01:46:56z,null,open,bug,none,0
 11611,2024-12-04t01:46:56z,null,open,third-party,none,0
+11611,2024-12-04t01:46:56z,null,open,crossref,none,0
+11611,2024-12-04t01:46:56z,null,open,tables,none,0
 11610,2024-12-04t01:38:57z,2025-02-24t18:16:59z,closed,bug,v1.7,0
 11610,2024-12-04t01:38:57z,2025-02-24t18:16:59z,closed,upstream,v1.7,0
 11610,2024-12-04t01:38:57z,2025-02-24t18:16:59z,closed,tables,v1.7,0

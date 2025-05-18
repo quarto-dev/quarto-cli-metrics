@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+12761,2025-05-17t19:01:24z,null,open,bug,none,0
+12761,2025-05-17t19:01:24z,null,open,needs-repro,none,0
 12755,2025-05-16t14:54:09z,null,open,brand,v1.8,1
 12750,2025-05-16t09:52:46z,null,open,enhancement,none,0
 12750,2025-05-16t09:52:46z,null,open,extensions,none,0

@@ -1,4 +1,11 @@
 number,created,closed,state,label,milestone,reactions
+12771,2025-05-18t19:26:44z,null,open,bug,none,0
+12766,2025-05-18t10:22:49z,null,open,enhancement,v1.8,0
+12766,2025-05-18t10:22:49z,null,open,html,v1.8,0
+12766,2025-05-18t10:22:49z,null,open,math,v1.8,0
+12764,2025-05-18t05:31:51z,null,open,bug,none,0
+12764,2025-05-18t05:31:51z,null,open,latex,none,0
+12764,2025-05-18t05:31:51z,null,open,layout,none,0
 12761,2025-05-17t19:01:24z,null,open,bug,none,0
 12761,2025-05-17t19:01:24z,null,open,needs-repro,none,0
 12755,2025-05-16t14:54:09z,null,open,brand,v1.8,1
@@ -9900,9 +9907,9 @@ number,created,closed,state,label,milestone,reactions
 479,2022-03-29t00:57:06z,2022-03-29t23:45:35z,closed,none,none,0
 477,2022-03-28t17:58:00z,2022-07-18t14:15:33z,closed,none,1.0 formats,0
 476,2022-03-28t15:12:40z,2022-03-31t00:52:28z,closed,none,none,0
-474,2022-03-28t11:03:56z,null,open,enhancement,future,6
-474,2022-03-28t11:03:56z,null,open,websites,future,6
-474,2022-03-28t11:03:56z,null,open,books,future,6
+474,2022-03-28t11:03:56z,null,open,enhancement,future,7
+474,2022-03-28t11:03:56z,null,open,websites,future,7
+474,2022-03-28t11:03:56z,null,open,books,future,7
 473,2022-03-28t10:56:41z,2022-03-28t15:24:25z,closed,none,none,0
 472,2022-03-28t02:22:37z,null,open,enhancement,future,2
 472,2022-03-28t02:22:37z,null,open,websites,future,2

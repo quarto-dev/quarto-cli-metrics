@@ -1,4 +1,9 @@
 number,created,closed,state,label,milestone,reactions
+12816,2025-05-23t12:38:13z,null,open,bug,v1.8,0
+12816,2025-05-23t12:38:13z,null,open,lua,v1.8,0
+12815,2025-05-23t12:30:36z,null,open,bug,v1.8,0
+12815,2025-05-23t12:30:36z,null,open,crossref,v1.8,0
+12815,2025-05-23t12:30:36z,null,open,typst,v1.8,0
 12805,2025-05-22t15:23:12z,null,open,enhancement,v1.8,0
 12805,2025-05-22t15:23:12z,null,open,inspect,v1.8,0
 12803,2025-05-22t11:08:09z,null,open,bug,v1.8,0
@@ -25,9 +30,9 @@ number,created,closed,state,label,milestone,reactions
 12781,2025-05-20t13:09:35z,null,open,bug,future,0
 12781,2025-05-20t13:09:35z,null,open,figures,future,0
 12781,2025-05-20t13:09:35z,null,open,layout,future,0
-12780,2025-05-20t11:54:27z,null,open,bug,hot-fix,0
-12780,2025-05-20t11:54:27z,null,open,jupyter,hot-fix,0
-12780,2025-05-20t11:54:27z,null,open,regression,hot-fix,0
+12780,2025-05-20t11:54:27z,2025-05-23t12:09:20z,closed,bug,hot-fix,0
+12780,2025-05-20t11:54:27z,2025-05-23t12:09:20z,closed,jupyter,hot-fix,0
+12780,2025-05-20t11:54:27z,2025-05-23t12:09:20z,closed,regression,hot-fix,0
 12775,2025-05-19t07:40:31z,2025-05-19t15:47:48z,closed,bug,v1.8,0
 12775,2025-05-19t07:40:31z,2025-05-19t15:47:48z,closed,latex,v1.8,0
 12775,2025-05-19t07:40:31z,2025-05-19t15:47:48z,closed,beamer,v1.8,0
@@ -36,9 +41,9 @@ number,created,closed,state,label,milestone,reactions
 12766,2025-05-18t10:22:49z,2025-05-19t17:08:26z,closed,enhancement,v1.8,0
 12766,2025-05-18t10:22:49z,2025-05-19t17:08:26z,closed,html,v1.8,0
 12766,2025-05-18t10:22:49z,2025-05-19t17:08:26z,closed,math,v1.8,0
-12764,2025-05-18t05:31:51z,null,open,bug,none,0
-12764,2025-05-18t05:31:51z,null,open,latex,none,0
-12764,2025-05-18t05:31:51z,null,open,layout,none,0
+12764,2025-05-18t05:31:51z,null,open,bug,future,0
+12764,2025-05-18t05:31:51z,null,open,latex,future,0
+12764,2025-05-18t05:31:51z,null,open,layout,future,0
 12761,2025-05-17t19:01:24z,null,open,enhancement,none,0
 12761,2025-05-17t19:01:24z,null,open,binder,none,0
 12755,2025-05-16t14:54:09z,null,open,brand,v1.8,1
@@ -9303,9 +9308,9 @@ number,created,closed,state,label,milestone,reactions
 1301,2022-07-06t17:21:49z,2022-07-20t16:43:29z,closed,none,1.0 chores,0
 1300,2022-07-06t17:21:08z,2022-07-09t12:51:25z,closed,none,v1.0,0
 1299,2022-07-06t17:16:41z,2022-07-09t12:51:32z,closed,bug,v1.0,0
-1328,2022-07-06t15:15:58z,null,open,enhancement,future,8
-1328,2022-07-06t15:15:58z,null,open,revealjs,future,8
-1328,2022-07-06t15:15:58z,null,open,callouts,future,8
+1328,2022-07-06t15:15:58z,null,open,enhancement,future,9
+1328,2022-07-06t15:15:58z,null,open,revealjs,future,9
+1328,2022-07-06t15:15:58z,null,open,callouts,future,9
 1297,2022-07-06t14:58:25z,2022-07-06t17:06:04z,closed,bug,none,0
 1296,2022-07-06t13:47:06z,2023-02-10t09:49:00z,closed,bug,future,0
 1296,2022-07-06t13:47:06z,2023-02-10t09:49:00z,closed,needs-repro,future,0

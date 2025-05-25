@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+12822,2025-05-24t20:07:55z,2025-05-24t20:12:02z,closed,invalid,none,0
+12821,2025-05-24t15:47:10z,2025-05-24t20:44:19z,closed,support,none,0
 12816,2025-05-23t12:38:13z,null,open,bug,v1.8,0
 12816,2025-05-23t12:38:13z,null,open,lua,v1.8,0
 12815,2025-05-23t12:30:36z,null,open,bug,v1.8,0
@@ -1438,9 +1440,9 @@ number,created,closed,state,label,milestone,reactions
 10964,2024-10-03t15:13:53z,2024-10-03t16:04:19z,closed,none,none,0
 10963,2024-10-03t14:52:16z,null,open,bug,none,0
 10963,2024-10-03t14:52:16z,null,open,computations,none,0
-10961,2024-10-03t13:41:12z,null,open,bug,future,2
-10961,2024-10-03t13:41:12z,null,open,diagrams-mermaid,future,2
-10961,2024-10-03t13:41:12z,null,open,chromium,future,2
+10961,2024-10-03t13:41:12z,null,open,bug,future,3
+10961,2024-10-03t13:41:12z,null,open,diagrams-mermaid,future,3
+10961,2024-10-03t13:41:12z,null,open,chromium,future,3
 10960,2024-10-03t13:28:09z,2024-10-18t02:06:38z,closed,bug,none,0
 10960,2024-10-03t13:28:09z,2024-10-18t02:06:38z,closed,needs-repro,none,0
 10960,2024-10-03t13:28:09z,2024-10-18t02:06:38z,closed,stale,none,0

@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+12857,2025-05-29t17:00:39z,null,open,none,none,0
+12856,2025-05-29t16:52:55z,null,open,bug,none,0
+12854,2025-05-29t13:14:31z,null,open,bug,none,0
+12853,2025-05-29t13:11:19z,null,open,bug,none,0
 12851,2025-05-28t15:12:41z,null,open,bug,none,0
 12848,2025-05-28t13:01:50z,2025-05-28t13:05:59z,closed,bug,none,0
 12840,2025-05-27t13:58:19z,2025-05-27t14:02:42z,closed,bug,none,0
@@ -197,8 +201,8 @@ number,created,closed,state,label,milestone,reactions
 12559,2025-04-16t10:01:50z,null,open,enhancement,none,0
 12559,2025-04-16t10:01:50z,null,open,extensions,none,0
 12559,2025-04-16t10:01:50z,null,open,brand,none,0
-12558,2025-04-16t08:42:26z,null,open,bug,future,0
-12558,2025-04-16t08:42:26z,null,open,publishing-confluence,future,0
+12558,2025-04-16t08:42:26z,null,open,bug,future,1
+12558,2025-04-16t08:42:26z,null,open,publishing-confluence,future,1
 12556,2025-04-15t22:23:23z,null,open,enhancement,v1.8,0
 12556,2025-04-15t22:23:23z,null,open,typst,v1.8,0
 12553,2025-04-15t21:45:56z,null,open,bug,v1.8,1
@@ -1459,9 +1463,9 @@ number,created,closed,state,label,milestone,reactions
 10964,2024-10-03t15:13:53z,2024-10-03t16:04:19z,closed,none,none,0
 10963,2024-10-03t14:52:16z,null,open,bug,none,0
 10963,2024-10-03t14:52:16z,null,open,computations,none,0
-10961,2024-10-03t13:41:12z,null,open,bug,future,4
-10961,2024-10-03t13:41:12z,null,open,diagrams-mermaid,future,4
-10961,2024-10-03t13:41:12z,null,open,chromium,future,4
+10961,2024-10-03t13:41:12z,null,open,bug,v1.8,4
+10961,2024-10-03t13:41:12z,null,open,diagrams-mermaid,v1.8,4
+10961,2024-10-03t13:41:12z,null,open,chromium,v1.8,4
 10960,2024-10-03t13:28:09z,2024-10-18t02:06:38z,closed,bug,none,0
 10960,2024-10-03t13:28:09z,2024-10-18t02:06:38z,closed,needs-repro,none,0
 10960,2024-10-03t13:28:09z,2024-10-18t02:06:38z,closed,stale,none,0

@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+12862,2025-05-30t20:58:07z,null,open,bug,none,0
+12861,2025-05-30t17:38:22z,2025-05-30t21:08:27z,closed,bug,none,0
+12860,2025-05-30t13:01:00z,2025-05-30t15:58:17z,closed,bug,none,0
+12860,2025-05-30t13:01:00z,2025-05-30t15:58:17z,closed,typst,none,0
 12857,2025-05-29t17:00:39z,null,open,none,none,0
 12856,2025-05-29t16:52:55z,null,open,bug,none,0
 12854,2025-05-29t13:14:31z,null,open,bug,none,0

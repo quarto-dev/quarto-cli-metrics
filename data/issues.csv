@@ -153,6 +153,7 @@ number,created,closed,state,label,milestone,reactions
 12696,2025-05-06t21:56:30z,null,open,bug,none,0
 12696,2025-05-06t21:56:30z,null,open,needs-repro,none,0
 12696,2025-05-06t21:56:30z,null,open,diagrams-mermaid,none,0
+12696,2025-05-06t21:56:30z,null,open,stale,none,0
 12695,2025-05-06t15:08:43z,2025-05-20t16:18:52z,closed,bug,v1.8,0
 12695,2025-05-06t15:08:43z,2025-05-20t16:18:52z,closed,typst,v1.8,0
 12693,2025-05-06t13:09:08z,2025-05-06t14:42:54z,closed,bug,v1.8,0

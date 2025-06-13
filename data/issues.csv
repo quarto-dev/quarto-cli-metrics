@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+12928,2025-06-12t15:04:03z,2025-06-12t15:58:23z,closed,support,none,0
+12925,2025-06-12t04:17:45z,2025-06-12t07:25:13z,closed,support,none,0
+12924,2025-06-12t01:49:47z,null,open,documentation,future,0
+12924,2025-06-12t01:49:47z,null,open,parameters,future,0
 12920,2025-06-11t20:02:01z,2025-06-11t21:08:51z,closed,support,none,0
 12919,2025-06-11t18:46:42z,null,open,enhancement,v1.8,0
 12919,2025-06-11t18:46:42z,null,open,accessibility,v1.8,0
@@ -60,8 +64,8 @@ number,created,closed,state,label,milestone,reactions
 12857,2025-05-29t17:00:39z,null,open,search,none,0
 12856,2025-05-29t16:52:55z,null,open,bug,none,0
 12854,2025-05-29t13:14:31z,null,open,bug,none,0
-12853,2025-05-29t13:11:19z,null,open,bug,v1.8,0
-12853,2025-05-29t13:11:19z,null,open,embed,v1.8,0
+12853,2025-05-29t13:11:19z,2025-06-12t17:56:38z,closed,bug,v1.8,0
+12853,2025-05-29t13:11:19z,2025-06-12t17:56:38z,closed,embed,v1.8,0
 12851,2025-05-28t15:12:41z,null,open,bug,none,0
 12848,2025-05-28t13:01:50z,2025-05-28t13:05:59z,closed,support,none,0
 12840,2025-05-27t13:58:19z,2025-05-27t14:02:42z,closed,support,none,0
@@ -1369,9 +1373,9 @@ number,created,closed,state,label,milestone,reactions
 11179,2024-10-23t21:30:58z,null,open,none,v1.8,1
 11178,2024-10-23t21:17:44z,2024-11-01t16:55:54z,closed,documentation,v1.6,0
 11172,2024-10-23t17:00:39z,2024-10-24t16:09:10z,closed,support,none,0
-11167,2024-10-23t13:36:28z,null,open,enhancement,v1.8,1
-11167,2024-10-23t13:36:28z,null,open,needs-design,v1.8,1
-11167,2024-10-23t13:36:28z,null,open,parameters,v1.8,1
+11167,2024-10-23t13:36:28z,null,open,enhancement,v1.8,2
+11167,2024-10-23t13:36:28z,null,open,needs-design,v1.8,2
+11167,2024-10-23t13:36:28z,null,open,parameters,v1.8,2
 11163,2024-10-23t05:57:06z,null,open,enhancement,future,0
 11163,2024-10-23t05:57:06z,null,open,docx,future,0
 11162,2024-10-23t05:51:28z,2024-10-23t11:00:20z,closed,documentation,v1.6,0

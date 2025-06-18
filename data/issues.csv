@@ -180,9 +180,9 @@ number,created,closed,state,label,milestone,reactions
 12719,2025-05-12t07:26:23z,null,open,enhancement,future,0
 12719,2025-05-12t07:26:23z,null,open,ojs-engine,future,0
 12719,2025-05-12t07:26:23z,null,open,shortcodes,future,0
-12716,2025-05-09t22:39:18z,null,open,bug,none,0
-12716,2025-05-09t22:39:18z,null,open,revealjs,none,0
-12716,2025-05-09t22:39:18z,null,open,brand,none,0
+12716,2025-05-09t22:39:18z,null,open,bug,v1.8,0
+12716,2025-05-09t22:39:18z,null,open,revealjs,v1.8,0
+12716,2025-05-09t22:39:18z,null,open,brand,v1.8,0
 12711,2025-05-09t08:44:01z,null,open,documentation,none,1
 12709,2025-05-08t14:53:35z,2025-05-08t16:11:24z,closed,support,none,0
 12708,2025-05-08t13:41:43z,2025-05-09t11:40:18z,closed,documentation,none,0

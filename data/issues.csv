@@ -1,7 +1,13 @@
 number,created,closed,state,label,milestone,reactions
+12966,2025-06-19t19:38:22z,null,open,documentation,none,0
+12965,2025-06-19t18:18:09z,null,open,enhancement,v1.8,0
+12965,2025-06-19t18:18:09z,null,open,editors,v1.8,0
+12964,2025-06-19t08:13:56z,null,open,documentation,v1.8,0
+12964,2025-06-19t08:13:56z,null,open,enhancement,v1.8,0
 12963,2025-06-18t21:36:01z,null,open,bug,none,0
 12963,2025-06-18t21:36:01z,null,open,needs-repro,none,0
 12962,2025-06-18t20:38:08z,null,open,bug,none,0
+12962,2025-06-18t20:38:08z,null,open,upstream,none,0
 12962,2025-06-18t20:38:08z,null,open,parameters,none,0
 12957,2025-06-18t13:50:50z,null,open,accessibility,none,0
 12957,2025-06-18t13:50:50z,null,open,epic,none,0
@@ -254,8 +260,8 @@ number,created,closed,state,label,milestone,reactions
 12630,2025-04-26t13:27:52z,null,open,enhancement,v1.8,0
 12630,2025-04-26t13:27:52z,null,open,video,v1.8,0
 12630,2025-04-26t13:27:52z,null,open,shortcodes,v1.8,0
-12628,2025-04-25t20:11:37z,null,open,bug,none,0
-12628,2025-04-25t20:11:37z,null,open,docx,none,0
+12628,2025-04-25t20:11:37z,null,open,bug,none,1
+12628,2025-04-25t20:11:37z,null,open,docx,none,1
 12627,2025-04-25t16:46:24z,2025-06-13t17:16:02z,closed,bug,v1.8,0
 12627,2025-04-25t16:46:24z,2025-06-13t17:16:02z,closed,extensions,v1.8,0
 12627,2025-04-25t16:46:24z,2025-06-13t17:16:02z,closed,backport,v1.8,0
@@ -2497,8 +2503,8 @@ number,created,closed,state,label,milestone,reactions
 10035,2024-06-17t16:43:11z,null,open,ojs-engine,future,0
 10034,2024-06-17t14:11:21z,2025-03-05t13:13:51z,closed,bug,v1.7,0
 10034,2024-06-17t14:11:21z,2025-03-05t13:13:51z,closed,julia,v1.7,0
-10031,2024-06-16t06:53:49z,null,open,bug,future,0
-10031,2024-06-16t06:53:49z,null,open,manuscript,future,0
+10031,2024-06-16t06:53:49z,null,open,bug,v1.8,0
+10031,2024-06-16t06:53:49z,null,open,manuscript,v1.8,0
 10027,2024-06-15t15:54:45z,null,open,bug,future,0
 10027,2024-06-15t15:54:45z,null,open,upstream,future,0
 10027,2024-06-15t15:54:45z,null,open,latex,future,0

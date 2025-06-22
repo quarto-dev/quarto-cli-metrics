@@ -1204,8 +1204,8 @@ number,created,closed,state,label,milestone,reactions
 11478,2024-11-19t10:07:45z,null,open,hugo,v1.8,0
 11476,2024-11-19t02:30:48z,null,open,bug,future,0
 11476,2024-11-19t02:30:48z,null,open,preview,future,0
-11475,2024-11-18t19:40:12z,null,open,bug,future,4
-11475,2024-11-18t19:40:12z,null,open,preview,future,4
+11475,2024-11-18t19:40:12z,null,open,bug,future,5
+11475,2024-11-18t19:40:12z,null,open,preview,future,5
 11471,2024-11-18t18:23:35z,2024-11-18t20:13:40z,closed,bug,v1.7,0
 11471,2024-11-18t18:23:35z,2024-11-18t20:13:40z,closed,websites,v1.7,0
 11471,2024-11-18t18:23:35z,2024-11-18t20:13:40z,closed,backport,v1.7,0

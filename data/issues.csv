@@ -1,12 +1,15 @@
 number,created,closed,state,label,milestone,reactions
+12977,2025-06-23t06:46:23z,null,open,bug,none,0
+12977,2025-06-23t06:46:23z,null,open,needs-repro,none,0
 12972,2025-06-20t18:55:24z,null,open,enhancement,v1.8,0
 12972,2025-06-20t18:55:24z,null,open,lint,v1.8,0
-12966,2025-06-19t19:38:22z,null,open,documentation,none,0
+12966,2025-06-19t19:38:22z,2025-06-23t13:30:45z,closed,documentation,hot-fix,0
 12965,2025-06-19t18:18:09z,2025-06-20t17:08:30z,closed,enhancement,v1.8,0
 12965,2025-06-19t18:18:09z,2025-06-20t17:08:30z,closed,editors,v1.8,0
 12964,2025-06-19t08:13:56z,null,open,documentation,v1.8,0
 12964,2025-06-19t08:13:56z,null,open,enhancement,v1.8,0
-12963,2025-06-18t21:36:01z,2025-06-22t09:58:04z,closed,support,none,0
+12963,2025-06-18t21:36:01z,2025-06-22t09:58:04z,closed,extensions,v1.8,0
+12963,2025-06-18t21:36:01z,2025-06-22t09:58:04z,closed,support,v1.8,0
 12962,2025-06-18t20:38:08z,null,open,bug,none,0
 12962,2025-06-18t20:38:08z,null,open,parameters,none,0
 12957,2025-06-18t13:50:50z,null,open,accessibility,none,0

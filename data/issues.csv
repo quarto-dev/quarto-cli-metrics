@@ -1,4 +1,13 @@
 number,created,closed,state,label,milestone,reactions
+12982,2025-06-24t22:39:50z,null,open,bug,future,0
+12982,2025-06-24t22:39:50z,null,open,themes,future,0
+12982,2025-06-24t22:39:50z,null,open,brand,future,0
+12981,2025-06-24t21:32:10z,null,open,bug,v1.8,0
+12981,2025-06-24t21:32:10z,null,open,themes,v1.8,0
+12981,2025-06-24t21:32:10z,null,open,brand,v1.8,0
+12980,2025-06-24t20:13:26z,null,open,bug,none,0
+12980,2025-06-24t20:13:26z,null,open,websites,none,0
+12979,2025-06-24t19:43:56z,null,open,documentation,none,0
 12977,2025-06-23t06:46:23z,null,open,bug,none,0
 12977,2025-06-23t06:46:23z,null,open,needs-repro,none,0
 12972,2025-06-20t18:55:24z,null,open,enhancement,v1.8,0

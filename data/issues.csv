@@ -1,4 +1,15 @@
 number,created,closed,state,label,milestone,reactions
+12992,2025-06-26t17:56:41z,null,open,bug,none,0
+12992,2025-06-26t17:56:41z,null,open,embed,none,0
+12992,2025-06-26t17:56:41z,null,open,preview,none,0
+12991,2025-06-26t17:55:25z,null,open,bug,none,0
+12991,2025-06-26t17:55:25z,null,open,latex,none,0
+12990,2025-06-26t17:25:23z,null,open,bug,future,0
+12988,2025-06-26t14:58:44z,null,open,bug,none,0
+12988,2025-06-26t14:58:44z,null,open,knitr,none,0
+12988,2025-06-26t14:58:44z,null,open,embed,none,0
+12987,2025-06-26t09:49:28z,null,open,enhancement,future,0
+12987,2025-06-26t09:49:28z,null,open,project-scripts,future,0
 12985,2025-06-25t16:12:27z,null,open,enhancement,none,0
 12985,2025-06-25t16:12:27z,null,open,websites,none,0
 12984,2025-06-25t12:58:19z,null,open,bug,none,0
@@ -854,9 +865,9 @@ number,created,closed,state,label,milestone,reactions
 11883,2025-01-17t10:16:05z,null,open,triaged-to,none,0
 11879,2025-01-16t20:30:16z,null,open,enhancement,future,0
 11879,2025-01-16t20:30:16z,null,open,lua,future,0
-11877,2025-01-16t20:20:46z,null,open,early-in-release,v1.8,2
-11877,2025-01-16t20:20:46z,null,open,epic,v1.8,2
-11877,2025-01-16t20:20:46z,null,open,chromium,v1.8,2
+11877,2025-01-16t20:20:46z,null,open,early-in-release,v1.8,3
+11877,2025-01-16t20:20:46z,null,open,epic,v1.8,3
+11877,2025-01-16t20:20:46z,null,open,chromium,v1.8,3
 11870,2025-01-15t23:21:47z,null,open,websites,v1.8,0
 11870,2025-01-15t23:21:47z,null,open,website-navigation,v1.8,0
 11878,2025-01-15t19:32:02z,2025-01-24t19:48:14z,closed,bug,none,0
@@ -7927,6 +7938,7 @@ number,created,closed,state,label,milestone,reactions
 3978,2023-01-16t09:03:47z,null,open,use,future,0
 3973,2023-01-14t23:34:06z,null,open,bug,future,2
 3973,2023-01-14t23:34:06z,null,open,diagrams-mermaid,future,2
+3973,2023-01-14t23:34:06z,null,open,html,future,2
 3981,2023-01-14t16:12:00z,2023-01-17t20:43:56z,closed,bug,v1.3,0
 3981,2023-01-14t16:12:00z,2023-01-17t20:43:56z,closed,enhancement,v1.3,0
 3981,2023-01-14t16:12:00z,2023-01-17t20:43:56z,closed,yaml-validation,v1.3,0

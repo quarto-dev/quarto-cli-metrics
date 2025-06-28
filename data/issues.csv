@@ -1,10 +1,12 @@
 number,created,closed,state,label,milestone,reactions
+12995,2025-06-27t12:49:35z,null,open,documentation,future,0
+12995,2025-06-27t12:49:35z,null,open,ast,future,0
 12992,2025-06-26t17:56:41z,null,open,bug,none,0
 12992,2025-06-26t17:56:41z,null,open,embed,none,0
 12992,2025-06-26t17:56:41z,null,open,preview,none,0
-12991,2025-06-26t17:55:25z,null,open,bug,none,0
-12991,2025-06-26t17:55:25z,null,open,latex,none,0
-12990,2025-06-26t17:25:23z,null,open,bug,future,0
+12991,2025-06-26t17:55:25z,2025-06-27t17:51:23z,closed,latex,v1.8,0
+12991,2025-06-26t17:55:25z,2025-06-27t17:51:23z,closed,support,v1.8,0
+12990,2025-06-26t17:25:23z,2025-06-27t10:29:54z,closed,bug,future,0
 12988,2025-06-26t14:58:44z,null,open,bug,none,0
 12988,2025-06-26t14:58:44z,null,open,knitr,none,0
 12988,2025-06-26t14:58:44z,null,open,embed,none,0

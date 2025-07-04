@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+13032,2025-07-03t20:05:50z,null,open,enhancement,future,0
+13032,2025-07-03t20:05:50z,null,open,project-scripts,future,0
 13030,2025-07-02t17:06:34z,null,open,enhancement,future,0
 13030,2025-07-02t17:06:34z,null,open,lint,future,0
 13030,2025-07-02t17:06:34z,null,open,latex,future,0
@@ -2303,9 +2305,9 @@ number,created,closed,state,label,milestone,reactions
 10285,2024-07-12t20:40:25z,2024-10-24t21:44:04z,closed,bug,v1.6,0
 10285,2024-07-12t20:40:25z,2024-10-24t21:44:04z,closed,books,v1.6,0
 10285,2024-07-12t20:40:25z,2024-10-24t21:44:04z,closed,search,v1.6,0
-10284,2024-07-12t19:39:02z,null,open,enhancement,none,3
-10284,2024-07-12t19:39:02z,null,open,accessibility,none,3
-10284,2024-07-12t19:39:02z,null,open,tabsets,none,3
+10284,2024-07-12t19:39:02z,null,open,bug,v1.8,3
+10284,2024-07-12t19:39:02z,null,open,accessibility,v1.8,3
+10284,2024-07-12t19:39:02z,null,open,tabsets,v1.8,3
 10281,2024-07-12t14:48:42z,2024-07-16t23:30:36z,closed,bug,hot-fix,0
 10281,2024-07-12t14:48:42z,2024-07-16t23:30:36z,closed,backport,hot-fix,0
 10281,2024-07-12t14:48:42z,2024-07-16t23:30:36z,closed,regression,hot-fix,0

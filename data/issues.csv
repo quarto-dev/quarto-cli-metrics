@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone,reactions
+13036,2025-07-06t08:52:12z,2025-07-06t09:05:37z,closed,support,none,0
 13032,2025-07-03t20:05:50z,null,open,enhancement,future,1
 13032,2025-07-03t20:05:50z,null,open,project-scripts,future,1
 13030,2025-07-02t17:06:34z,null,open,enhancement,future,0
@@ -6359,8 +6360,8 @@ number,created,closed,state,label,milestone,reactions
 5882,2023-06-11t23:15:20z,2023-06-12t14:11:27z,closed,bug,v1.4,0
 5882,2023-06-11t23:15:20z,2023-06-12t14:11:27z,closed,windows,v1.4,0
 5881,2023-06-11t20:42:38z,2023-06-12t03:52:17z,closed,yaml-validation,none,0
-5879,2023-06-11t14:18:29z,null,open,enhancement,future,1
-5879,2023-06-11t14:18:29z,null,open,shortcodes,future,1
+5879,2023-06-11t14:18:29z,null,open,enhancement,future,2
+5879,2023-06-11t14:18:29z,null,open,shortcodes,future,2
 5877,2023-06-11t13:39:37z,2023-06-11t14:59:13z,closed,diagrams-mermaid,none,0
 5870,2023-06-10t09:24:35z,2023-06-10t10:11:44z,closed,none,none,2
 5867,2023-06-09t22:07:51z,2023-07-16t11:03:56z,closed,bug,v1.3,0
@@ -8564,8 +8565,8 @@ number,created,closed,state,label,milestone,reactions
 2800,2022-10-11t18:57:12z,null,open,file-systems,future,0
 2799,2022-10-11t18:28:22z,null,open,bug,future,0
 2799,2022-10-11t18:28:22z,null,open,preview,future,0
-2795,2022-10-11t12:24:24z,null,open,bug,v1.8,3
-2795,2022-10-11t12:24:24z,null,open,preview,v1.8,3
+2795,2022-10-11t12:24:24z,null,open,bug,v1.8,4
+2795,2022-10-11t12:24:24z,null,open,preview,v1.8,4
 2794,2022-10-11t12:15:49z,2022-11-18t15:29:29z,closed,bug,v1.2,0
 2793,2022-10-11t12:08:29z,2022-10-12t15:09:21z,closed,bug,v1.2,0
 2797,2022-10-11t10:40:40z,2022-10-20t17:33:59z,closed,documentation,none,0

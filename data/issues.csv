@@ -1,4 +1,12 @@
 number,created,closed,state,label,milestone,reactions
+13049,2025-07-08t14:21:46z,null,open,bug,none,0
+13049,2025-07-08t14:21:46z,null,open,ast,none,0
+13049,2025-07-08t14:21:46z,null,open,listings,none,0
+13046,2025-07-08t06:36:46z,null,open,upstream,none,0
+13046,2025-07-08t06:36:46z,null,open,revealjs,none,0
+13046,2025-07-08t06:36:46z,null,open,maintenance,none,0
+13045,2025-07-08t04:26:15z,null,open,enhancement,future,0
+13045,2025-07-08t04:26:15z,null,open,embed,future,0
 13042,2025-07-07t16:00:42z,null,open,enhancement,none,0
 13042,2025-07-07t16:00:42z,null,open,code-blocks,none,0
 13036,2025-07-06t08:52:12z,2025-07-06t09:05:37z,closed,support,none,0
@@ -37,7 +45,7 @@ number,created,closed,state,label,milestone,reactions
 13004,2025-06-30t15:27:21z,null,open,enhancement,v1.8,0
 13004,2025-06-30t15:27:21z,null,open,shortcodes,v1.8,0
 13004,2025-06-30t15:27:21z,null,open,brand,v1.8,0
-12999,2025-06-29t05:58:56z,null,open,documentation,none,1
+12999,2025-06-29t05:58:56z,null,open,documentation,none,2
 12998,2025-06-29t05:37:11z,2025-06-30t19:20:13z,closed,documentation,none,0
 12995,2025-06-27t12:49:35z,null,open,documentation,future,0
 12995,2025-06-27t12:49:35z,null,open,ast,future,0

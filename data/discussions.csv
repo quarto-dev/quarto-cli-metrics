@@ -1,7 +1,7 @@
 number,createdAt,closed,isAnswered,answerChosenAt,category,repliedAt
+13047,2025-07-08T12:03:15Z,false,false,null,Q&A,2025-07-08T13:35:49Z
 13040,2025-07-07T15:00:22Z,false,true,2025-07-08T21:01:50Z,Q&A,2025-07-07T15:36:47Z
 13044,2025-07-08T01:03:04Z,false,false,null,Q&A,null
-13047,2025-07-08T12:03:15Z,false,false,null,Q&A,2025-07-08T13:35:49Z
 405,2022-03-11T14:29:33Z,false,null,null,Feature Requests,2022-03-11T14:47:17Z
 9112,2024-03-16T20:38:52Z,false,null,null,Feature Requests,2024-08-16T22:34:42Z
 13043,2025-07-07T17:12:50Z,false,false,null,Q&A,2025-07-07T20:30:51Z

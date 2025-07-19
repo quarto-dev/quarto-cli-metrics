@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+13104,2025-07-18t23:03:25z,null,open,none,none,0
+13100,2025-07-18t10:57:14z,2025-07-18t13:46:52z,closed,documentation,none,0
 13096,2025-07-17t15:00:10z,null,open,bug,none,0
 13095,2025-07-17t13:12:55z,null,open,bug,none,0
 13095,2025-07-17t13:12:55z,null,open,crossref,none,0
@@ -8,8 +10,7 @@ number,created,closed,state,label,milestone,reactions
 13093,2025-07-17t10:08:38z,null,open,crossref,none,0
 13093,2025-07-17t10:08:38z,null,open,tables,none,0
 13093,2025-07-17t10:08:38z,null,open,latex,none,0
-13089,2025-07-17t01:28:24z,null,open,bug,none,0
-13089,2025-07-17t01:28:24z,null,open,needs-repro,none,0
+13089,2025-07-17t01:28:24z,2025-07-18t09:14:51z,closed,support,none,0
 13087,2025-07-16t20:39:19z,2025-07-16t20:56:20z,closed,invalid,none,0
 13086,2025-07-16t18:38:05z,null,open,bug,future,1
 13086,2025-07-16t18:38:05z,null,open,themes,future,1
@@ -25,8 +26,8 @@ number,created,closed,state,label,milestone,reactions
 13074,2025-07-14t14:13:19z,2025-07-14t14:19:47z,closed,duplicate,none,0
 13072,2025-07-14t12:31:33z,2025-07-14t12:43:07z,closed,support,none,0
 13070,2025-07-14t11:10:37z,2025-07-14t11:11:25z,closed,support,none,0
-13064,2025-07-11t17:07:15z,null,open,bug,none,0
-13064,2025-07-11t17:07:15z,null,open,files,none,0
+13064,2025-07-11t17:07:15z,null,open,bug,none,1
+13064,2025-07-11t17:07:15z,null,open,files,none,1
 13062,2025-07-11t14:18:45z,2025-07-11t15:20:46z,closed,support,none,0
 13060,2025-07-10t22:07:52z,2025-07-11t11:25:33z,closed,documentation,v1.8,1
 13054,2025-07-10t09:41:47z,null,open,documentation,none,0
@@ -47,8 +48,8 @@ number,created,closed,state,label,milestone,reactions
 13042,2025-07-07t16:00:42z,null,open,enhancement,none,0
 13042,2025-07-07t16:00:42z,null,open,code-blocks,none,0
 13036,2025-07-06t08:52:12z,2025-07-06t09:05:37z,closed,support,none,0
-13032,2025-07-03t20:05:50z,null,open,enhancement,future,1
-13032,2025-07-03t20:05:50z,null,open,project-scripts,future,1
+13032,2025-07-03t20:05:50z,null,open,enhancement,future,2
+13032,2025-07-03t20:05:50z,null,open,project-scripts,future,2
 13030,2025-07-02t17:06:34z,null,open,enhancement,future,0
 13030,2025-07-02t17:06:34z,null,open,lint,future,0
 13030,2025-07-02t17:06:34z,null,open,latex,future,0

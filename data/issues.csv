@@ -483,8 +483,8 @@ number,created,closed,state,label,milestone,reactions
 12482,2025-04-07t17:38:41z,2025-04-22t15:56:29z,closed,needs-repro,none,0
 12482,2025-04-07t17:38:41z,2025-04-22t15:56:29z,closed,stale,none,0
 12479,2025-04-07t16:25:21z,2025-04-07t16:43:53z,closed,support,none,0
-12470,2025-04-07t05:16:55z,null,open,bug,v1.8,0
-12470,2025-04-07t05:16:55z,null,open,pandoc,v1.8,0
+12470,2025-04-07t05:16:55z,null,open,bug,v1.8,1
+12470,2025-04-07t05:16:55z,null,open,pandoc,v1.8,1
 12468,2025-04-06t23:35:52z,2025-04-22t15:55:30z,closed,bug,none,0
 12468,2025-04-06t23:35:52z,2025-04-22t15:55:30z,closed,needs-repro,none,0
 12468,2025-04-06t23:35:52z,2025-04-22t15:55:30z,closed,stale,none,0

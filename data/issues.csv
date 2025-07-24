@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+13121,2025-07-23t20:14:55z,null,open,bug,v1.8,0
+13121,2025-07-23t20:14:55z,null,open,jupyter,v1.8,0
+13121,2025-07-23t20:14:55z,null,open,typst,v1.8,0
+13121,2025-07-23t20:14:55z,null,open,shortcodes,v1.8,0
 13116,2025-07-22t09:52:44z,2025-07-22t12:14:23z,closed,bug,v1.8,0
 13116,2025-07-22t09:52:44z,2025-07-22t12:14:23z,closed,jupyter,v1.8,0
 13116,2025-07-22t09:52:44z,2025-07-22t12:14:23z,closed,figures,v1.8,0
@@ -3471,10 +3475,10 @@ number,created,closed,state,label,milestone,reactions
 9181,2024-03-24t21:12:47z,2024-03-25t03:51:35z,closed,support,none,0
 9179,2024-03-24t16:01:49z,2024-04-10t17:21:34z,closed,bug,v1.5,0
 9179,2024-03-24t16:01:49z,2024-04-10t17:21:34z,closed,docusaurus,v1.5,0
-9178,2024-03-24t11:51:43z,null,open,bug,future,4
-9178,2024-03-24t11:51:43z,null,open,accessibility,future,4
-9178,2024-03-24t11:51:43z,null,open,diagrams-mermaid,future,4
-9178,2024-03-24t11:51:43z,null,open,themes,future,4
+9178,2024-03-24t11:51:43z,null,open,bug,future,5
+9178,2024-03-24t11:51:43z,null,open,accessibility,future,5
+9178,2024-03-24t11:51:43z,null,open,diagrams-mermaid,future,5
+9178,2024-03-24t11:51:43z,null,open,themes,future,5
 9176,2024-03-23t17:23:55z,2024-03-23t18:06:47z,closed,editors,none,0
 9174,2024-03-23t16:34:30z,2024-03-23t16:44:47z,closed,support,none,0
 9171,2024-03-23t07:23:40z,2024-06-05t19:36:21z,closed,bug,v1.5,0
@@ -3856,8 +3860,8 @@ number,created,closed,state,label,milestone,reactions
 8772,2024-02-18t00:22:47z,null,open,latex,future,0
 8770,2024-02-17t19:31:50z,2024-03-25t19:08:05z,closed,bug,v1.5,1
 8770,2024-02-17t19:31:50z,2024-03-25t19:08:05z,closed,tables,v1.5,1
-8767,2024-02-17t13:05:50z,null,open,enhancement,future,0
-8767,2024-02-17t13:05:50z,null,open,typst,future,0
+8767,2024-02-17t13:05:50z,null,open,enhancement,future,1
+8767,2024-02-17t13:05:50z,null,open,typst,future,1
 8765,2024-02-16t23:09:55z,null,open,bug,future,0
 8763,2024-02-16t19:14:12z,null,open,bug,future,1
 8763,2024-02-16t19:14:12z,null,open,layout,future,1

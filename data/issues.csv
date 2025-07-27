@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone,reactions
+13137,2025-07-26t20:57:51z,null,open,bug,none,0
+13137,2025-07-26t20:57:51z,null,open,needs-repro,none,0
+13137,2025-07-26t20:57:51z,null,open,latex,none,0
+13135,2025-07-26t17:10:50z,2025-07-26t17:20:01z,closed,support,none,0
+13134,2025-07-26t10:18:35z,null,open,bug,none,0
+13134,2025-07-26t10:18:35z,null,open,needs-repro,none,0
 13131,2025-07-25t18:03:40z,null,open,enhancement,future,0
 13131,2025-07-25t18:03:40z,null,open,revealjs,future,0
 13131,2025-07-25t18:03:40z,null,open,dashboards,future,0
@@ -4347,9 +4353,9 @@ number,created,closed,state,label,milestone,reactions
 8284,2024-01-16t01:58:27z,2024-01-18t16:49:24z,closed,documentation,v1.4,0
 8283,2024-01-16t01:56:25z,2024-06-20t16:46:02z,closed,enhancement,v1.5,0
 8283,2024-01-16t01:56:25z,2024-06-20t16:46:02z,closed,math,v1.5,0
-8281,2024-01-15t18:39:30z,null,open,bug,future,2
-8281,2024-01-15t18:39:30z,null,open,crossref,future,2
-8281,2024-01-15t18:39:30z,null,open,callouts,future,2
+8281,2024-01-15t18:39:30z,null,open,bug,future,3
+8281,2024-01-15t18:39:30z,null,open,crossref,future,3
+8281,2024-01-15t18:39:30z,null,open,callouts,future,3
 8280,2024-01-15t17:49:15z,null,open,bug,future,0
 8280,2024-01-15t17:49:15z,null,open,lua,future,0
 8278,2024-01-15t17:05:59z,2024-01-15t17:33:31z,closed,bug,v1.4,0

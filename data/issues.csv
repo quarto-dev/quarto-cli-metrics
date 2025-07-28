@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+13141,2025-07-27t19:15:46z,2025-07-27t19:32:02z,closed,invalid,none,0
+13140,2025-07-27t18:45:14z,2025-07-27t19:31:59z,closed,invalid,none,0
 13137,2025-07-26t20:57:51z,null,open,bug,none,0
 13137,2025-07-26t20:57:51z,null,open,needs-repro,none,0
 13137,2025-07-26t20:57:51z,null,open,latex,none,0

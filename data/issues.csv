@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+13156,2025-07-30t17:27:28z,null,open,bug,none,0
+13156,2025-07-30t17:27:28z,null,open,needs-repro,none,0
 13152,2025-07-29t15:18:29z,2025-07-29t15:46:58z,closed,support,none,0
 13147,2025-07-28t09:36:51z,2025-07-28t16:43:48z,closed,support,none,0
 13141,2025-07-27t19:15:46z,2025-07-27t19:32:02z,closed,invalid,none,0
@@ -689,11 +691,11 @@ number,created,closed,state,label,milestone,reactions
 12252,2025-03-09t20:16:12z,null,open,bug,future,0
 12252,2025-03-09t20:16:12z,null,open,shiny,future,0
 12250,2025-03-09t08:15:50z,2025-03-11t06:57:54z,closed,support,none,0
-12245,2025-03-08t12:11:49z,null,open,enhancement,none,0
-12245,2025-03-08t12:11:49z,null,open,upstream,none,0
-12245,2025-03-08t12:11:49z,null,open,typst,none,0
-12245,2025-03-08t12:11:49z,null,open,pandoc,none,0
-12245,2025-03-08t12:11:49z,null,open,bibliography,none,0
+12245,2025-03-08t12:11:49z,null,open,enhancement,v1.9,0
+12245,2025-03-08t12:11:49z,null,open,upstream,v1.9,0
+12245,2025-03-08t12:11:49z,null,open,typst,v1.9,0
+12245,2025-03-08t12:11:49z,null,open,pandoc,v1.9,0
+12245,2025-03-08t12:11:49z,null,open,bibliography,v1.9,0
 12239,2025-03-07t21:55:45z,2025-03-10t18:31:42z,closed,support,none,0
 12237,2025-03-07t16:55:04z,2025-04-02t16:17:03z,closed,documentation,v1.7,2
 12236,2025-03-07t16:30:09z,null,open,bug,v1.8,0
@@ -1352,8 +1354,8 @@ number,created,closed,state,label,milestone,reactions
 11478,2024-11-19t10:07:45z,null,open,hugo,v1.8,0
 11476,2024-11-19t02:30:48z,null,open,bug,future,0
 11476,2024-11-19t02:30:48z,null,open,preview,future,0
-11475,2024-11-18t19:40:12z,null,open,bug,future,5
-11475,2024-11-18t19:40:12z,null,open,preview,future,5
+11475,2024-11-18t19:40:12z,null,open,bug,future,6
+11475,2024-11-18t19:40:12z,null,open,preview,future,6
 11471,2024-11-18t18:23:35z,2024-11-18t20:13:40z,closed,bug,v1.7,0
 11471,2024-11-18t18:23:35z,2024-11-18t20:13:40z,closed,websites,v1.7,0
 11471,2024-11-18t18:23:35z,2024-11-18t20:13:40z,closed,backport,v1.7,0
@@ -2088,9 +2090,9 @@ number,created,closed,state,label,milestone,reactions
 10566,2024-08-20t20:12:51z,2024-10-22t17:22:05z,closed,bug,v1.6,0
 10566,2024-08-20t20:12:51z,2024-10-22t17:22:05z,closed,computations,v1.6,0
 10565,2024-08-20t19:31:24z,null,open,documentation,v1.8,0
-10561,2024-08-20t08:13:22z,2025-04-04t13:50:40z,closed,enhancement,v1.7,0
-10561,2024-08-20t08:13:22z,2025-04-04t13:50:40z,closed,triaged-to,v1.7,0
-10561,2024-08-20t08:13:22z,2025-04-04t13:50:40z,closed,quarto-check,v1.7,0
+10561,2024-08-20t08:13:22z,2025-04-04t13:50:40z,closed,enhancement,v1.7,1
+10561,2024-08-20t08:13:22z,2025-04-04t13:50:40z,closed,triaged-to,v1.7,1
+10561,2024-08-20t08:13:22z,2025-04-04t13:50:40z,closed,quarto-check,v1.7,1
 10557,2024-08-19t19:32:47z,null,open,bug,v1.8,0
 10557,2024-08-19t19:32:47z,null,open,websites,v1.8,0
 10557,2024-08-19t19:32:47z,null,open,shortcodes,v1.8,0

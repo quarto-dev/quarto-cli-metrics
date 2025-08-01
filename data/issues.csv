@@ -1,4 +1,11 @@
 number,created,closed,state,label,milestone,reactions
+13163,2025-07-31t20:27:52z,null,open,bug,none,0
+13162,2025-07-31t18:16:01z,null,open,documentation,none,0
+13162,2025-07-31t18:16:01z,null,open,extensions,none,0
+13161,2025-07-31t17:24:54z,null,open,bug,none,0
+13161,2025-07-31t17:24:54z,null,open,html,none,0
+13161,2025-07-31t17:24:54z,null,open,themes,none,0
+13159,2025-07-31t11:52:19z,2025-07-31t12:14:12z,closed,invalid,none,0
 13156,2025-07-30t17:27:28z,null,open,bug,none,0
 13156,2025-07-30t17:27:28z,null,open,needs-repro,none,0
 13152,2025-07-29t15:18:29z,2025-07-29t15:46:58z,closed,support,none,0
@@ -9148,8 +9155,8 @@ number,created,closed,state,label,milestone,reactions
 2143,2022-08-26t12:23:51z,2022-08-26t17:01:53z,closed,bug,none,0
 2142,2022-08-26t12:16:44z,2023-02-20t19:15:38z,closed,bug,v1.3,1
 2141,2022-08-26t11:02:09z,2023-03-01t13:23:06z,closed,bug,v1.3,1
-2140,2022-08-26t09:08:48z,null,open,bug,future,3
-2140,2022-08-26t09:08:48z,null,open,ast,future,3
+2140,2022-08-26t09:08:48z,null,open,bug,future,4
+2140,2022-08-26t09:08:48z,null,open,ast,future,4
 2139,2022-08-26t07:58:52z,null,open,bug,future,0
 2139,2022-08-26t07:58:52z,null,open,upstream,future,0
 2139,2022-08-26t07:58:52z,null,open,revealjs,future,0

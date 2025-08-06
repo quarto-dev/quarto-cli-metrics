@@ -1,5 +1,7 @@
 number,created,closed,state,label,milestone,reactions
-13183,2025-08-04t23:49:41z,null,open,none,none,0
+13185,2025-08-05t13:01:54z,null,open,bug,v1.8,0
+13185,2025-08-05t13:01:54z,null,open,jupyter,v1.8,0
+13183,2025-08-04t23:49:41z,2025-08-05t06:22:45z,closed,invalid,none,0
 13173,2025-08-02t13:13:52z,null,open,bug,none,0
 13173,2025-08-02t13:13:52z,null,open,themes,none,0
 13170,2025-08-01t18:07:37z,2025-08-01t18:21:19z,closed,invalid,none,0
@@ -273,6 +275,7 @@ number,created,closed,state,label,milestone,reactions
 12853,2025-05-29t13:11:19z,2025-06-12t17:56:38z,closed,bug,v1.8,0
 12853,2025-05-29t13:11:19z,2025-06-12t17:56:38z,closed,embed,v1.8,0
 12851,2025-05-28t15:12:41z,null,open,bug,none,0
+12851,2025-05-28t15:12:41z,null,open,jupyter,none,0
 12848,2025-05-28t13:01:50z,2025-05-28t13:05:59z,closed,support,none,0
 12840,2025-05-27t13:58:19z,2025-05-27t14:02:42z,closed,support,none,0
 12839,2025-05-27t10:48:07z,2025-06-03t19:46:28z,closed,bug,v1.8,0

@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone,reactions
+13191,2025-08-07t15:33:12z,null,open,bug,none,0
 13186,2025-08-06t03:31:22z,null,open,enhancement,future,0
 13186,2025-08-06t03:31:22z,null,open,tables,future,0
 13186,2025-08-06t03:31:22z,null,open,latex,future,0
@@ -474,9 +475,9 @@ number,created,closed,state,label,milestone,reactions
 12564,2025-04-16t15:07:54z,2025-04-16t23:37:12z,closed,shortcodes,v1.7,1
 12564,2025-04-16t15:07:54z,2025-04-16t23:37:12z,closed,brand,v1.7,1
 12561,2025-04-16t12:42:01z,2025-04-16t12:44:43z,closed,duplicate,none,0
-12559,2025-04-16t10:01:50z,null,open,enhancement,none,0
-12559,2025-04-16t10:01:50z,null,open,extensions,none,0
-12559,2025-04-16t10:01:50z,null,open,brand,none,0
+12559,2025-04-16t10:01:50z,null,open,enhancement,v1.8,0
+12559,2025-04-16t10:01:50z,null,open,extensions,v1.8,0
+12559,2025-04-16t10:01:50z,null,open,brand,v1.8,0
 12558,2025-04-16t08:42:26z,null,open,bug,future,1
 12558,2025-04-16t08:42:26z,null,open,publishing-confluence,future,1
 12556,2025-04-15t22:23:23z,null,open,enhancement,v1.8,0
@@ -4562,8 +4563,8 @@ number,created,closed,state,label,milestone,reactions
 8083,2024-01-02t03:38:22z,2024-01-02t19:13:08z,closed,websites,v1.4,0
 8081,2024-01-01t15:44:46z,2024-01-01t16:04:50z,closed,bug,none,0
 8081,2024-01-01t15:44:46z,2024-01-01t16:04:50z,closed,upstream,none,0
-8080,2024-01-01t14:44:30z,null,open,enhancement,future,0
-8080,2024-01-01t14:44:30z,null,open,crossref,future,0
+8080,2024-01-01t14:44:30z,null,open,enhancement,future,1
+8080,2024-01-01t14:44:30z,null,open,crossref,future,1
 8079,2024-01-01t13:39:33z,null,open,enhancement,future,0
 8079,2024-01-01t13:39:33z,null,open,websites,future,0
 8079,2024-01-01t13:39:33z,null,open,about-page,future,0

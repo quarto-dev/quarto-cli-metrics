@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+13204,2025-08-11t20:51:11z,null,open,documentation,none,5
+13200,2025-08-11t08:45:46z,2025-08-11t09:00:46z,closed,duplicate,none,0
 13199,2025-08-10t16:03:13z,2025-08-10t16:17:37z,closed,duplicate,none,0
 13198,2025-08-10t08:07:38z,2025-08-10t09:19:05z,closed,support,none,0
 13196,2025-08-08t15:19:06z,null,open,bug,none,0
@@ -178,7 +180,7 @@ number,created,closed,state,label,milestone,reactions
 12981,2025-06-24t21:32:10z,2025-07-01t23:25:38z,closed,brand,v1.8,1
 12980,2025-06-24t20:13:26z,null,open,bug,none,1
 12980,2025-06-24t20:13:26z,null,open,websites,none,1
-12979,2025-06-24t19:43:56z,2025-06-25t09:19:50z,closed,support,none,0
+12979,2025-06-24t19:43:56z,2025-06-25t09:19:50z,closed,duplicate,none,0
 12977,2025-06-23t06:46:23z,2025-06-29t14:26:29z,closed,support,none,0
 12972,2025-06-20t18:55:24z,null,open,enhancement,v1.8,0
 12972,2025-06-20t18:55:24z,null,open,lint,v1.8,0

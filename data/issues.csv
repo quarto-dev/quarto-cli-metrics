@@ -1,5 +1,7 @@
 number,created,closed,state,label,milestone,reactions
-13204,2025-08-11t20:51:11z,null,open,documentation,none,5
+13211,2025-08-12t19:10:44z,null,open,bug,none,0
+13211,2025-08-12t19:10:44z,null,open,bibliography,none,0
+13204,2025-08-11t20:51:11z,null,open,documentation,none,11
 13200,2025-08-11t08:45:46z,2025-08-11t09:00:46z,closed,duplicate,none,0
 13199,2025-08-10t16:03:13z,2025-08-10t16:17:37z,closed,duplicate,none,0
 13198,2025-08-10t08:07:38z,2025-08-10t09:19:05z,closed,support,none,0

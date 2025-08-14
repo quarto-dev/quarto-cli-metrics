@@ -1,4 +1,7 @@
 number,created,closed,state,label,milestone,reactions
+13216,2025-08-13t18:57:39z,2025-08-13t19:35:54z,closed,duplicate,none,0
+13212,2025-08-13t04:50:16z,null,open,bug,none,0
+13212,2025-08-13t04:50:16z,null,open,typst,none,0
 13211,2025-08-12t19:10:44z,null,open,bug,none,0
 13211,2025-08-12t19:10:44z,null,open,bibliography,none,0
 13204,2025-08-11t20:51:11z,null,open,documentation,none,11
@@ -436,8 +439,8 @@ number,created,closed,state,label,milestone,reactions
 12646,2025-04-29t20:37:45z,null,open,bug,none,0
 12646,2025-04-29t20:37:45z,null,open,jupyter,none,0
 12646,2025-04-29t20:37:45z,null,open,projects,none,0
-12643,2025-04-29t18:43:46z,null,open,bug,v1.8,0
-12643,2025-04-29t18:43:46z,null,open,brand,v1.8,0
+12643,2025-04-29t18:43:46z,2025-08-13t14:44:12z,closed,bug,v1.8,0
+12643,2025-04-29t18:43:46z,2025-08-13t14:44:12z,closed,brand,v1.8,0
 12641,2025-04-29t15:15:13z,null,open,testing,v1.8,0
 12640,2025-04-29t14:44:45z,2025-04-29t14:57:35z,closed,support,none,0
 12637,2025-04-28t20:36:26z,null,open,bug,none,0
@@ -490,9 +493,9 @@ number,created,closed,state,label,milestone,reactions
 12564,2025-04-16t15:07:54z,2025-04-16t23:37:12z,closed,shortcodes,v1.7,1
 12564,2025-04-16t15:07:54z,2025-04-16t23:37:12z,closed,brand,v1.7,1
 12561,2025-04-16t12:42:01z,2025-04-16t12:44:43z,closed,duplicate,none,0
-12559,2025-04-16t10:01:50z,null,open,enhancement,v1.8,0
-12559,2025-04-16t10:01:50z,null,open,extensions,v1.8,0
-12559,2025-04-16t10:01:50z,null,open,brand,v1.8,0
+12559,2025-04-16t10:01:50z,2025-08-13t18:00:38z,closed,enhancement,v1.8,0
+12559,2025-04-16t10:01:50z,2025-08-13t18:00:38z,closed,extensions,v1.8,0
+12559,2025-04-16t10:01:50z,2025-08-13t18:00:38z,closed,brand,v1.8,0
 12558,2025-04-16t08:42:26z,null,open,bug,future,1
 12558,2025-04-16t08:42:26z,null,open,publishing-confluence,future,1
 12556,2025-04-15t22:23:23z,null,open,enhancement,v1.8,0

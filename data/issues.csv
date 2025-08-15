@@ -1,10 +1,12 @@
 number,created,closed,state,label,milestone,reactions
-13216,2025-08-13t18:57:39z,2025-08-13t19:35:54z,closed,duplicate,none,0
+13216,2025-08-13t18:57:39z,null,open,bug,none,0
+13216,2025-08-13t18:57:39z,null,open,code-blocks,none,0
+13216,2025-08-13t18:57:39z,null,open,code-annotation,none,0
 13212,2025-08-13t04:50:16z,null,open,bug,none,0
 13212,2025-08-13t04:50:16z,null,open,typst,none,0
 13211,2025-08-12t19:10:44z,null,open,bug,none,0
 13211,2025-08-12t19:10:44z,null,open,bibliography,none,0
-13204,2025-08-11t20:51:11z,null,open,documentation,none,11
+13204,2025-08-11t20:51:11z,null,open,documentation,none,12
 13200,2025-08-11t08:45:46z,2025-08-11t09:00:46z,closed,duplicate,none,0
 13199,2025-08-10t16:03:13z,2025-08-10t16:17:37z,closed,duplicate,none,0
 13198,2025-08-10t08:07:38z,2025-08-10t09:19:05z,closed,support,none,0
@@ -38,6 +40,7 @@ number,created,closed,state,label,milestone,reactions
 13159,2025-07-31t11:52:19z,2025-07-31t12:14:12z,closed,invalid,none,0
 13156,2025-07-30t17:27:28z,null,open,bug,none,0
 13156,2025-07-30t17:27:28z,null,open,needs-repro,none,0
+13156,2025-07-30t17:27:28z,null,open,stale,none,0
 13152,2025-07-29t15:18:29z,2025-07-29t15:46:58z,closed,support,none,0
 13147,2025-07-28t09:36:51z,2025-07-28t16:43:48z,closed,support,none,0
 13141,2025-07-27t19:15:46z,2025-07-27t19:32:02z,closed,invalid,none,0
@@ -1204,9 +1207,9 @@ number,created,closed,state,label,milestone,reactions
 11690,2024-12-16t16:13:29z,null,open,convert,v1.8,1
 11686,2024-12-15t06:24:55z,2024-12-15t09:15:32z,closed,duplicate,none,0
 11684,2024-12-14t00:45:10z,2024-12-18t07:50:01z,closed,support,none,0
-11683,2024-12-13t20:39:15z,null,open,bug,future,2
-11683,2024-12-13t20:39:15z,null,open,tables,future,2
-11683,2024-12-13t20:39:15z,null,open,typst,future,2
+11683,2024-12-13t20:39:15z,null,open,bug,future,3
+11683,2024-12-13t20:39:15z,null,open,tables,future,3
+11683,2024-12-13t20:39:15z,null,open,typst,future,3
 11682,2024-12-13t18:28:28z,null,open,bug,none,0
 11682,2024-12-13t18:28:28z,null,open,jupyter,none,0
 11679,2024-12-13t14:28:52z,null,open,maintenance,v1.8,0

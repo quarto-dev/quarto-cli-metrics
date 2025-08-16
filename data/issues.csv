@@ -1,4 +1,7 @@
 number,created,closed,state,label,milestone,reactions
+13222,2025-08-15t11:22:02z,null,open,enhancement,v1.8,1
+13222,2025-08-15t11:22:02z,null,open,extensions,v1.8,1
+13222,2025-08-15t11:22:02z,null,open,brand,v1.8,1
 13216,2025-08-13t18:57:39z,null,open,bug,none,0
 13216,2025-08-13t18:57:39z,null,open,code-blocks,none,0
 13216,2025-08-13t18:57:39z,null,open,code-annotation,none,0
@@ -10,9 +13,10 @@ number,created,closed,state,label,milestone,reactions
 13200,2025-08-11t08:45:46z,2025-08-11t09:00:46z,closed,duplicate,none,0
 13199,2025-08-10t16:03:13z,2025-08-10t16:17:37z,closed,duplicate,none,0
 13198,2025-08-10t08:07:38z,2025-08-10t09:19:05z,closed,support,none,0
-13196,2025-08-08t15:19:06z,null,open,bug,none,0
-13196,2025-08-08t15:19:06z,null,open,code-blocks,none,0
-13196,2025-08-08t15:19:06z,null,open,code-annotation,none,0
+13196,2025-08-08t15:19:06z,null,open,bug,v1.8,0
+13196,2025-08-08t15:19:06z,null,open,regression,v1.8,0
+13196,2025-08-08t15:19:06z,null,open,code-blocks,v1.8,0
+13196,2025-08-08t15:19:06z,null,open,code-annotation,v1.8,0
 13195,2025-08-08t14:55:56z,null,open,bug,none,0
 13195,2025-08-08t14:55:56z,null,open,accessibility,none,0
 13195,2025-08-08t14:55:56z,null,open,themes,none,0
@@ -1108,8 +1112,8 @@ number,created,closed,state,label,milestone,reactions
 11810,2025-01-07t17:56:45z,2025-01-08t18:25:56z,closed,support,none,0
 11804,2025-01-06t21:45:27z,null,open,third-party,none,0
 11804,2025-01-06t21:45:27z,null,open,jupyter,none,0
-11800,2025-01-06t12:40:03z,null,open,enhancement,v1.8,2
-11800,2025-01-06t12:40:03z,null,open,latex,v1.8,2
+11800,2025-01-06t12:40:03z,null,open,enhancement,v1.8,3
+11800,2025-01-06t12:40:03z,null,open,latex,v1.8,3
 11796,2025-01-05t10:48:01z,2025-01-05t10:56:01z,closed,support,none,0
 11793,2025-01-05t03:06:15z,2025-03-11t17:06:07z,closed,documentation,v1.7,0
 11789,2025-01-04t20:24:25z,null,open,bug,none,0
@@ -7035,8 +7039,8 @@ number,created,closed,state,label,milestone,reactions
 5302,2023-04-25t10:51:47z,null,open,bug,future,0
 5302,2023-04-25t10:51:47z,null,open,callouts,future,0
 5302,2023-04-25t10:51:47z,null,open,source-code,future,0
-5301,2023-04-25t09:22:02z,null,open,enhancement,future,7
-5301,2023-04-25t09:22:02z,null,open,websites,future,7
+5301,2023-04-25t09:22:02z,null,open,enhancement,future,9
+5301,2023-04-25t09:22:02z,null,open,websites,future,9
 5299,2023-04-25t08:05:42z,2023-05-04t14:14:01z,closed,bug,v1.4,3
 5299,2023-04-25t08:05:42z,2023-05-04t14:14:01z,closed,publishing-confluence,v1.4,3
 5298,2023-04-25t06:20:35z,2023-05-23t20:11:01z,closed,bug,v1.4,0

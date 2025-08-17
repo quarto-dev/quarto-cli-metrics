@@ -1,4 +1,9 @@
 number,created,closed,state,label,milestone,reactions
+13227,2025-08-16t13:33:56z,null,open,bug,none,0
+13227,2025-08-16t13:33:56z,null,open,crossref,none,0
+13227,2025-08-16t13:33:56z,null,open,tables,none,0
+13227,2025-08-16t13:33:56z,null,open,latex,none,0
+13227,2025-08-16t13:33:56z,null,open,triaged-to,none,0
 13222,2025-08-15t11:22:02z,null,open,enhancement,v1.8,1
 13222,2025-08-15t11:22:02z,null,open,extensions,v1.8,1
 13222,2025-08-15t11:22:02z,null,open,brand,v1.8,1
@@ -6452,10 +6457,10 @@ number,created,closed,state,label,milestone,reactions
 5967,2023-06-19t13:44:50z,null,open,bug,future,6
 5964,2023-06-18t18:01:29z,2023-12-12t18:21:26z,closed,bug,v1.4,0
 5964,2023-06-18t18:01:29z,2023-12-12t18:21:26z,closed,triaged-to,v1.4,0
-5961,2023-06-18t13:32:41z,null,open,enhancement,future,12
-5961,2023-06-18t13:32:41z,null,open,websites,future,12
-5961,2023-06-18t13:32:41z,null,open,html,future,12
-5961,2023-06-18t13:32:41z,null,open,themes,future,12
+5961,2023-06-18t13:32:41z,null,open,enhancement,future,13
+5961,2023-06-18t13:32:41z,null,open,websites,future,13
+5961,2023-06-18t13:32:41z,null,open,html,future,13
+5961,2023-06-18t13:32:41z,null,open,themes,future,13
 5960,2023-06-18t11:59:02z,null,open,bug,future,0
 5960,2023-06-18t11:59:02z,null,open,crossref,future,0
 5960,2023-06-18t11:59:02z,null,open,latex,future,0

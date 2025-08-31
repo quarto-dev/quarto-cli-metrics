@@ -1,4 +1,9 @@
 number,created,closed,state,label,milestone,reactions
+13304,2025-08-30t17:38:28z,null,open,bug,v1.9,0
+13304,2025-08-30t17:38:28z,null,open,upstream,v1.9,0
+13304,2025-08-30t17:38:28z,null,open,themes,v1.9,0
+13303,2025-08-30t15:23:27z,null,open,bug,none,0
+13302,2025-08-30t11:13:38z,null,open,bug,none,0
 13301,2025-08-29t22:45:26z,null,open,bug,none,0
 13301,2025-08-29t22:45:26z,null,open,epub,none,0
 13295,2025-08-28t20:25:10z,null,open,documentation,v1.8,1
@@ -108,6 +113,7 @@ number,created,closed,state,label,milestone,reactions
 13135,2025-07-26t17:10:50z,2025-07-26t17:20:01z,closed,support,none,0
 13134,2025-07-26t10:18:35z,null,open,bug,none,0
 13134,2025-07-26t10:18:35z,null,open,needs-repro,none,0
+13134,2025-07-26t10:18:35z,null,open,stale,none,0
 13131,2025-07-25t18:03:40z,null,open,enhancement,future,0
 13131,2025-07-25t18:03:40z,null,open,revealjs,future,0
 13131,2025-07-25t18:03:40z,null,open,dashboards,future,0

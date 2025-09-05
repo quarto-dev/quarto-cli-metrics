@@ -1,5 +1,13 @@
 number,created,closed,state,label,milestone,reactions
-13329,2025-09-04t00:11:03z,null,open,bug,none,0
+13334,2025-09-04t21:56:41z,null,open,bug,v1.8,0
+13334,2025-09-04t21:56:41z,null,open,pandoc-lua,v1.8,0
+13334,2025-09-04t21:56:41z,null,open,triaged-to,v1.8,0
+13333,2025-09-04t20:24:16z,null,open,bug,none,0
+13333,2025-09-04t20:24:16z,null,open,needs-repro,none,0
+13333,2025-09-04t20:24:16z,null,open,preview,none,0
+13330,2025-09-04t10:00:48z,2025-09-04t10:21:02z,closed,bug,none,0
+13329,2025-09-04t00:11:03z,null,open,enhancement,v1.9,0
+13329,2025-09-04t00:11:03z,null,open,websites,v1.9,0
 13326,2025-09-03t18:18:09z,null,open,enhancement,future,0
 13322,2025-09-03t01:07:48z,null,open,bug,v1.8,0
 13322,2025-09-03t01:07:48z,null,open,documentation,v1.8,0
@@ -2543,8 +2551,6 @@ number,created,closed,state,label,milestone,reactions
 10271,2024-07-11t07:11:21z,null,open,citations,none,0
 10268,2024-07-10t21:17:52z,2024-08-27t15:27:22z,closed,bug,v1.6,1
 10268,2024-07-10t21:17:52z,2024-08-27t15:27:22z,closed,editors,v1.6,1
-10265,2024-07-10t12:59:41z,null,open,bug,none,0
-10265,2024-07-10t12:59:41z,null,open,preview,none,0
 10267,2024-07-10t07:23:23z,null,open,enhancement,v1.8,0
 10267,2024-07-10t07:23:23z,null,open,websites,v1.8,0
 10263,2024-07-10t03:50:03z,null,open,enhancement,none,0

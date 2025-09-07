@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+13340,2025-09-06t18:56:17z,null,open,enhancement,none,0
+13340,2025-09-06t18:56:17z,null,open,tabsets,none,0
+13338,2025-09-06t14:39:25z,null,open,enhancement,none,0
+13338,2025-09-06t14:39:25z,null,open,brand,none,0
 13337,2025-09-05t18:40:29z,null,open,bug,none,0
 13337,2025-09-05t18:40:29z,null,open,figures,none,0
 13337,2025-09-05t18:40:29z,null,open,plotly,none,0
@@ -271,8 +275,8 @@ number,created,closed,state,label,milestone,reactions
 12987,2025-06-26t09:49:28z,null,open,project-scripts,future,0
 12985,2025-06-25t16:12:27z,null,open,enhancement,none,0
 12985,2025-06-25t16:12:27z,null,open,websites,none,0
-12984,2025-06-25t12:58:19z,null,open,bug,none,0
-12984,2025-06-25t12:58:19z,null,open,layout,none,0
+12984,2025-06-25t12:58:19z,null,open,bug,none,1
+12984,2025-06-25t12:58:19z,null,open,layout,none,1
 12983,2025-06-25t11:51:27z,null,open,enhancement,future,0
 12983,2025-06-25t11:51:27z,null,open,inspect,future,0
 12982,2025-06-24t22:39:50z,2025-06-30t17:16:48z,closed,bug,v1.8,1
@@ -1626,8 +1630,8 @@ number,created,closed,state,label,milestone,reactions
 11286,2024-11-02t15:53:19z,null,open,bug,future,0
 11286,2024-11-02t15:53:19z,null,open,websites,future,0
 11286,2024-11-02t15:53:19z,null,open,website-navigation,future,0
-11285,2024-11-02t15:30:58z,null,open,bug,future,0
-11285,2024-11-02t15:30:58z,null,open,layout,future,0
+11285,2024-11-02t15:30:58z,null,open,bug,future,1
+11285,2024-11-02t15:30:58z,null,open,layout,future,1
 11282,2024-11-01t21:26:50z,2024-11-01t21:45:16z,closed,none,none,0
 11278,2024-11-01t19:11:05z,2025-01-06t16:33:30z,closed,documentation,v1.6,0
 11278,2024-11-01t19:11:05z,2025-01-06t16:33:30z,closed,triaged-to,v1.6,0

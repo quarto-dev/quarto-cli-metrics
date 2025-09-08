@@ -1,8 +1,13 @@
 number,created,closed,state,label,milestone,reactions
-13340,2025-09-06t18:56:17z,null,open,enhancement,none,0
-13340,2025-09-06t18:56:17z,null,open,tabsets,none,0
-13338,2025-09-06t14:39:25z,null,open,enhancement,none,0
-13338,2025-09-06t14:39:25z,null,open,brand,none,0
+13344,2025-09-07t23:54:29z,null,open,none,none,0
+13342,2025-09-07t19:09:37z,null,open,bug,v1.9,0
+13342,2025-09-07t19:09:37z,null,open,lua,v1.9,0
+13342,2025-09-07t19:09:37z,null,open,shortcodes,v1.9,0
+13340,2025-09-06t18:56:17z,null,open,enhancement,future,0
+13340,2025-09-06t18:56:17z,null,open,tabsets,future,0
+13340,2025-09-06t18:56:17z,null,open,needs-design,future,0
+13338,2025-09-06t14:39:25z,null,open,enhancement,v1.9,0
+13338,2025-09-06t14:39:25z,null,open,brand,v1.9,0
 13337,2025-09-05t18:40:29z,null,open,bug,none,0
 13337,2025-09-05t18:40:29z,null,open,figures,none,0
 13337,2025-09-05t18:40:29z,null,open,plotly,none,0

@@ -1,5 +1,11 @@
 number,created,closed,state,label,milestone,reactions
-13351,2025-09-08t14:04:04z,null,open,documentation,none,0
+13358,2025-09-09t16:44:59z,null,open,enhancement,v1.9,0
+13358,2025-09-09t16:44:59z,null,open,lint,v1.9,0
+13357,2025-09-09t14:46:52z,null,open,enhancement,future,0
+13357,2025-09-09t14:46:52z,null,open,revealjs,future,0
+13356,2025-09-09t14:43:47z,null,open,enhancement,future,0
+13356,2025-09-09t14:43:47z,null,open,revealjs,future,0
+13351,2025-09-08t14:04:04z,null,open,documentation,v1.9,0
 13344,2025-09-07t23:54:29z,2025-09-08t01:33:55z,closed,invalid,none,0
 13342,2025-09-07t19:09:37z,null,open,bug,v1.9,0
 13342,2025-09-07t19:09:37z,null,open,lua,v1.9,0
@@ -9032,8 +9038,8 @@ number,created,closed,state,label,milestone,reactions
 2566,2022-09-22t21:17:14z,2022-12-02t20:48:08z,closed,needs-repro,v1.3,0
 2565,2022-09-22t21:00:39z,2022-09-23t11:17:11z,closed,none,none,0
 2557,2022-09-22t15:24:32z,2022-09-23t09:17:13z,closed,none,none,0
-2556,2022-09-22t14:38:57z,null,open,enhancement,future,16
-2556,2022-09-22t14:38:57z,null,open,books,future,16
+2556,2022-09-22t14:38:57z,null,open,enhancement,future,17
+2556,2022-09-22t14:38:57z,null,open,books,future,17
 2555,2022-09-22t14:28:54z,2022-09-22t14:48:38z,closed,invalid,none,0
 2553,2022-09-22t13:53:22z,2022-09-22t14:54:25z,closed,enhancement,none,0
 2553,2022-09-22t13:53:22z,2022-09-22t14:54:25z,closed,third-party,none,0

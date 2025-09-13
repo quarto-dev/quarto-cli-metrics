@@ -1,4 +1,13 @@
 number,created,closed,state,label,milestone,reactions
+13370,2025-09-12t19:10:02z,null,open,bug,none,0
+13369,2025-09-12t17:48:36z,null,open,bug,hot-fix,0
+13369,2025-09-12t17:48:36z,null,open,brand,hot-fix,0
+13369,2025-09-12t17:48:36z,null,open,dark-mode,hot-fix,0
+13368,2025-09-12t15:11:28z,null,open,lint,v1.9,0
+13367,2025-09-12t15:00:05z,null,open,bug,none,0
+13367,2025-09-12t15:00:05z,null,open,needs-repro,none,0
+13366,2025-09-12t09:21:30z,null,open,bug,none,0
+13366,2025-09-12t09:21:30z,null,open,diagrams-mermaid,none,0
 13362,2025-09-11t07:26:54z,null,open,bug,v1.9,0
 13362,2025-09-11t07:26:54z,null,open,open-pr,v1.9,0
 13362,2025-09-11t07:26:54z,null,open,typst,v1.9,0
@@ -33,9 +42,9 @@ number,created,closed,state,label,milestone,reactions
 13329,2025-09-04t00:11:03z,null,open,enhancement,v1.9,0
 13329,2025-09-04t00:11:03z,null,open,websites,v1.9,0
 13326,2025-09-03t18:18:09z,null,open,enhancement,future,0
-13322,2025-09-03t01:07:48z,null,open,bug,v1.8,0
-13322,2025-09-03t01:07:48z,null,open,documentation,v1.8,0
-13322,2025-09-03t01:07:48z,null,open,shortcodes,v1.8,0
+13322,2025-09-03t01:07:48z,2025-09-12t12:24:54z,closed,bug,v1.8,0
+13322,2025-09-03t01:07:48z,2025-09-12t12:24:54z,closed,documentation,v1.8,0
+13322,2025-09-03t01:07:48z,2025-09-12t12:24:54z,closed,shortcodes,v1.8,0
 13321,2025-09-02t20:29:16z,null,open,bug,future,0
 13321,2025-09-02t20:29:16z,null,open,diagrams-mermaid,future,0
 13321,2025-09-02t20:29:16z,null,open,themes,future,0

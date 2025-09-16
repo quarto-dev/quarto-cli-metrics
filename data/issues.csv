@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+13376,2025-09-15t16:53:50z,null,open,enhancement,none,0
+13376,2025-09-15t16:53:50z,null,open,math,none,0
 13374,2025-09-14t15:07:04z,null,open,bug,none,0
 13374,2025-09-14t15:07:04z,null,open,windows,none,0
 13372,2025-09-13t17:37:31z,null,open,bug,none,0
@@ -6,14 +8,14 @@ number,created,closed,state,label,milestone,reactions
 13372,2025-09-13t17:37:31z,null,open,beamer,none,0
 13370,2025-09-12t19:10:02z,null,open,bug,none,0
 13370,2025-09-12t19:10:02z,null,open,julia,none,0
+13370,2025-09-12t19:10:02z,null,open,plotly,none,0
 13369,2025-09-12t17:48:36z,null,open,bug,hot-fix,0
 13369,2025-09-12t17:48:36z,null,open,brand,hot-fix,0
 13369,2025-09-12t17:48:36z,null,open,dark-mode,hot-fix,0
 13368,2025-09-12t15:11:28z,null,open,lint,v1.9,0
 13367,2025-09-12t15:00:05z,null,open,bug,none,0
 13367,2025-09-12t15:00:05z,null,open,needs-repro,none,0
-13366,2025-09-12t09:21:30z,null,open,bug,none,0
-13366,2025-09-12t09:21:30z,null,open,diagrams-mermaid,none,0
+13366,2025-09-12t09:21:30z,2025-09-15t08:34:14z,closed,support,none,0
 13362,2025-09-11t07:26:54z,null,open,bug,v1.9,0
 13362,2025-09-11t07:26:54z,null,open,open-pr,v1.9,0
 13362,2025-09-11t07:26:54z,null,open,typst,v1.9,0

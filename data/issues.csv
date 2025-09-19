@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone,reactions
+13387,2025-09-18t16:10:22z,2025-09-18t17:43:27z,closed,support,v1.9,0
 13385,2025-09-17t09:02:31z,null,open,bug,none,0
 13384,2025-09-16t20:24:28z,null,open,bug,none,0
 13384,2025-09-16t20:24:28z,null,open,extensions,none,0
@@ -6,6 +7,7 @@ number,created,closed,state,label,milestone,reactions
 13383,2025-09-16t18:00:52z,null,open,regression,hot-fix,0
 13383,2025-09-16t18:00:52z,null,open,themes,hot-fix,0
 13383,2025-09-16t18:00:52z,null,open,brand,hot-fix,0
+13382,2025-09-16t16:27:37z,null,open,documentation,none,0
 13382,2025-09-16t16:27:37z,null,open,enhancement,none,0
 13382,2025-09-16t16:27:37z,null,open,html,none,0
 13381,2025-09-16t16:02:18z,null,open,bug,none,0
@@ -19,8 +21,9 @@ number,created,closed,state,label,milestone,reactions
 13379,2025-09-16t10:17:36z,null,open,listings,none,0
 13376,2025-09-15t16:53:50z,2025-09-17t09:32:45z,closed,enhancement,none,0
 13376,2025-09-15t16:53:50z,2025-09-17t09:32:45z,closed,math,none,0
-13374,2025-09-14t15:07:04z,null,open,bug,none,0
-13374,2025-09-14t15:07:04z,null,open,windows,none,0
+13374,2025-09-14t15:07:04z,2025-09-18t12:43:42z,closed,duplicate,none,0
+13374,2025-09-14t15:07:04z,2025-09-18t12:43:42z,closed,wontfix,none,0
+13374,2025-09-14t15:07:04z,2025-09-18t12:43:42z,closed,windows,none,0
 13372,2025-09-13t17:37:31z,null,open,bug,none,0
 13372,2025-09-13t17:37:31z,null,open,regression,none,0
 13372,2025-09-13t17:37:31z,null,open,beamer,none,0

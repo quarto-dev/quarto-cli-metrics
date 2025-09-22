@@ -5620,7 +5620,7 @@ number,created,closed,state,label,milestone,reactions
 7157,2023-10-06t16:31:47z,null,open,lint,future,0
 7156,2023-10-06t15:01:09z,2023-10-19t13:40:20z,closed,bug,v1.4,0
 7156,2023-10-06t15:01:09z,2023-10-19t13:40:20z,closed,diagrams-mermaid,v1.4,0
-7155,2023-10-06t15:00:38z,2023-10-06t17:40:51z,closed,duplicate,none,1
+7155,2023-10-06t15:00:38z,2023-10-06t17:40:51z,closed,duplicate,none,2
 7154,2023-10-06t14:32:05z,null,open,documentation,future,0
 7154,2023-10-06t14:32:05z,null,open,enhancement,future,0
 7154,2023-10-06t14:32:05z,null,open,diagnostics,future,0
@@ -7212,8 +7212,8 @@ number,created,closed,state,label,milestone,reactions
 5302,2023-04-25t10:51:47z,null,open,bug,future,0
 5302,2023-04-25t10:51:47z,null,open,callouts,future,0
 5302,2023-04-25t10:51:47z,null,open,source-code,future,0
-5301,2023-04-25t09:22:02z,null,open,enhancement,future,9
-5301,2023-04-25t09:22:02z,null,open,websites,future,9
+5301,2023-04-25t09:22:02z,null,open,enhancement,future,10
+5301,2023-04-25t09:22:02z,null,open,websites,future,10
 5299,2023-04-25t08:05:42z,2023-05-04t14:14:01z,closed,bug,v1.4,3
 5299,2023-04-25t08:05:42z,2023-05-04t14:14:01z,closed,publishing-confluence,v1.4,3
 5298,2023-04-25t06:20:35z,2023-05-23t20:11:01z,closed,bug,v1.4,0

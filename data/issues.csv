@@ -1,7 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+13400,2025-09-22t11:51:18z,null,open,bug,v1.9,0
+13400,2025-09-22t11:51:18z,null,open,includes,v1.9,0
+13400,2025-09-22t11:51:18z,null,open,qmd-syntax,v1.9,0
 13396,2025-09-20t20:16:53z,null,open,bug,hot-fix,0
-13395,2025-09-20t17:56:27z,null,open,enhancement,none,0
-13395,2025-09-20t17:56:27z,null,open,editors,none,0
 13394,2025-09-20t14:28:16z,null,open,bug,future,0
 13394,2025-09-20t14:28:16z,null,open,files,future,0
 13393,2025-09-20t09:58:07z,null,open,enhancement,future,0
@@ -15,7 +16,9 @@ number,created,closed,state,label,milestone,reactions
 13388,2025-09-19t00:40:13z,null,open,crossref,v1.9,0
 13388,2025-09-19t00:40:13z,null,open,typst,v1.9,0
 13387,2025-09-18t16:10:22z,2025-09-18t17:43:27z,closed,support,v1.9,0
-13385,2025-09-17t09:02:31z,null,open,bug,none,0
+13385,2025-09-17t09:02:31z,null,open,bug,future,0
+13385,2025-09-17t09:02:31z,null,open,windows,future,0
+13385,2025-09-17t09:02:31z,null,open,jupyter,future,0
 13384,2025-09-16t20:24:28z,null,open,bug,none,0
 13384,2025-09-16t20:24:28z,null,open,extensions,none,0
 13383,2025-09-16t18:00:52z,null,open,bug,hot-fix,0
@@ -36,9 +39,9 @@ number,created,closed,state,label,milestone,reactions
 13379,2025-09-16t10:17:36z,null,open,listings,none,0
 13376,2025-09-15t16:53:50z,2025-09-17t09:32:45z,closed,enhancement,none,0
 13376,2025-09-15t16:53:50z,2025-09-17t09:32:45z,closed,math,none,0
-13374,2025-09-14t15:07:04z,2025-09-18t12:43:42z,closed,duplicate,none,0
-13374,2025-09-14t15:07:04z,2025-09-18t12:43:42z,closed,wontfix,none,0
-13374,2025-09-14t15:07:04z,2025-09-18t12:43:42z,closed,windows,none,0
+13374,2025-09-14t15:07:04z,2025-09-18t12:43:42z,closed,duplicate,v1.9,0
+13374,2025-09-14t15:07:04z,2025-09-18t12:43:42z,closed,wontfix,v1.9,0
+13374,2025-09-14t15:07:04z,2025-09-18t12:43:42z,closed,windows,v1.9,0
 13372,2025-09-13t17:37:31z,null,open,bug,none,0
 13372,2025-09-13t17:37:31z,null,open,regression,none,0
 13372,2025-09-13t17:37:31z,null,open,beamer,none,0
@@ -1716,8 +1719,9 @@ number,created,closed,state,label,milestone,reactions
 11272,2024-11-01t16:40:30z,null,open,bug,v1.9,0
 11272,2024-11-01t16:40:30z,null,open,early-in-release,v1.9,0
 11272,2024-11-01t16:40:30z,null,open,brand,v1.9,0
-11265,2024-10-31t19:14:05z,null,open,enhancement,none,0
-11265,2024-10-31t19:14:05z,null,open,revealjs,none,0
+11265,2024-10-31t19:14:05z,null,open,enhancement,v1.9,0
+11265,2024-10-31t19:14:05z,null,open,revealjs,v1.9,0
+11265,2024-10-31t19:14:05z,null,open,video,v1.9,0
 11259,2024-10-31t14:36:22z,2024-10-31t15:45:54z,closed,documentation,v1.6,0
 11258,2024-10-31t13:25:30z,2024-10-31t21:50:41z,closed,documentation,none,0
 11258,2024-10-31t13:25:30z,2024-10-31t21:50:41z,closed,needs-repro,none,0

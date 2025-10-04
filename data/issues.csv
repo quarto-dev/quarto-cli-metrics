@@ -18,9 +18,9 @@ number,created,closed,state,label,milestone,reactions
 13478,2025-09-30t20:14:03z,null,open,bug,none,0
 13478,2025-09-30t20:14:03z,null,open,books,none,0
 13477,2025-09-30t20:00:54z,null,open,bug,none,0
-13474,2025-09-30t15:45:10z,null,open,bug,v1.9,0
-13474,2025-09-30t15:45:10z,null,open,typst,v1.9,0
-13474,2025-09-30t15:45:10z,null,open,brand,v1.9,0
+13474,2025-09-30t15:45:10z,2025-10-03t20:51:19z,closed,bug,v1.9,0
+13474,2025-09-30t15:45:10z,2025-10-03t20:51:19z,closed,typst,v1.9,0
+13474,2025-09-30t15:45:10z,2025-10-03t20:51:19z,closed,brand,v1.9,0
 13464,2025-09-29t17:52:20z,null,open,bug,none,0
 13464,2025-09-29t17:52:20z,null,open,preview,none,0
 13463,2025-09-29t16:34:08z,null,open,bug,v1.9,0
@@ -1257,8 +1257,8 @@ number,created,closed,state,label,milestone,reactions
 11932,2025-01-22t19:07:43z,2025-02-24t18:16:58z,closed,bug,v1.7,0
 11932,2025-01-22t19:07:43z,2025-02-24t18:16:58z,closed,upstream,v1.7,0
 11932,2025-01-22t19:07:43z,2025-02-24t18:16:58z,closed,tables,v1.7,0
-11929,2025-01-22t15:45:32z,null,open,bug,v1.9,0
-11929,2025-01-22t15:45:32z,null,open,brand,v1.9,0
+11929,2025-01-22t15:45:32z,2025-10-03t20:10:14z,closed,bug,v1.9,0
+11929,2025-01-22t15:45:32z,2025-10-03t20:10:14z,closed,brand,v1.9,0
 11931,2025-01-22t09:03:11z,2025-01-24t09:24:45z,closed,support,none,0
 11923,2025-01-21t21:25:20z,null,open,bug,none,0
 11923,2025-01-21t21:25:20z,null,open,html,none,0
@@ -9973,8 +9973,8 @@ number,created,closed,state,label,milestone,reactions
 1447,2022-07-18t13:38:56z,2025-05-20t19:37:47z,closed,bug,future,0
 1446,2022-07-18t13:37:24z,null,open,enhancement,future,1
 1446,2022-07-18t13:37:24z,null,open,good-first-issue,future,1
-1445,2022-07-18t09:20:57z,2024-09-20t09:20:12z,closed,enhancement,v1.6,2
-1445,2022-07-18t09:20:57z,2024-09-20t09:20:12z,closed,revealjs,v1.6,2
+1445,2022-07-18t09:20:57z,2024-09-20t09:20:12z,closed,enhancement,v1.6,3
+1445,2022-07-18t09:20:57z,2024-09-20t09:20:12z,closed,revealjs,v1.6,3
 1444,2022-07-18t06:19:37z,2022-08-09t12:54:16z,closed,bug,v1.1,0
 1441,2022-07-17t22:09:13z,2022-09-21t18:46:18z,closed,bug,v1.2,0
 1436,2022-07-17t14:15:45z,null,open,bug,future,0

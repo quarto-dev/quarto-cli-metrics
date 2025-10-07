@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone,reactions
+13508,2025-10-06t17:40:11z,2025-10-06t23:20:16z,closed,enhancement,v1.9,0
+13508,2025-10-06t17:40:11z,2025-10-06t23:20:16z,closed,video,v1.9,0
+13506,2025-10-06t14:45:13z,null,open,bug,hot-fix,0
+13506,2025-10-06t14:45:13z,null,open,websites,hot-fix,0
+13506,2025-10-06t14:45:13z,null,open,regression,hot-fix,0
+13505,2025-10-06t12:39:53z,null,open,documentation,none,0
 13503,2025-10-05t17:31:10z,2025-10-05t17:57:52z,closed,duplicate,none,0
 13501,2025-10-05t13:28:30z,null,open,enhancement,none,0
 13501,2025-10-05t13:28:30z,null,open,diagrams-mermaid,none,0
@@ -871,10 +877,10 @@ number,created,closed,state,label,milestone,reactions
 12434,2025-04-02t18:56:54z,null,open,bug,none,0
 12434,2025-04-02t18:56:54z,null,open,crossref,none,0
 12434,2025-04-02t18:56:54z,null,open,jupyter,none,0
-12432,2025-04-02t17:12:52z,null,open,bug,v1.9,2
-12432,2025-04-02t17:12:52z,null,open,callouts,v1.9,2
-12432,2025-04-02t17:12:52z,null,open,html,v1.9,2
-12432,2025-04-02t17:12:52z,null,open,brand,v1.9,2
+12432,2025-04-02t17:12:52z,null,open,bug,v1.9,3
+12432,2025-04-02t17:12:52z,null,open,callouts,v1.9,3
+12432,2025-04-02t17:12:52z,null,open,html,v1.9,3
+12432,2025-04-02t17:12:52z,null,open,brand,v1.9,3
 12423,2025-04-01t15:20:47z,null,open,bug,none,0
 12423,2025-04-01t15:20:47z,null,open,jupyter,none,0
 12420,2025-04-01t09:24:04z,null,open,enhancement,future,0

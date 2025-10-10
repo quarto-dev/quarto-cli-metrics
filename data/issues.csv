@@ -1,5 +1,9 @@
 number,created,closed,state,label,milestone,reactions
+13526,2025-10-09t21:33:32z,null,open,bug,none,0
+13526,2025-10-09t21:33:32z,null,open,needs-repro,none,0
+13526,2025-10-09t21:33:32z,null,open,latex,none,0
 13522,2025-10-08t15:52:29z,null,open,bug,none,0
+13522,2025-10-08t15:52:29z,null,open,crossref,none,0
 13521,2025-10-08t13:28:46z,null,open,documentation,none,1
 13521,2025-10-08t13:28:46z,null,open,typst,none,1
 13520,2025-10-08t13:13:34z,null,open,enhancement,v1.9,0
@@ -102,8 +106,8 @@ number,created,closed,state,label,milestone,reactions
 13424,2025-09-25t20:17:49z,null,open,enhancement,none,0
 13424,2025-09-25t20:17:49z,null,open,project-scripts,none,0
 13424,2025-09-25t20:17:49z,null,open,metadata,none,0
-13421,2025-09-25t15:42:03z,2025-09-26t13:54:21z,closed,bug,v1.9,0
-13421,2025-09-25t15:42:03z,2025-09-26t13:54:21z,closed,markdown,v1.9,0
+13421,2025-09-25t15:42:03z,2025-09-26t13:54:21z,closed,bug,v1.9,1
+13421,2025-09-25t15:42:03z,2025-09-26t13:54:21z,closed,markdown,v1.9,1
 13420,2025-09-25t13:58:53z,null,open,enhancement,none,1
 13420,2025-09-25t13:58:53z,null,open,knitr,none,1
 13419,2025-09-25t13:54:33z,null,open,enhancement,future,0
@@ -1821,8 +1825,8 @@ number,created,closed,state,label,milestone,reactions
 11297,2024-11-04t10:37:28z,2024-11-05t13:22:50z,closed,needs-repro,v1.7,0
 11297,2024-11-04t10:37:28z,2024-11-05t13:22:50z,closed,needs-discussion,v1.7,0
 11297,2024-11-04t10:37:28z,2024-11-05t13:22:50z,closed,revealjs,v1.7,0
-11296,2024-11-04t08:18:13z,null,open,bug,none,0
-11296,2024-11-04t08:18:13z,null,open,pip-packaging,none,0
+11296,2024-11-04t08:18:13z,2025-10-09t18:48:02z,closed,bug,none,0
+11296,2024-11-04t08:18:13z,2025-10-09t18:48:02z,closed,pip-packaging,none,0
 11294,2024-11-03t20:33:01z,2024-11-03t20:42:14z,closed,duplicate,none,0
 11293,2024-11-03t19:08:12z,null,open,bug,none,0
 11293,2024-11-03t19:08:12z,null,open,crossref,none,0

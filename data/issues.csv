@@ -8973,8 +8973,8 @@ number,created,closed,state,label,milestone,reactions
 3157,2022-11-03t17:19:57z,null,open,bug,future,5
 3157,2022-11-03t17:19:57z,null,open,projects,future,5
 3157,2022-11-03t17:19:57z,null,open,computations,future,5
-3155,2022-11-03t12:51:05z,null,open,enhancement,future,3
-3155,2022-11-03t12:51:05z,null,open,jupyter,future,3
+3155,2022-11-03t12:51:05z,null,open,enhancement,future,4
+3155,2022-11-03t12:51:05z,null,open,jupyter,future,4
 3152,2022-11-03t08:50:05z,2023-03-25t12:16:55z,closed,bug,v1.3,0
 3147,2022-11-02t10:29:43z,2022-11-02t11:22:04z,closed,bug,none,0
 3131,2022-11-01t15:13:50z,2023-03-20t13:57:19z,closed,bug,v1.4,0
@@ -10922,7 +10922,7 @@ number,created,closed,state,label,milestone,reactions
 243,2022-01-05t15:11:13z,2022-01-06t08:16:57z,closed,none,none,0
 240,2022-01-03t15:13:59z,null,open,enhancement,future,0
 240,2022-01-03t15:13:59z,null,open,builds,future,0
-239,2022-01-03t04:58:20z,null,open,enhancement,future,2
+239,2022-01-03t04:58:20z,null,open,enhancement,future,3
 238,2022-01-02t12:38:31z,2022-01-09t14:08:33z,closed,none,none,0
 235,2021-12-22t14:19:15z,2021-12-22t17:06:33z,closed,none,none,0
 233,2021-12-21t16:47:56z,2022-01-12t23:02:20z,closed,none,none,0

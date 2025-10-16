@@ -23,12 +23,12 @@ check_api_response() {
 QUERY='
 query ($owner: String!, $repo: String!, $cursor: String) {
   repository(name: $repo, owner: $owner) {
-    releases(first: 25, after: $cursor) {
+    releases(first: 50, after: $cursor) {
       nodes {
         tagName
         createdAt
         isPrerelease
-        releaseAssets(first: 50) {
+        releaseAssets(first: 20) {
           nodes {
             name
             downloadCount

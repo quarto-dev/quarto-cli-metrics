@@ -52,7 +52,7 @@ RESULTS=$(echo "${RESULTS}" | jq --argjson response "${RESPONSE}" '. + $response
 
 CURSOR=$(echo "${RESPONSE}" | jq -r '.data.repository.releases.pageInfo | select(.hasNextPage == true) | .endCursor')
 while true; do
-  sleep 2
+  sleep 5
   echo "Cursor: ${CURSOR}"
   PAGE=$((PAGE + 1))
   echo "Fetching page $PAGE"
@@ -60,7 +60,6 @@ while true; do
   check_api_response "${RESPONSE}"
   RESULTS=$(echo "${RESULTS}" | jq --argjson response "${RESPONSE}" '. + $response.data.repository.releases.nodes')
   CURSOR=$(echo "${RESPONSE}" | jq -r '.data.repository.releases.pageInfo | select(.hasNextPage == true) | .endCursor')
-  echo "Cursor: ${CURSOR}"
   if [ "${CURSOR}" = "" ]; then
     break
   fi

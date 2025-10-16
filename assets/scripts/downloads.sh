@@ -53,7 +53,7 @@ RESULTS=$(echo "${RESULTS}" | jq --argjson response "${RESPONSE}" '. + $response
 
 CURSOR=$(echo "${RESPONSE}" | jq -r '.data.repository.releases.pageInfo | select(.hasNextPage == true) | .endCursor')
 while true; do
-  sleep 2
+  sleep 5
   echo "Cursor: ${CURSOR}"
   PAGE=$((PAGE + 1))
   echo "Fetching page $PAGE"

@@ -1,5 +1,4 @@
 number,created,closed,state,label,milestone,reactions
-13560,2025-10-16t00:02:12z,null,open,bug,none,0
 13555,2025-10-14t16:15:57z,null,open,bug,v1.9,0
 13555,2025-10-14t16:15:57z,null,open,callouts,v1.9,0
 13555,2025-10-14t16:15:57z,null,open,typst,v1.9,0
@@ -1741,8 +1740,8 @@ number,created,closed,state,label,milestone,reactions
 11478,2024-11-19t10:07:45z,null,open,hugo,v1.9,0
 11476,2024-11-19t02:30:48z,null,open,bug,future,0
 11476,2024-11-19t02:30:48z,null,open,preview,future,0
-11475,2024-11-18t19:40:12z,null,open,bug,future,8
-11475,2024-11-18t19:40:12z,null,open,preview,future,8
+11475,2024-11-18t19:40:12z,null,open,bug,future,7
+11475,2024-11-18t19:40:12z,null,open,preview,future,7
 11471,2024-11-18t18:23:35z,2024-11-18t20:13:40z,closed,bug,v1.7,0
 11471,2024-11-18t18:23:35z,2024-11-18t20:13:40z,closed,websites,v1.7,0
 11471,2024-11-18t18:23:35z,2024-11-18t20:13:40z,closed,backport,v1.7,0
@@ -2802,7 +2801,7 @@ number,created,closed,state,label,milestone,reactions
 10276,2024-07-11t17:02:06z,null,open,file-systems,none,0
 10275,2024-07-11t16:40:44z,null,open,enhancement,future,0
 10275,2024-07-11t16:40:44z,null,open,html,future,0
-10273,2024-07-11t15:35:09z,null,open,enhancement,future,3
+10273,2024-07-11t15:35:09z,null,open,enhancement,future,2
 10271,2024-07-11t07:11:21z,null,open,bug,none,0
 10271,2024-07-11t07:11:21z,null,open,websites,none,0
 10271,2024-07-11t07:11:21z,null,open,citations,none,0
@@ -3961,9 +3960,9 @@ number,created,closed,state,label,milestone,reactions
 9110,2024-03-16t18:09:02z,null,open,enhancement,future,0
 9110,2024-03-16t18:09:02z,null,open,html,future,0
 9110,2024-03-16t18:09:02z,null,open,layout,future,0
-9109,2024-03-16t17:55:50z,null,open,enhancement,future,1
-9109,2024-03-16t17:55:50z,null,open,latex,future,1
-9109,2024-03-16t17:55:50z,null,open,layout,future,1
+9109,2024-03-16t17:55:50z,null,open,enhancement,future,0
+9109,2024-03-16t17:55:50z,null,open,latex,future,0
+9109,2024-03-16t17:55:50z,null,open,layout,future,0
 9108,2024-03-16t17:41:10z,null,open,enhancement,future,0
 9108,2024-03-16t17:41:10z,null,open,latex,future,0
 9108,2024-03-16t17:41:10z,null,open,layout,future,0
@@ -8269,7 +8268,7 @@ number,created,closed,state,label,milestone,reactions
 4373,2023-02-16t00:43:04z,2023-12-12t15:50:20z,closed,triaged-to,v1.4,0
 4371,2023-02-15t20:23:32z,2023-02-28t18:44:22z,closed,bug,v1.3,0
 4370,2023-02-15t18:43:17z,2023-11-15t17:58:27z,closed,bug,v1.4,0
-4369,2023-02-15t18:42:23z,null,open,enhancement,future,1
+4369,2023-02-15t18:42:23z,null,open,enhancement,future,0
 4368,2023-02-15t18:30:24z,2023-03-07t23:55:26z,closed,bug,v1.3,0
 4368,2023-02-15t18:30:24z,2023-03-07t23:55:26z,closed,needs-repro,v1.3,0
 4364,2023-02-15t15:38:18z,null,open,enhancement,future,0

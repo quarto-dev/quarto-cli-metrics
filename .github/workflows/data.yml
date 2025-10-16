@@ -43,15 +43,15 @@ jobs:
         shell: bash
         run: |
           mkdir -p ./data
-          echo "Retrieving data for issues ..."
-          ./assets/scripts/issues.sh
-          sleep 30
-          echo "Retrieving data for discussions ..."
-          ./assets/scripts/discussions.sh
-          sleep 30
           echo "Retrieving data for releases ..."
           ./assets/scripts/releases.sh
-          sleep 30
+          sleep 90
+          echo "Retrieving data for issues ..."
+          ./assets/scripts/issues.sh
+          sleep 90
+          echo "Retrieving data for discussions ..."
+          ./assets/scripts/discussions.sh
+          sleep 90
 
       - name: Get downloads data
         if: ${{ github.event_name == 'schedule' }}

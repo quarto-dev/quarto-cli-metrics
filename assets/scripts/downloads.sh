@@ -23,12 +23,12 @@ check_api_response() {
 QUERY='
 query ($owner: String!, $repo: String!, $cursor: String) {
   repository(name: $repo, owner: $owner) {
-    releases(first: 100, after: $cursor) {
+    releases(first: 25, after: $cursor) {
       nodes {
         tagName
         createdAt
         isPrerelease
-        releaseAssets(first: 100) {
+        releaseAssets(first: 50) {
           nodes {
             name
             downloadCount
@@ -53,13 +53,14 @@ RESULTS=$(echo "${RESULTS}" | jq --argjson response "${RESPONSE}" '. + $response
 
 CURSOR=$(echo "${RESPONSE}" | jq -r '.data.repository.releases.pageInfo | select(.hasNextPage == true) | .endCursor')
 while true; do
+  sleep 2
+  echo "Cursor: ${CURSOR}"
   PAGE=$((PAGE + 1))
   echo "Fetching page $PAGE"
   RESPONSE=$(gh api graphql -f query="${QUERY}" -f owner="${OWNER}" -f repo="${REPO}" -f cursor="${CURSOR}")
   check_api_response "${RESPONSE}"
   RESULTS=$(echo "${RESULTS}" | jq --argjson response "${RESPONSE}" '. + $response.data.repository.releases.nodes')
   CURSOR=$(echo "${RESPONSE}" | jq -r '.data.repository.releases.pageInfo | select(.hasNextPage == true) | .endCursor')
-  echo "Cursor: ${CURSOR}"
   if [ "${CURSOR}" = "" ]; then
     break
   fi

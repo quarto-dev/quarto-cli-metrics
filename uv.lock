@@ -1475,7 +1475,7 @@ wheels = [
 
 [[package]]
 name = "quarto-internal-metrics"
-version = "0.1.0"
+version = "0.2.0"
 source = { virtual = "." }
 dependencies = [
     { name = "great-tables" },
@@ -1485,19 +1485,17 @@ dependencies = [
     { name = "plotnine" },
     { name = "polars" },
     { name = "pyarrow" },
-    { name = "python-dateutil" },
 ]
 
 [package.metadata]
 requires-dist = [
-    { name = "great-tables", specifier = ">=0.17.0" },
-    { name = "ipython", specifier = ">=9.0.2" },
+    { name = "great-tables", specifier = ">=0.18.0" },
+    { name = "ipython", specifier = ">=9.6.0" },
     { name = "jupyter", specifier = ">=1.1.1" },
     { name = "papermill", specifier = ">=2.6.0" },
-    { name = "plotnine", specifier = ">=0.14.5" },
-    { name = "polars", specifier = ">=1.25.2" },
-    { name = "pyarrow", specifier = ">=19.0.1" },
-    { name = "python-dateutil", specifier = ">=2.9.0.post0" },
+    { name = "plotnine", specifier = ">=0.15.0" },
+    { name = "polars", specifier = ">=1.33.1" },
+    { name = "pyarrow", specifier = ">=21.0.0" },
 ]
 
 [[package]]

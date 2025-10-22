@@ -1,4 +1,16 @@
 number,created,closed,state,label,milestone,reactions
+13593,2025-10-21t22:35:57z,null,open,bug,none,0
+13593,2025-10-21t22:35:57z,null,open,publishing-quartopub,none,0
+13589,2025-10-21t14:54:55z,null,open,enhancement,v1.9,0
+13589,2025-10-21t14:54:55z,null,open,callouts,v1.9,0
+13589,2025-10-21t14:54:55z,null,open,typst,v1.9,0
+13588,2025-10-21t14:15:44z,null,open,bug,none,0
+13588,2025-10-21t14:15:44z,null,open,latex,none,0
+13588,2025-10-21t14:15:44z,null,open,footnotes,none,0
+13587,2025-10-21t13:34:29z,null,open,bug,none,0
+13587,2025-10-21t13:34:29z,null,open,julia,none,0
+13587,2025-10-21t13:34:29z,null,open,manuscript,none,0
+13587,2025-10-21t13:34:29z,null,open,embed,none,0
 13583,2025-10-20t14:42:08z,null,open,bug,none,0
 13583,2025-10-20t14:42:08z,null,open,regression,none,0
 13583,2025-10-20t14:42:08z,null,open,code-blocks,none,0
@@ -22,8 +34,8 @@ number,created,closed,state,label,milestone,reactions
 13565,2025-10-16t15:29:30z,null,open,websites,none,0
 13565,2025-10-16t15:29:30z,null,open,website-navigation,none,0
 13561,2025-10-16t09:50:46z,2025-10-16t13:38:49z,closed,wontfix,none,0
-13560,2025-10-16t00:02:12z,null,open,enhancement,future,0
-13560,2025-10-16t00:02:12z,null,open,lint,future,0
+13560,2025-10-16t00:02:12z,null,open,enhancement,future,1
+13560,2025-10-16t00:02:12z,null,open,lint,future,1
 13555,2025-10-14t16:15:57z,null,open,bug,v1.9,1
 13555,2025-10-14t16:15:57z,null,open,callouts,v1.9,1
 13555,2025-10-14t16:15:57z,null,open,typst,v1.9,1

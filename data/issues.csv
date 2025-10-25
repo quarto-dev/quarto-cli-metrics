@@ -1,7 +1,11 @@
 number,created,closed,state,label,milestone,reactions
-13603,2025-10-23t01:48:24z,null,open,bug,v1.9,0
-13603,2025-10-23t01:48:24z,null,open,callouts,v1.9,0
-13603,2025-10-23t01:48:24z,null,open,markdown,v1.9,0
+13613,2025-10-24t20:16:43z,null,open,bug,v1.9,0
+13613,2025-10-24t20:16:43z,null,open,jupyter,v1.9,0
+13612,2025-10-24t14:13:06z,null,open,enhancement,v1.9,0
+13612,2025-10-24t14:13:06z,null,open,latex,v1.9,0
+13603,2025-10-23t01:48:24z,2025-10-24t09:10:01z,closed,bug,v1.9,0
+13603,2025-10-23t01:48:24z,2025-10-24t09:10:01z,closed,callouts,v1.9,0
+13603,2025-10-23t01:48:24z,2025-10-24t09:10:01z,closed,markdown,v1.9,0
 13602,2025-10-23t01:14:56z,2025-10-23t16:50:46z,closed,bug,v1.9,0
 13602,2025-10-23t01:14:56z,2025-10-23t16:50:46z,closed,typst,v1.9,0
 13602,2025-10-23t01:14:56z,2025-10-23t16:50:46z,closed,bibliography,v1.9,0
@@ -94,9 +98,9 @@ number,created,closed,state,label,milestone,reactions
 13512,2025-10-07t10:37:48z,null,open,jupyter,none,0
 13512,2025-10-07t10:37:48z,null,open,plotly,none,0
 13512,2025-10-07t10:37:48z,null,open,math,none,0
-13510,2025-10-07t08:20:41z,null,open,enhancement,none,0
-13510,2025-10-07t08:20:41z,null,open,jupyter,none,0
-13510,2025-10-07t08:20:41z,null,open,callouts,none,0
+13510,2025-10-07t08:20:41z,null,open,enhancement,future,0
+13510,2025-10-07t08:20:41z,null,open,jupyter,future,0
+13510,2025-10-07t08:20:41z,null,open,callouts,future,0
 13508,2025-10-06t17:40:11z,null,open,enhancement,v1.9,0
 13508,2025-10-06t17:40:11z,null,open,video,v1.9,0
 13519,2025-10-06t15:52:25z,null,open,bug,v1.9,0

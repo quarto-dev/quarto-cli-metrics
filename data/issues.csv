@@ -1,7 +1,12 @@
 number,created,closed,state,label,milestone,reactions
-13616,2025-10-26t17:02:53z,null,open,bug,none,0
-13616,2025-10-26t17:02:53z,null,open,latex,none,0
-13616,2025-10-26t17:02:53z,null,open,manuscript,none,0
+13623,2025-10-28t16:21:06z,null,open,bug,none,0
+13623,2025-10-28t16:21:06z,null,open,projects,none,0
+13622,2025-10-28t11:32:54z,null,open,bug,none,0
+13622,2025-10-28t11:32:54z,null,open,diagrams-mermaid,none,0
+13616,2025-10-26t17:02:53z,null,open,bug,v1.9,0
+13616,2025-10-26t17:02:53z,null,open,latex,v1.9,0
+13616,2025-10-26t17:02:53z,null,open,manuscript,v1.9,0
+13616,2025-10-26t17:02:53z,null,open,lua,v1.9,0
 13615,2025-10-25t21:55:58z,null,open,enhancement,v1.9,1
 13615,2025-10-25t21:55:58z,null,open,code-annotation,v1.9,1
 13614,2025-10-25t18:45:18z,2025-10-25t18:53:11z,closed,support,none,0
@@ -9710,8 +9715,8 @@ number,created,closed,state,label,milestone,reactions
 1999,2022-08-19t16:26:29z,2022-08-20t17:05:26z,closed,bug,future,0
 1998,2022-08-19t15:47:32z,2022-08-20t13:07:08z,closed,none,v1.1,0
 1995,2022-08-19t15:25:15z,2022-08-22t14:10:24z,closed,verify-fixed,v1.1,0
-1994,2022-08-19t12:23:53z,null,open,documentation,future,1
-1994,2022-08-19t12:23:53z,null,open,third-party,future,1
+1994,2022-08-19t12:23:53z,null,open,documentation,future,2
+1994,2022-08-19t12:23:53z,null,open,third-party,future,2
 1990,2022-08-19t08:38:21z,null,open,bug,future,0
 1990,2022-08-19t08:38:21z,null,open,crossref,future,0
 1990,2022-08-19t08:38:21z,null,open,tables,future,0

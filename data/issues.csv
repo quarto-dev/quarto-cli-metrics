@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+13629,2025-10-30t14:12:55z,null,open,bug,none,0
+13629,2025-10-30t14:12:55z,null,open,jats,none,0
 13625,2025-10-29t14:36:50z,null,open,bug,v1.9,0
 13625,2025-10-29t14:36:50z,null,open,windows,v1.9,0
 13625,2025-10-29t14:36:50z,null,open,files,v1.9,0
@@ -10738,8 +10740,8 @@ number,created,closed,state,label,milestone,reactions
 595,2022-04-09t01:02:36z,2022-04-09t03:14:36z,closed,none,none,0
 594,2022-04-08t23:20:37z,2022-06-08t17:18:06z,closed,none,none,0
 593,2022-04-08t21:24:15z,2022-04-15t12:55:14z,closed,none,none,0
-588,2022-04-08t10:48:09z,null,open,enhancement,future,8
-588,2022-04-08t10:48:09z,null,open,convert,future,8
+588,2022-04-08t10:48:09z,null,open,enhancement,future,9
+588,2022-04-08t10:48:09z,null,open,convert,future,9
 587,2022-04-08t06:37:42z,2022-04-08t12:23:18z,closed,none,none,0
 578,2022-04-07t19:28:51z,2022-04-08t01:37:23z,closed,none,none,0
 577,2022-04-07t18:17:37z,2022-04-07t19:49:11z,closed,none,none,0

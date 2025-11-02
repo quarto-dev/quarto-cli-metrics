@@ -3746,9 +3746,9 @@ number,created,closed,state,label,milestone,reactions
 9421,2024-04-19t10:29:50z,null,open,figures,future,0
 9421,2024-04-19t10:29:50z,null,open,embed,future,0
 9419,2024-04-19t08:21:14z,null,open,enhancement,future,0
-9416,2024-04-18t22:06:59z,null,open,enhancement,future,3
-9416,2024-04-18t22:06:59z,null,open,crossref,future,3
-9416,2024-04-18t22:06:59z,null,open,typst,future,3
+9416,2024-04-18t22:06:59z,null,open,enhancement,future,4
+9416,2024-04-18t22:06:59z,null,open,crossref,future,4
+9416,2024-04-18t22:06:59z,null,open,typst,future,4
 9414,2024-04-18t21:00:45z,2024-04-19t14:59:46z,closed,bug,v1.5,0
 9414,2024-04-18t21:00:45z,2024-04-19t14:59:46z,closed,crossref,v1.5,0
 9414,2024-04-18t21:00:45z,2024-04-19t14:59:46z,closed,regression,v1.5,0

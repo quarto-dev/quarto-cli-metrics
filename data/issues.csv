@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+13638,2025-11-03t19:19:17z,null,open,documentation,none,0
+13634,2025-11-03t05:02:37z,null,open,bug,none,0
 13633,2025-10-31t21:05:07z,null,open,bug,v1.9,0
 13633,2025-10-31t21:05:07z,null,open,latex,v1.9,0
 13629,2025-10-30t14:12:55z,null,open,bug,none,0
@@ -228,10 +230,11 @@ number,created,closed,state,label,milestone,reactions
 13393,2025-09-20t09:58:07z,null,open,enhancement,future,0
 13393,2025-09-20t09:58:07z,null,open,yaml-validation,future,0
 13393,2025-09-20t09:58:07z,null,open,jats,future,0
-13390,2025-09-19t12:30:40z,null,open,bug,future,0
-13390,2025-09-19t12:30:40z,null,open,html,future,0
-13390,2025-09-19t12:30:40z,null,open,themes,future,0
-13390,2025-09-19t12:30:40z,null,open,code-blocks,future,0
+13390,2025-09-19t12:30:40z,null,open,bug,future,1
+13390,2025-09-19t12:30:40z,null,open,regression,future,1
+13390,2025-09-19t12:30:40z,null,open,html,future,1
+13390,2025-09-19t12:30:40z,null,open,themes,future,1
+13390,2025-09-19t12:30:40z,null,open,code-blocks,future,1
 13388,2025-09-19t00:40:13z,null,open,bug,v1.9,0
 13388,2025-09-19t00:40:13z,null,open,crossref,v1.9,0
 13388,2025-09-19t00:40:13z,null,open,typst,v1.9,0

@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+13642,2025-11-04t13:30:16z,null,open,bug,v1.9,0
+13642,2025-11-04t13:30:16z,null,open,listings,v1.9,0
+13641,2025-11-04t10:57:35z,null,open,tinytex-patterns,v1.9,0
+13640,2025-11-04t08:26:21z,2025-11-04t09:04:39z,closed,duplicate,none,0
 13638,2025-11-03t19:19:17z,null,open,documentation,none,0
 13634,2025-11-03t05:02:37z,null,open,bug,none,0
 13633,2025-10-31t21:05:07z,null,open,bug,v1.9,0
@@ -1538,7 +1542,7 @@ number,created,closed,state,label,milestone,reactions
 11770,2025-01-02t14:17:18z,null,open,bug,none,0
 11770,2025-01-02t14:17:18z,null,open,html,none,0
 11770,2025-01-02t14:17:18z,null,open,layout,none,0
-11768,2025-01-02t10:25:07z,null,open,documentation,v1.8,0
+11768,2025-01-02t10:25:07z,null,open,documentation,v1.9,0
 11766,2025-01-02t01:11:47z,2025-01-02t13:15:58z,closed,support,none,0
 11764,2025-01-01t16:58:06z,2025-01-01t19:03:00z,closed,support,none,0
 11763,2025-01-01t15:16:51z,2025-01-01t16:12:24z,closed,support,none,0
@@ -9921,8 +9925,8 @@ number,created,closed,state,label,milestone,reactions
 1700,2022-08-05t18:46:56z,2022-08-14t02:31:07z,closed,none,none,0
 1698,2022-08-05t15:56:47z,2022-08-05t22:38:12z,closed,bug,none,0
 1698,2022-08-05t15:56:47z,2022-08-05t22:38:12z,closed,ojs-engine,none,0
-1697,2022-08-05t14:38:00z,null,open,enhancement,future,39
-1697,2022-08-05t14:38:00z,null,open,crossref,future,39
+1697,2022-08-05t14:38:00z,null,open,enhancement,future,40
+1697,2022-08-05t14:38:00z,null,open,crossref,future,40
 1696,2022-08-05t12:15:34z,2022-08-05t14:55:06z,closed,none,none,0
 1695,2022-08-05t09:36:40z,2022-08-14t14:24:33z,closed,none,v1.1,0
 1692,2022-08-05t05:37:35z,2022-08-07t17:09:16z,closed,none,v1.1,0
@@ -10388,8 +10392,8 @@ number,created,closed,state,label,milestone,reactions
 1095,2022-06-07t21:21:33z,null,open,crossref,future,14
 1094,2022-06-07t20:26:57z,2022-06-21t17:30:13z,closed,verify-fixed,v1.0,0
 1093,2022-06-07t19:54:08z,2022-06-09t00:12:57z,closed,none,v1.0,0
-1092,2022-06-07t17:18:03z,null,open,enhancement,future,7
-1092,2022-06-07t17:18:03z,null,open,jupyter,future,7
+1092,2022-06-07t17:18:03z,null,open,enhancement,future,8
+1092,2022-06-07t17:18:03z,null,open,jupyter,future,8
 1091,2022-06-07t16:06:37z,2022-06-08t11:41:58z,closed,verify-fixed,v1.0,0
 1090,2022-06-07t14:36:03z,2022-06-21t17:30:13z,closed,verify-fixed,v1.0,0
 1089,2022-06-07t12:05:31z,2022-08-16t14:16:16z,closed,none,v1.1,0

@@ -1,6 +1,6 @@
 number,created,closed,state,label,milestone,reactions
-13656,2025-11-06t17:04:17z,null,open,bug,none,0
-13656,2025-11-06t17:04:17z,null,open,knitr,none,0
+13656,2025-11-06t17:04:17z,2025-11-07t19:44:26z,closed,bug,none,0
+13656,2025-11-06t17:04:17z,2025-11-07t19:44:26z,closed,knitr,none,0
 13654,2025-11-06t12:25:58z,2025-11-06t17:06:00z,closed,bug,none,0
 13654,2025-11-06t12:25:58z,2025-11-06t17:06:00z,closed,needs-repro,none,0
 13651,2025-11-06t09:09:23z,null,open,bug,none,0
@@ -4415,8 +4415,8 @@ number,created,closed,state,label,milestone,reactions
 8723,2024-02-13t17:21:45z,null,open,jupyter,future,0
 8723,2024-02-13t17:21:45z,null,open,lint,future,0
 8718,2024-02-13t13:51:57z,null,open,epic,future,0
-8717,2024-02-13t13:06:06z,null,open,enhancement,future,2
-8717,2024-02-13t13:06:06z,null,open,knitr,future,2
+8717,2024-02-13t13:06:06z,null,open,enhancement,future,3
+8717,2024-02-13t13:06:06z,null,open,knitr,future,3
 8715,2024-02-13t01:02:31z,2024-02-20t19:21:22z,closed,bug,v1.5,0
 8715,2024-02-13t01:02:31z,2024-02-20t19:21:22z,closed,listings,v1.5,0
 8713,2024-02-12t23:23:33z,null,open,documentation,future,0

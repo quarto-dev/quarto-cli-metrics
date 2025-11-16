@@ -256,8 +256,8 @@ number,created,closed,state,label,milestone,reactions
 13418,2025-09-25t13:17:01z,2025-09-25t21:28:17z,closed,brand,hot-fix,0
 13416,2025-09-25t06:37:08z,2025-10-07t12:52:53z,closed,bug,none,0
 13416,2025-09-25t06:37:08z,2025-10-07t12:52:53z,closed,julia,none,0
-13414,2025-09-24t20:01:15z,2025-09-25t13:15:46z,closed,bug,future,0
-13414,2025-09-24t20:01:15z,2025-09-25t13:15:46z,closed,publishing-confluence,future,0
+13414,2025-09-24t20:01:15z,2025-09-25t13:15:46z,closed,bug,future,1
+13414,2025-09-24t20:01:15z,2025-09-25t13:15:46z,closed,publishing-confluence,future,1
 13412,2025-09-24t19:47:20z,null,open,documentation,none,0
 13412,2025-09-24t19:47:20z,null,open,typst,none,0
 13411,2025-09-24t13:25:50z,2025-09-25t13:05:56z,closed,bug,v1.9,0
@@ -6516,8 +6516,8 @@ number,created,closed,state,label,milestone,reactions
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,bug,v1.4,0
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,triaged-to,v1.4,0
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,includes,v1.4,0
-6518,2023-08-14t16:54:22z,null,open,epic,future,17
-6518,2023-08-14t16:54:22z,null,open,files,future,17
+6518,2023-08-14t16:54:22z,null,open,epic,future,18
+6518,2023-08-14t16:54:22z,null,open,files,future,18
 6516,2023-08-14t10:31:28z,2023-08-14t16:05:44z,closed,enhancement,v1.4,0
 6516,2023-08-14t10:31:28z,2023-08-14t16:05:44z,closed,ojs-engine,v1.4,0
 6509,2023-08-13t04:22:56z,null,open,enhancement,future,2

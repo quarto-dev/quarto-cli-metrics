@@ -1,8 +1,11 @@
 number,created,closed,state,label,milestone,reactions
+13716,2025-11-20t11:38:18z,null,open,bug,none,0
+13716,2025-11-20t11:38:18z,null,open,needs-repro,none,0
 13713,2025-11-19t16:55:19z,null,open,enhancement,none,0
 13713,2025-11-19t16:55:19z,null,open,jupyter,none,0
 13711,2025-11-19t16:22:32z,null,open,bug,none,0
-13711,2025-11-19t16:22:32z,null,open,needs-repro,none,0
+13711,2025-11-19t16:22:32z,null,open,manuscript,none,0
+13711,2025-11-19t16:22:32z,null,open,embed,none,0
 13708,2025-11-19t12:04:28z,2025-11-19t13:05:36z,closed,bug,none,0
 13706,2025-11-19t09:37:45z,null,open,bug,v1.9,0
 13706,2025-11-19t09:37:45z,null,open,publishing-quartopub,v1.9,0
@@ -66,7 +69,7 @@ number,created,closed,state,label,milestone,reactions
 13641,2025-11-04t10:57:35z,2025-11-05t20:55:21z,closed,tinytex-patterns,v1.9,0
 13640,2025-11-04t08:26:21z,2025-11-04t09:04:39z,closed,duplicate,none,0
 13638,2025-11-03t19:19:17z,null,open,documentation,none,0
-13634,2025-11-03t05:02:37z,null,open,bug,none,0
+13634,2025-11-03t05:02:37z,2025-11-20t08:43:23z,closed,bug,none,0
 13633,2025-10-31t21:05:07z,2025-11-05t20:55:22z,closed,bug,v1.9,0
 13633,2025-10-31t21:05:07z,2025-11-05t20:55:22z,closed,latex,v1.9,0
 13629,2025-10-30t14:12:55z,null,open,bug,none,0

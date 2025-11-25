@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+13723,2025-11-24t03:52:23z,null,open,bug,none,0
+13723,2025-11-24t03:52:23z,null,open,needs-repro,none,0
 13722,2025-11-23t17:54:03z,null,open,bug,none,0
 13722,2025-11-23t17:54:03z,null,open,revealjs,none,0
 13722,2025-11-23t17:54:03z,null,open,themes,none,0
@@ -1510,10 +1512,10 @@ number,created,closed,state,label,milestone,reactions
 11883,2025-01-17t10:16:05z,null,open,triaged-to,none,0
 11879,2025-01-16t20:30:16z,null,open,enhancement,future,0
 11879,2025-01-16t20:30:16z,null,open,lua,future,0
-11877,2025-01-16t20:20:46z,null,open,enhancement,v1.9,3
-11877,2025-01-16t20:20:46z,null,open,early-in-release,v1.9,3
-11877,2025-01-16t20:20:46z,null,open,epic,v1.9,3
-11877,2025-01-16t20:20:46z,null,open,chromium,v1.9,3
+11877,2025-01-16t20:20:46z,null,open,enhancement,v1.9,4
+11877,2025-01-16t20:20:46z,null,open,early-in-release,v1.9,4
+11877,2025-01-16t20:20:46z,null,open,epic,v1.9,4
+11877,2025-01-16t20:20:46z,null,open,chromium,v1.9,4
 11870,2025-01-15t23:21:47z,null,open,websites,v1.9,0
 11870,2025-01-15t23:21:47z,null,open,website-navigation,v1.9,0
 11878,2025-01-15t19:32:02z,2025-01-24t19:48:14z,closed,bug,none,0
@@ -2251,9 +2253,9 @@ number,created,closed,state,label,milestone,reactions
 10964,2024-10-03t15:13:53z,2024-10-03t16:04:19z,closed,none,none,0
 10963,2024-10-03t14:52:16z,null,open,bug,none,0
 10963,2024-10-03t14:52:16z,null,open,computations,none,0
-10961,2024-10-03t13:41:12z,null,open,bug,v1.9,4
-10961,2024-10-03t13:41:12z,null,open,diagrams-mermaid,v1.9,4
-10961,2024-10-03t13:41:12z,null,open,chromium,v1.9,4
+10961,2024-10-03t13:41:12z,null,open,bug,v1.9,5
+10961,2024-10-03t13:41:12z,null,open,diagrams-mermaid,v1.9,5
+10961,2024-10-03t13:41:12z,null,open,chromium,v1.9,5
 10960,2024-10-03t13:28:09z,2024-10-18t02:06:38z,closed,bug,none,0
 10960,2024-10-03t13:28:09z,2024-10-18t02:06:38z,closed,needs-repro,none,0
 10960,2024-10-03t13:28:09z,2024-10-18t02:06:38z,closed,stale,none,0

@@ -28,7 +28,7 @@ jobs:
     env:
       GH_TOKEN: ${{ secrets.github_token }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
 
       - uses: quarto-dev/quarto-actions/setup@v2
         with:

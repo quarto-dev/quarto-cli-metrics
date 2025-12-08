@@ -1,5 +1,5 @@
 number,created,closed,state,label,milestone,reactions
-13765,2025-12-07t00:08:10z,null,open,bug,none,0
+13765,2025-12-07t00:08:10z,null,open,support,none,0
 13759,2025-12-05t01:42:59z,null,open,bug,none,0
 13759,2025-12-05t01:42:59z,null,open,dashboards,none,0
 13759,2025-12-05t01:42:59z,null,open,plotly,none,0
@@ -516,7 +516,7 @@ number,created,closed,state,label,milestone,reactions
 13195,2025-08-08t14:55:56z,null,open,accessibility,v1.9,0
 13195,2025-08-08t14:55:56z,null,open,themes,v1.9,0
 13195,2025-08-08t14:55:56z,null,open,brand,v1.9,0
-13191,2025-08-07t15:33:12z,null,open,bug,none,0
+13191,2025-08-07t15:33:12z,null,open,bug,none,1
 13186,2025-08-06t03:31:22z,null,open,enhancement,future,0
 13186,2025-08-06t03:31:22z,null,open,tables,future,0
 13186,2025-08-06t03:31:22z,null,open,latex,future,0
@@ -806,8 +806,8 @@ number,created,closed,state,label,milestone,reactions
 12854,2025-05-29t13:14:31z,null,open,bug,none,0
 12853,2025-05-29t13:11:19z,2025-06-12t17:56:38z,closed,bug,v1.8,0
 12853,2025-05-29t13:11:19z,2025-06-12t17:56:38z,closed,embed,v1.8,0
-12851,2025-05-28t15:12:41z,null,open,bug,none,0
-12851,2025-05-28t15:12:41z,null,open,jupyter,none,0
+12851,2025-05-28t15:12:41z,null,open,bug,none,1
+12851,2025-05-28t15:12:41z,null,open,jupyter,none,1
 12848,2025-05-28t13:01:50z,2025-05-28t13:05:59z,closed,support,none,0
 12840,2025-05-27t13:58:19z,2025-05-27t14:02:42z,closed,support,none,0
 12839,2025-05-27t10:48:07z,2025-06-03t19:46:28z,closed,bug,v1.8,0

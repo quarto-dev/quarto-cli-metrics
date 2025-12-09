@@ -1,4 +1,7 @@
 number,created,closed,state,label,milestone,reactions
+13769,2025-12-08t21:51:52z,null,open,bug,none,0
+13769,2025-12-08t21:51:52z,null,open,needs-repro,none,0
+13768,2025-12-08t18:50:28z,null,open,support,none,0
 13765,2025-12-07t00:08:10z,null,open,support,none,0
 13759,2025-12-05t01:42:59z,null,open,bug,none,0
 13759,2025-12-05t01:42:59z,null,open,dashboards,none,0
@@ -151,9 +154,9 @@ number,created,closed,state,label,milestone,reactions
 13587,2025-10-21t13:34:29z,null,open,julia,none,0
 13587,2025-10-21t13:34:29z,null,open,manuscript,none,0
 13587,2025-10-21t13:34:29z,null,open,embed,none,0
-13583,2025-10-20t14:42:08z,null,open,bug,none,0
-13583,2025-10-20t14:42:08z,null,open,regression,none,0
-13583,2025-10-20t14:42:08z,null,open,code-blocks,none,0
+13583,2025-10-20t14:42:08z,null,open,bug,none,1
+13583,2025-10-20t14:42:08z,null,open,regression,none,1
+13583,2025-10-20t14:42:08z,null,open,code-blocks,none,1
 13581,2025-10-20t10:32:51z,2025-10-20t11:04:46z,closed,duplicate,none,0
 13577,2025-10-17t15:10:24z,null,open,bug,none,0
 13577,2025-10-17t15:10:24z,null,open,manuscript,none,0

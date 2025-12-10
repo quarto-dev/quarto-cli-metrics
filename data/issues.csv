@@ -1,6 +1,16 @@
 number,created,closed,state,label,milestone,reactions
+13776,2025-12-09t16:20:23z,null,open,bug,none,0
+13776,2025-12-09t16:20:23z,null,open,tables,none,0
+13775,2025-12-09t13:54:58z,null,open,bug,v1.9,0
+13775,2025-12-09t13:54:58z,null,open,typst,v1.9,0
+13775,2025-12-09t13:54:58z,null,open,pandoc,v1.9,0
+13773,2025-12-09t10:52:16z,null,open,bug,v1.9,0
+13773,2025-12-09t10:52:16z,null,open,typst,v1.9,0
+13772,2025-12-09t10:52:06z,null,open,bug,none,0
+13772,2025-12-09t10:52:06z,null,open,triaged-to,none,0
+13772,2025-12-09t10:52:06z,null,open,support,none,0
 13769,2025-12-08t21:51:52z,null,open,bug,none,0
-13769,2025-12-08t21:51:52z,null,open,needs-repro,none,0
+13769,2025-12-08t21:51:52z,null,open,books,none,0
 13768,2025-12-08t18:50:28z,null,open,support,none,0
 13765,2025-12-07t00:08:10z,null,open,support,none,0
 13759,2025-12-05t01:42:59z,null,open,bug,none,0
@@ -12,6 +22,7 @@ number,created,closed,state,label,milestone,reactions
 13755,2025-12-04t19:12:00z,null,open,bug,none,0
 13754,2025-12-04t12:54:49z,null,open,bug,none,0
 13753,2025-12-04t11:31:15z,null,open,enhancement,future,0
+13753,2025-12-04t11:31:15z,null,open,themes,future,0
 13751,2025-12-03t18:27:36z,null,open,bug,v1.9,0
 13751,2025-12-03t18:27:36z,null,open,extensions,v1.9,0
 13751,2025-12-03t18:27:36z,null,open,file-systems,v1.9,0

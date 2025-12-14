@@ -1720,9 +1720,9 @@ number,created,closed,state,label,milestone,reactions
 11712,2024-12-19t11:04:40z,null,open,knitr,v1.9,1
 11712,2024-12-19t11:04:40z,null,open,figures,v1.9,1
 11712,2024-12-19t11:04:40z,null,open,typst,v1.9,1
-11709,2024-12-18t19:15:00z,null,open,enhancement,none,0
-11709,2024-12-18t19:15:00z,null,open,typst,none,0
-11709,2024-12-18t19:15:00z,null,open,templates,none,0
+11709,2024-12-18t19:15:00z,null,open,enhancement,none,1
+11709,2024-12-18t19:15:00z,null,open,typst,none,1
+11709,2024-12-18t19:15:00z,null,open,templates,none,1
 11708,2024-12-18t18:44:32z,2024-12-18t18:47:54z,closed,rstudio,none,0
 11708,2024-12-18t18:44:32z,2024-12-18t18:47:54z,closed,support,none,0
 11703,2024-12-18t11:52:13z,null,open,enhancement,v1.9,0

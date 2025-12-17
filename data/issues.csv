@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+13802,2025-12-16t18:02:49z,null,open,bug,none,0
+13801,2025-12-16t15:41:02z,2025-12-16t16:52:36z,closed,support,none,0
 13795,2025-12-14t16:11:02z,2025-12-15t10:03:57z,closed,duplicate,none,0
 13786,2025-12-11t15:07:17z,null,open,bug,none,0
 13786,2025-12-11t15:07:17z,null,open,themes,none,0
@@ -7754,9 +7756,9 @@ number,created,closed,state,label,milestone,reactions
 5148,2023-04-10t21:40:05z,2023-10-27t14:46:08z,closed,rstudio,v1.4,0
 5148,2023-04-10t21:40:05z,2023-10-27t14:46:08z,closed,triaged-to,v1.4,0
 5148,2023-04-10t21:40:05z,2023-10-27t14:46:08z,closed,stale,v1.4,0
-5145,2023-04-10t16:09:06z,null,open,bug,future,3
-5145,2023-04-10t16:09:06z,null,open,diagrams-mermaid,future,3
-5145,2023-04-10t16:09:06z,null,open,tabsets,future,3
+5145,2023-04-10t16:09:06z,null,open,bug,future,4
+5145,2023-04-10t16:09:06z,null,open,diagrams-mermaid,future,4
+5145,2023-04-10t16:09:06z,null,open,tabsets,future,4
 5143,2023-04-10t14:04:44z,null,open,enhancement,future,0
 5143,2023-04-10t14:04:44z,null,open,books,future,0
 5143,2023-04-10t14:04:44z,null,open,latex,future,0

@@ -1,5 +1,11 @@
 number,created,closed,state,label,milestone,reactions
+13806,2025-12-17t03:15:49z,null,open,bug,none,0
+13806,2025-12-17t03:15:49z,null,open,file-systems,none,0
+13806,2025-12-17t03:15:49z,null,open,freeze,none,0
 13802,2025-12-16t18:02:49z,null,open,bug,none,0
+13802,2025-12-16t18:02:49z,null,open,dashboards,none,0
+13802,2025-12-16t18:02:49z,null,open,plotly,none,0
+13802,2025-12-16t18:02:49z,null,open,shiny,none,0
 13801,2025-12-16t15:41:02z,2025-12-16t16:52:36z,closed,support,none,0
 13795,2025-12-14t16:11:02z,2025-12-15t10:03:57z,closed,duplicate,none,0
 13786,2025-12-11t15:07:17z,null,open,bug,none,0
@@ -5390,9 +5396,9 @@ number,created,closed,state,label,milestone,reactions
 7832,2023-12-07t15:02:16z,null,open,enhancement,v1.9,0
 7832,2023-12-07t15:02:16z,null,open,crossref,v1.9,0
 7832,2023-12-07t15:02:16z,null,open,figures,v1.9,0
-7824,2023-12-07t00:20:19z,null,open,enhancement,future,0
-7824,2023-12-07t00:20:19z,null,open,typst,future,0
-7824,2023-12-07t00:20:19z,null,open,pandoc,future,0
+7824,2023-12-07t00:20:19z,null,open,enhancement,v1.9,0
+7824,2023-12-07t00:20:19z,null,open,typst,v1.9,0
+7824,2023-12-07t00:20:19z,null,open,pandoc,v1.9,0
 7823,2023-12-07t00:09:04z,2023-12-14t22:13:40z,closed,enhancement,v1.4,1
 7823,2023-12-07t00:09:04z,2023-12-14t22:13:40z,closed,typst,v1.4,1
 7822,2023-12-06t23:55:56z,2023-12-07t19:36:16z,closed,enhancement,v1.4,0

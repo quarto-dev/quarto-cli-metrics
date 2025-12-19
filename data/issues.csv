@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+13815,2025-12-18t20:55:50z,null,open,enhancement,none,0
+13815,2025-12-18t20:55:50z,null,open,knitr,none,0
 13806,2025-12-17t03:15:49z,null,open,bug,none,0
 13806,2025-12-17t03:15:49z,null,open,file-systems,none,0
 13806,2025-12-17t03:15:49z,null,open,freeze,none,0
@@ -50,6 +52,7 @@ number,created,closed,state,label,milestone,reactions
 13751,2025-12-03t18:27:36z,null,open,project-scripts,v1.9,0
 13750,2025-12-03t11:36:32z,null,open,documentation,none,0
 13750,2025-12-03t11:36:32z,null,open,needs-repro,none,0
+13750,2025-12-03t11:36:32z,null,open,stale,none,0
 13745,2025-12-01t17:20:41z,null,open,bug,none,0
 13745,2025-12-01t17:20:41z,null,open,extensions,none,0
 13745,2025-12-01t17:20:41z,null,open,typst,none,0

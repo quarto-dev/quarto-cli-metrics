@@ -1,6 +1,6 @@
 number,created,closed,state,label,milestone,reactions
-13815,2025-12-18t20:55:50z,null,open,enhancement,none,0
-13815,2025-12-18t20:55:50z,null,open,knitr,none,0
+13815,2025-12-18t20:55:50z,null,open,enhancement,none,1
+13815,2025-12-18t20:55:50z,null,open,knitr,none,1
 13806,2025-12-17t03:15:49z,null,open,bug,none,0
 13806,2025-12-17t03:15:49z,null,open,file-systems,none,0
 13806,2025-12-17t03:15:49z,null,open,freeze,none,0
@@ -8,7 +8,7 @@ number,created,closed,state,label,milestone,reactions
 13802,2025-12-16t18:02:49z,null,open,dashboards,none,0
 13802,2025-12-16t18:02:49z,null,open,plotly,none,0
 13802,2025-12-16t18:02:49z,null,open,shiny,none,0
-13801,2025-12-16t15:41:02z,2025-12-16t16:52:36z,closed,support,none,0
+13801,2025-12-16t15:41:02z,2025-12-16t16:52:36z,closed,support,v1.9,0
 13795,2025-12-14t16:11:02z,2025-12-15t10:03:57z,closed,duplicate,none,0
 13786,2025-12-11t15:07:17z,null,open,bug,none,0
 13786,2025-12-11t15:07:17z,null,open,themes,none,0

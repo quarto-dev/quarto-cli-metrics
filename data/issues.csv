@@ -42,7 +42,7 @@ number,created,closed,state,label,milestone,reactions
 13759,2025-12-05t01:42:59z,null,open,shiny,none,0
 13756,2025-12-04t19:14:26z,null,open,bug,none,0
 13756,2025-12-04t19:14:26z,null,open,latex,none,0
-13755,2025-12-04t19:12:00z,null,open,bug,none,1
+13755,2025-12-04t19:12:00z,null,open,bug,none,2
 13754,2025-12-04t12:54:49z,null,open,bug,none,0
 13753,2025-12-04t11:31:15z,null,open,enhancement,future,0
 13753,2025-12-04t11:31:15z,null,open,themes,future,0
@@ -62,8 +62,8 @@ number,created,closed,state,label,milestone,reactions
 13735,2025-11-28t10:38:46z,null,open,embed,future,0
 13732,2025-11-26t14:40:52z,2025-11-26t17:33:35z,closed,bug,v1.9,0
 13732,2025-11-26t14:40:52z,2025-11-26t17:33:35z,closed,latex,v1.9,0
-13730,2025-11-26t14:05:54z,2025-12-03t15:00:36z,closed,bug,v1.9,0
-13730,2025-11-26t14:05:54z,2025-12-03t15:00:36z,closed,latex,v1.9,0
+13730,2025-11-26t14:05:54z,2025-12-03t15:00:36z,closed,bug,v1.9,1
+13730,2025-11-26t14:05:54z,2025-12-03t15:00:36z,closed,latex,v1.9,1
 13726,2025-11-25t15:35:18z,null,open,bug,none,0
 13726,2025-11-25t15:35:18z,null,open,books,none,0
 13726,2025-11-25t15:35:18z,null,open,preview,none,0

@@ -1,4 +1,9 @@
 number,created,closed,state,label,milestone,reactions
+13825,2025-12-23t10:56:20z,null,open,bug,none,0
+13825,2025-12-23t10:56:20z,null,open,triaged-to,none,0
+13825,2025-12-23t10:56:20z,null,open,themes,none,0
+13825,2025-12-23t10:56:20z,null,open,layout,none,0
+13825,2025-12-23t10:56:20z,null,open,dark-mode,none,0
 13823,2025-12-22t12:50:10z,null,open,bug,v1.9,0
 13820,2025-12-22t09:28:07z,null,open,engines-julia,v1.9,0
 13820,2025-12-22t09:28:07z,null,open,engines-extensions,v1.9,0
@@ -24,9 +29,10 @@ number,created,closed,state,label,milestone,reactions
 13783,2025-12-11t03:38:09z,null,open,upstream,none,0
 13783,2025-12-11t03:38:09z,null,open,revealjs,none,0
 13782,2025-12-11t00:43:37z,2025-12-11t01:31:22z,closed,duplicate,none,0
-13781,2025-12-11t00:13:40z,null,open,bug,none,0
-13781,2025-12-11t00:13:40z,null,open,accessibility,none,0
-13781,2025-12-11t00:13:40z,null,open,themes,none,0
+13781,2025-12-11t00:13:40z,null,open,bug,v1.9,0
+13781,2025-12-11t00:13:40z,null,open,accessibility,v1.9,0
+13781,2025-12-11t00:13:40z,null,open,revealjs,v1.9,0
+13781,2025-12-11t00:13:40z,null,open,themes,v1.9,0
 13778,2025-12-10t02:40:29z,2025-12-10t07:47:26z,closed,duplicate,none,0
 13776,2025-12-09t16:20:23z,null,open,bug,v1.9,0
 13776,2025-12-09t16:20:23z,null,open,tables,v1.9,0

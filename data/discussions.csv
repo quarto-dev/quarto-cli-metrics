@@ -1,4 +1,6 @@
 number,createdAt,closed,isAnswered,answerChosenAt,category,repliedAt
+13829,2025-12-25T02:28:02Z,false,false,null,Q&A,2025-12-25T07:57:59Z
+13830,2025-12-25T12:04:55Z,false,true,2025-12-25T12:50:59Z,Q&A,2025-12-25T12:14:39Z
 13826,2025-12-23T11:35:40Z,false,false,null,Q&A,2025-12-23T12:18:40Z
 13811,2025-12-18T15:55:26Z,false,true,2025-12-23T12:10:44Z,Q&A,2025-12-23T10:55:40Z
 13637,2025-11-03T14:34:59Z,false,null,null,Feature Requests,2025-11-03T14:43:44Z

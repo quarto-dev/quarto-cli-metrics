@@ -1824,9 +1824,9 @@ number,created,closed,state,label,milestone,reactions
 11641,2024-12-09t16:13:35z,null,open,website-navigation,v1.9,0
 11634,2024-12-08t17:16:48z,null,open,enhancement,none,1
 11634,2024-12-08t17:16:48z,null,open,dashboards,none,1
-11627,2024-12-06t19:08:19z,null,open,enhancement,none,5
-11627,2024-12-06t19:08:19z,null,open,html,none,5
-11627,2024-12-06t19:08:19z,null,open,brand,none,5
+11627,2024-12-06t19:08:19z,null,open,enhancement,none,6
+11627,2024-12-06t19:08:19z,null,open,html,none,6
+11627,2024-12-06t19:08:19z,null,open,brand,none,6
 11624,2024-12-06t16:41:34z,2024-12-06t18:50:16z,closed,support,none,0
 11620,2024-12-06t08:25:01z,null,open,enhancement,v1.9,0
 11620,2024-12-06t08:25:01z,null,open,revealjs,v1.9,0

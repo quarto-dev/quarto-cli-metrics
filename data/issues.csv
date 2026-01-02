@@ -85,9 +85,9 @@ number,created,closed,state,label,milestone,reactions
 13726,2025-11-25t15:35:18z,null,open,bug,none,0
 13726,2025-11-25t15:35:18z,null,open,books,none,0
 13726,2025-11-25t15:35:18z,null,open,preview,none,0
-13723,2025-11-24t03:52:23z,null,open,bug,none,0
-13723,2025-11-24t03:52:23z,null,open,needs-repro,none,0
-13723,2025-11-24t03:52:23z,null,open,latex,none,0
+13723,2025-11-24t03:52:23z,2026-01-02t00:21:17z,closed,bug,none,0
+13723,2025-11-24t03:52:23z,2026-01-02t00:21:17z,closed,needs-repro,none,0
+13723,2025-11-24t03:52:23z,2026-01-02t00:21:17z,closed,latex,none,0
 13722,2025-11-23t17:54:03z,2025-12-12t13:07:39z,closed,bug,none,0
 13722,2025-11-23t17:54:03z,2025-12-12t13:07:39z,closed,revealjs,none,0
 13722,2025-11-23t17:54:03z,2025-12-12t13:07:39z,closed,themes,none,0

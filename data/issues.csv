@@ -208,9 +208,9 @@ number,created,closed,state,label,milestone,reactions
 13587,2025-10-21t13:34:29z,null,open,engines-julia,none,0
 13587,2025-10-21t13:34:29z,null,open,manuscript,none,0
 13587,2025-10-21t13:34:29z,null,open,embed,none,0
-13583,2025-10-20t14:42:08z,null,open,bug,none,1
-13583,2025-10-20t14:42:08z,null,open,regression,none,1
-13583,2025-10-20t14:42:08z,null,open,code-blocks,none,1
+13583,2025-10-20t14:42:08z,null,open,bug,none,2
+13583,2025-10-20t14:42:08z,null,open,regression,none,2
+13583,2025-10-20t14:42:08z,null,open,code-blocks,none,2
 13581,2025-10-20t10:32:51z,2025-10-20t11:04:46z,closed,duplicate,none,0
 13577,2025-10-17t15:10:24z,null,open,bug,none,0
 13577,2025-10-17t15:10:24z,null,open,manuscript,none,0

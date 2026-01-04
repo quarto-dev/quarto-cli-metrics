@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone,reactions
+13841,2026-01-03t22:36:34z,null,open,bug,none,0
 13839,2025-12-30t17:46:29z,null,open,none,none,0
 13833,2025-12-28t23:00:04z,null,open,bug,none,0
 13833,2025-12-28t23:00:04z,null,open,needs-repro,none,0
@@ -6634,8 +6635,8 @@ number,created,closed,state,label,milestone,reactions
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,bug,v1.4,0
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,triaged-to,v1.4,0
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,includes,v1.4,0
-6518,2023-08-14t16:54:22z,null,open,epic,future,18
-6518,2023-08-14t16:54:22z,null,open,files,future,18
+6518,2023-08-14t16:54:22z,null,open,epic,future,19
+6518,2023-08-14t16:54:22z,null,open,files,future,19
 6516,2023-08-14t10:31:28z,2023-08-14t16:05:44z,closed,enhancement,v1.4,0
 6516,2023-08-14t10:31:28z,2023-08-14t16:05:44z,closed,ojs-engine,v1.4,0
 6509,2023-08-13t04:22:56z,null,open,enhancement,future,2
@@ -9519,9 +9520,9 @@ number,created,closed,state,label,milestone,reactions
 2575,2022-09-23t11:54:56z,2022-11-21t12:52:40z,closed,pandoc-lua,v1.3,1
 2573,2022-09-23t09:27:17z,2023-01-16t19:12:29z,closed,bug,v1.3,0
 2573,2022-09-23t09:27:17z,2023-01-16t19:12:29z,closed,third-party,v1.3,0
-2571,2022-09-23t08:20:56z,null,open,bug,future,4
-2571,2022-09-23t08:20:56z,null,open,crossref,future,4
-2571,2022-09-23t08:20:56z,null,open,books,future,4
+2571,2022-09-23t08:20:56z,null,open,bug,future,5
+2571,2022-09-23t08:20:56z,null,open,crossref,future,5
+2571,2022-09-23t08:20:56z,null,open,books,future,5
 2566,2022-09-22t21:17:14z,2022-12-02t20:48:08z,closed,bug,v1.3,0
 2566,2022-09-22t21:17:14z,2022-12-02t20:48:08z,closed,needs-repro,v1.3,0
 2565,2022-09-22t21:00:39z,2022-09-23t11:17:11z,closed,none,none,0

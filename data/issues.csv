@@ -1,5 +1,7 @@
 number,created,closed,state,label,milestone,reactions
 13841,2026-01-03t22:36:34z,null,open,bug,none,0
+13841,2026-01-03t22:36:34z,null,open,html,none,0
+13841,2026-01-03t22:36:34z,null,open,templates,none,0
 13839,2025-12-30t17:46:29z,null,open,none,none,0
 13833,2025-12-28t23:00:04z,null,open,bug,none,0
 13833,2025-12-28t23:00:04z,null,open,needs-repro,none,0
@@ -531,8 +533,8 @@ number,created,closed,state,label,milestone,reactions
 13248,2025-08-20t08:00:12z,null,open,bug,v1.9,1
 13248,2025-08-20t08:00:12z,null,open,accessibility,v1.9,1
 13248,2025-08-20t08:00:12z,null,open,latex,v1.9,1
-13247,2025-08-20t02:46:51z,null,open,bug,v1.9,0
-13247,2025-08-20t02:46:51z,null,open,websites,v1.9,0
+13247,2025-08-20t02:46:51z,2026-01-04t05:17:48z,closed,bug,v1.9,0
+13247,2025-08-20t02:46:51z,2026-01-04t05:17:48z,closed,websites,v1.9,0
 13245,2025-08-19t13:41:34z,2025-08-25t13:28:24z,closed,enhancement,v1.8,0
 13245,2025-08-19t13:41:34z,2025-08-25t13:28:24z,closed,upstream,v1.8,0
 13245,2025-08-19t13:41:34z,2025-08-25t13:28:24z,closed,engines-knitr,v1.8,0
@@ -1407,9 +1409,9 @@ number,created,closed,state,label,milestone,reactions
 12104,2025-02-17t17:45:26z,null,open,documentation,future,4
 12104,2025-02-17t17:45:26z,null,open,python-setup,future,4
 12098,2025-02-16t19:43:19z,2025-02-17t03:21:01z,closed,support,none,0
-12096,2025-02-15t15:57:09z,null,open,enhancement,future,0
-12096,2025-02-15t15:57:09z,null,open,needs-discussion,future,0
-12096,2025-02-15t15:57:09z,null,open,latex,future,0
+12096,2025-02-15t15:57:09z,null,open,enhancement,future,1
+12096,2025-02-15t15:57:09z,null,open,needs-discussion,future,1
+12096,2025-02-15t15:57:09z,null,open,latex,future,1
 12095,2025-02-15t15:30:38z,null,open,bug,none,0
 12095,2025-02-15t15:30:38z,null,open,docx,none,0
 12091,2025-02-14t14:31:59z,2025-03-11t16:17:36z,closed,documentation,none,0

@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+13852,2026-01-06t14:13:11z,null,open,revealjs,none,0
+13852,2026-01-06t14:13:11z,null,open,maintenance,none,0
+13848,2026-01-06t01:30:49z,null,open,bug,v1.9,0
+13848,2026-01-06t01:30:49z,null,open,latex,v1.9,0
 13846,2026-01-05t18:44:45z,2026-01-06t00:12:09z,closed,bug,none,0
 13846,2026-01-05t18:44:45z,2026-01-06t00:12:09z,closed,needs-repro,none,0
 13845,2026-01-05t16:24:53z,null,open,enhancement,none,0
@@ -3577,9 +3581,9 @@ number,created,closed,state,label,milestone,reactions
 9754,2024-05-23t12:39:11z,null,open,html,future,0
 9754,2024-05-23t12:39:11z,null,open,themes,future,0
 9754,2024-05-23t12:39:11z,null,open,dark-mode,future,0
-9752,2024-05-23t04:28:45z,null,open,enhancement,future,0
-9752,2024-05-23t04:28:45z,null,open,typst,future,0
-9752,2024-05-23t04:28:45z,null,open,layout,future,0
+9752,2024-05-23t04:28:45z,null,open,enhancement,future,1
+9752,2024-05-23t04:28:45z,null,open,typst,future,1
+9752,2024-05-23t04:28:45z,null,open,layout,future,1
 9750,2024-05-22t21:56:45z,null,open,bug,v1.9,0
 9750,2024-05-22t21:56:45z,null,open,crossref,v1.9,0
 9750,2024-05-22t21:56:45z,null,open,early-in-release,v1.9,0

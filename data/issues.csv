@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+13860,2026-01-08t22:06:19z,null,open,bug,none,0
+13859,2026-01-08t15:06:41z,null,open,bug,v1.9,0
+13859,2026-01-08t15:06:41z,null,open,engines-jupyter,v1.9,0
+13859,2026-01-08t15:06:41z,null,open,engines-julia,v1.9,0
 13855,2026-01-07t15:15:53z,null,open,bug,none,0
 13855,2026-01-07t15:15:53z,null,open,figures,none,0
 13853,2026-01-07t13:33:32z,null,open,bug,none,0
@@ -3207,8 +3211,8 @@ number,created,closed,state,label,milestone,reactions
 10118,2024-06-24t19:01:34z,null,open,documentation,future,0
 10118,2024-06-24t19:01:34z,null,open,maintenance,future,0
 10118,2024-06-24t19:01:34z,null,open,typst,future,0
-10114,2024-06-24t16:31:53z,null,open,enhancement,future,4
-10114,2024-06-24t16:31:53z,null,open,books,future,4
+10114,2024-06-24t16:31:53z,null,open,enhancement,future,5
+10114,2024-06-24t16:31:53z,null,open,books,future,5
 10112,2024-06-24t14:21:46z,2024-06-24t17:19:33z,closed,bug,v1.5,0
 10112,2024-06-24t14:21:46z,2024-06-24t17:19:33z,closed,tables,v1.5,0
 10112,2024-06-24t14:21:46z,2024-06-24t17:19:33z,closed,latex,v1.5,0

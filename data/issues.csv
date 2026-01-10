@@ -1,4 +1,13 @@
 number,created,closed,state,label,milestone,reactions
+13865,2026-01-09t23:41:40z,null,open,bug,none,0
+13863,2026-01-09t13:52:56z,null,open,enhancement,v1.9,1
+13863,2026-01-09t13:52:56z,null,open,extensions,v1.9,1
+13863,2026-01-09t13:52:56z,null,open,brand,v1.9,1
+13862,2026-01-09t11:06:52z,null,open,bug,none,0
+13862,2026-01-09t11:06:52z,null,open,tables,none,0
+13862,2026-01-09t11:06:52z,null,open,latex,none,0
+13861,2026-01-09t10:40:47z,null,open,bug,none,0
+13861,2026-01-09t10:40:47z,null,open,shortcodes,none,0
 13860,2026-01-08t22:06:19z,null,open,bug,none,0
 13859,2026-01-08t15:06:41z,null,open,bug,v1.9,0
 13859,2026-01-08t15:06:41z,null,open,engines-jupyter,v1.9,0
@@ -276,8 +285,8 @@ number,created,closed,state,label,milestone,reactions
 13542,2025-10-13t09:29:53z,null,open,brand,none,1
 13537,2025-10-11t10:50:20z,null,open,enhancement,v1.9,0
 13537,2025-10-11t10:50:20z,null,open,html,v1.9,0
-13536,2025-10-10t20:48:47z,null,open,enhancement,v1.9,2
-13536,2025-10-10t20:48:47z,null,open,layout,v1.9,2
+13536,2025-10-10t20:48:47z,null,open,enhancement,v1.9,3
+13536,2025-10-10t20:48:47z,null,open,layout,v1.9,3
 13535,2025-10-10t20:31:03z,null,open,bug,future,0
 13535,2025-10-10t20:31:03z,null,open,citations,future,0
 13533,2025-10-10t16:50:31z,null,open,enhancement,future,0

@@ -3,7 +3,7 @@ number,created,closed,state,label,milestone,reactions
 13870,2026-01-10t21:30:43z,null,open,accessibility,none,0
 13870,2026-01-10t21:30:43z,null,open,typst,none,0
 13870,2026-01-10t21:30:43z,null,open,math,none,0
-13869,2026-01-10t20:58:18z,null,open,bug,none,0
+13869,2026-01-10t20:58:18z,null,open,bug,none,1
 13868,2026-01-10t20:23:00z,null,open,enhancement,none,1
 13868,2026-01-10t20:23:00z,null,open,accessibility,none,1
 13868,2026-01-10t20:23:00z,null,open,upstream,none,1
@@ -3232,8 +3232,8 @@ number,created,closed,state,label,milestone,reactions
 10118,2024-06-24t19:01:34z,null,open,documentation,future,0
 10118,2024-06-24t19:01:34z,null,open,maintenance,future,0
 10118,2024-06-24t19:01:34z,null,open,typst,future,0
-10114,2024-06-24t16:31:53z,null,open,enhancement,future,5
-10114,2024-06-24t16:31:53z,null,open,books,future,5
+10114,2024-06-24t16:31:53z,null,open,enhancement,future,6
+10114,2024-06-24t16:31:53z,null,open,books,future,6
 10112,2024-06-24t14:21:46z,2024-06-24t17:19:33z,closed,bug,v1.5,0
 10112,2024-06-24t14:21:46z,2024-06-24t17:19:33z,closed,tables,v1.5,0
 10112,2024-06-24t14:21:46z,2024-06-24t17:19:33z,closed,latex,v1.5,0
@@ -10127,8 +10127,8 @@ number,created,closed,state,label,milestone,reactions
 1700,2022-08-05t18:46:56z,2022-08-14t02:31:07z,closed,none,none,0
 1698,2022-08-05t15:56:47z,2022-08-05t22:38:12z,closed,bug,none,0
 1698,2022-08-05t15:56:47z,2022-08-05t22:38:12z,closed,ojs-engine,none,0
-1697,2022-08-05t14:38:00z,null,open,enhancement,future,42
-1697,2022-08-05t14:38:00z,null,open,crossref,future,42
+1697,2022-08-05t14:38:00z,null,open,enhancement,future,43
+1697,2022-08-05t14:38:00z,null,open,crossref,future,43
 1696,2022-08-05t12:15:34z,2022-08-05t14:55:06z,closed,none,none,0
 1695,2022-08-05t09:36:40z,2022-08-14t14:24:33z,closed,none,v1.1,0
 1692,2022-08-05t05:37:35z,2022-08-07t17:09:16z,closed,none,v1.1,0
@@ -10198,9 +10198,9 @@ number,created,closed,state,label,milestone,reactions
 1592,2022-07-30t00:21:44z,2022-08-14t02:40:29z,closed,documentation,none,1
 1589,2022-07-29t23:18:31z,2022-08-02t00:52:28z,closed,bug,future,0
 1589,2022-07-29t23:18:31z,2022-08-02t00:52:28z,closed,ojs-engine,future,0
-1585,2022-07-29t19:58:27z,null,open,enhancement,future,11
-1585,2022-07-29t19:58:27z,null,open,crossref,future,11
-1585,2022-07-29t19:58:27z,null,open,websites,future,11
+1585,2022-07-29t19:58:27z,null,open,enhancement,future,12
+1585,2022-07-29t19:58:27z,null,open,crossref,future,12
+1585,2022-07-29t19:58:27z,null,open,websites,future,12
 1584,2022-07-29t19:45:26z,2022-08-15t22:25:26z,closed,bug,v1.1,0
 1583,2022-07-29t18:06:52z,2022-07-29t19:12:43z,closed,none,future,0
 1582,2022-07-29t16:56:37z,2022-07-29t17:11:30z,closed,none,none,0

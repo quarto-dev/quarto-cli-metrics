@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+13878,2026-01-12t19:14:15z,null,open,maintenance,v1.9,1
+13878,2026-01-12t19:14:15z,null,open,pandoc,v1.9,1
+13877,2026-01-12t06:31:35z,2026-01-12t14:10:45z,closed,bug,v1.9,1
+13877,2026-01-12t06:31:35z,2026-01-12t14:10:45z,closed,publishing-quartopub,v1.9,1
 13870,2026-01-10t21:30:43z,null,open,enhancement,none,0
 13870,2026-01-10t21:30:43z,null,open,accessibility,none,0
 13870,2026-01-10t21:30:43z,null,open,typst,none,0
@@ -42,8 +46,9 @@ number,created,closed,state,label,milestone,reactions
 13841,2026-01-03t22:36:34z,null,open,html,none,0
 13841,2026-01-03t22:36:34z,null,open,templates,none,0
 13839,2025-12-30t17:46:29z,null,open,none,none,0
-13833,2025-12-28t23:00:04z,null,open,bug,none,0
-13833,2025-12-28t23:00:04z,null,open,needs-repro,none,0
+13833,2025-12-28t23:00:04z,2026-01-12t08:16:09z,closed,bug,none,0
+13833,2025-12-28t23:00:04z,2026-01-12t08:16:09z,closed,needs-repro,none,0
+13833,2025-12-28t23:00:04z,2026-01-12t08:16:09z,closed,stale,none,0
 13827,2025-12-24t00:55:04z,null,open,bug,none,0
 13827,2025-12-24t00:55:04z,null,open,html,none,0
 13825,2025-12-23t10:56:20z,null,open,bug,none,0
@@ -8261,9 +8266,9 @@ number,created,closed,state,label,milestone,reactions
 4668,2023-03-07t13:55:13z,2023-12-01t18:38:27z,closed,good-first-issue,v1.4,0
 4663,2023-03-07t10:00:48z,null,open,enhancement,future,0
 4663,2023-03-07t10:00:48z,null,open,deno,future,0
-4660,2023-03-07t08:48:57z,null,open,bug,future,3
-4660,2023-03-07t08:48:57z,null,open,enhancement,future,3
-4660,2023-03-07t08:48:57z,null,open,publishing-confluence,future,3
+4660,2023-03-07t08:48:57z,null,open,bug,future,5
+4660,2023-03-07t08:48:57z,null,open,enhancement,future,5
+4660,2023-03-07t08:48:57z,null,open,publishing-confluence,future,5
 4656,2023-03-07t01:28:20z,2023-03-08t21:45:00z,closed,bug,v1.3,0
 4654,2023-03-07t01:08:39z,2023-03-08t16:50:39z,closed,bug,v1.3,0
 4653,2023-03-06t21:13:20z,2023-03-14t00:36:21z,closed,bug,v1.3,0
@@ -8911,10 +8916,10 @@ number,created,closed,state,label,milestone,reactions
 3809,2022-12-31t03:24:03z,2023-02-28t16:50:42z,closed,puppeteer,v1.3,1
 3804,2022-12-30t13:39:47z,2022-12-30t13:58:56z,closed,none,none,0
 3801,2022-12-30t03:42:33z,2022-12-30t15:58:17z,closed,bug,v1.3,0
-3795,2022-12-29t20:29:41z,null,open,enhancement,v1.9,30
-3795,2022-12-29t20:29:41z,null,open,websites,v1.9,30
-3795,2022-12-29t20:29:41z,null,open,listings,v1.9,30
-3795,2022-12-29t20:29:41z,null,open,website-navigation,v1.9,30
+3795,2022-12-29t20:29:41z,null,open,enhancement,v1.9,31
+3795,2022-12-29t20:29:41z,null,open,websites,v1.9,31
+3795,2022-12-29t20:29:41z,null,open,listings,v1.9,31
+3795,2022-12-29t20:29:41z,null,open,website-navigation,v1.9,31
 3802,2022-12-29t20:12:46z,2023-01-10t16:28:43z,closed,none,none,0
 3794,2022-12-29t20:11:45z,2024-11-20t15:05:50z,closed,bug,v1.6,0
 3794,2022-12-29t20:11:45z,2024-11-20t15:05:50z,closed,needs-repro,v1.6,0
@@ -11032,9 +11037,9 @@ number,created,closed,state,label,milestone,reactions
 479,2022-03-29t00:57:06z,2022-03-29t23:45:35z,closed,none,none,0
 477,2022-03-28t17:58:00z,2022-07-18t14:15:33z,closed,none,1.0 formats,0
 476,2022-03-28t15:12:40z,2022-03-31t00:52:28z,closed,none,none,0
-474,2022-03-28t11:03:56z,null,open,enhancement,future,7
-474,2022-03-28t11:03:56z,null,open,websites,future,7
-474,2022-03-28t11:03:56z,null,open,books,future,7
+474,2022-03-28t11:03:56z,null,open,enhancement,future,9
+474,2022-03-28t11:03:56z,null,open,websites,future,9
+474,2022-03-28t11:03:56z,null,open,books,future,9
 473,2022-03-28t10:56:41z,2022-03-28t15:24:25z,closed,none,none,0
 472,2022-03-28t02:22:37z,null,open,enhancement,future,3
 472,2022-03-28t02:22:37z,null,open,websites,future,3
@@ -11184,9 +11189,9 @@ number,created,closed,state,label,milestone,reactions
 279,2022-01-23t22:34:56z,2022-01-24t02:05:56z,closed,none,none,0
 278,2022-01-21t13:05:07z,2022-01-22t13:07:06z,closed,none,none,0
 277,2022-01-21t05:48:53z,2022-01-21t15:08:32z,closed,none,none,0
-275,2022-01-20t09:44:17z,null,open,enhancement,future,24
-275,2022-01-20t09:44:17z,null,open,websites,future,24
-275,2022-01-20t09:44:17z,null,open,books,future,24
+275,2022-01-20t09:44:17z,null,open,enhancement,future,25
+275,2022-01-20t09:44:17z,null,open,websites,future,25
+275,2022-01-20t09:44:17z,null,open,books,future,25
 274,2022-01-20t03:59:42z,2022-01-20t11:32:33z,closed,none,none,0
 272,2022-01-18t21:25:17z,2022-01-18t21:28:46z,closed,none,none,0
 271,2022-01-18t18:04:07z,2022-01-20t02:18:19z,closed,none,none,0

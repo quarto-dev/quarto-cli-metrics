@@ -1,4 +1,9 @@
 number,created,closed,state,label,milestone,reactions
+13885,2026-01-13t23:54:49z,null,open,bug,none,0
+13883,2026-01-13t23:02:14z,null,open,enhancement,none,0
+13883,2026-01-13t23:02:14z,null,open,callouts,none,0
+13883,2026-01-13t23:02:14z,null,open,themes,none,0
+13881,2026-01-13t13:16:37z,2026-01-13t13:40:54z,closed,duplicate,none,0
 13878,2026-01-12t19:14:15z,null,open,maintenance,v1.9,1
 13878,2026-01-12t19:14:15z,null,open,pandoc,v1.9,1
 13877,2026-01-12t06:31:35z,2026-01-12t14:10:45z,closed,bug,v1.9,1
@@ -4600,9 +4605,9 @@ number,created,closed,state,label,milestone,reactions
 8732,2024-02-14t02:50:06z,null,open,bug,future,0
 8732,2024-02-14t02:50:06z,null,open,tables,future,0
 8732,2024-02-14t02:50:06z,null,open,shortcodes,future,0
-8730,2024-02-14t00:36:45z,null,open,enhancement,future,0
-8730,2024-02-14t00:36:45z,null,open,windows,future,0
-8730,2024-02-14t00:36:45z,null,open,builds,future,0
+8730,2024-02-14t00:36:45z,2026-01-13t15:56:49z,closed,enhancement,future,0
+8730,2024-02-14t00:36:45z,2026-01-13t15:56:49z,closed,windows,future,0
+8730,2024-02-14t00:36:45z,2026-01-13t15:56:49z,closed,builds,future,0
 8729,2024-02-14t00:10:39z,2024-02-14t01:06:19z,closed,invalid,none,0
 8727,2024-02-13t22:52:00z,2024-02-14t15:50:41z,closed,duplicate,none,0
 8726,2024-02-13t21:19:49z,null,open,enhancement,future,0

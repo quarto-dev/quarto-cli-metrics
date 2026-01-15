@@ -1,5 +1,9 @@
 number,created,closed,state,label,milestone,reactions
-13885,2026-01-13t23:54:49z,null,open,bug,none,0
+13890,2026-01-14t18:23:36z,null,open,bug,none,0
+13890,2026-01-14t18:23:36z,null,open,file-systems,none,0
+13885,2026-01-13t23:54:49z,null,open,enhancement,none,0
+13885,2026-01-13t23:54:49z,null,open,pandoc,none,0
+13885,2026-01-13t23:54:49z,null,open,pptx,none,0
 13883,2026-01-13t23:02:14z,null,open,enhancement,none,0
 13883,2026-01-13t23:02:14z,null,open,callouts,none,0
 13883,2026-01-13t23:02:14z,null,open,themes,none,0
@@ -29,7 +33,7 @@ number,created,closed,state,label,milestone,reactions
 13862,2026-01-09t11:06:52z,null,open,latex,none,0
 13861,2026-01-09t10:40:47z,null,open,bug,none,0
 13861,2026-01-09t10:40:47z,null,open,shortcodes,none,0
-13860,2026-01-08t22:06:19z,null,open,bug,none,0
+13860,2026-01-08t22:06:19z,2026-01-14t10:00:53z,closed,support,none,0
 13859,2026-01-08t15:06:41z,null,open,bug,v1.9,0
 13859,2026-01-08t15:06:41z,null,open,engines-jupyter,v1.9,0
 13859,2026-01-08t15:06:41z,null,open,engines-julia,v1.9,0
@@ -39,8 +43,8 @@ number,created,closed,state,label,milestone,reactions
 13853,2026-01-07t13:33:32z,null,open,docusaurus,none,0
 13852,2026-01-06t14:13:11z,null,open,revealjs,none,0
 13852,2026-01-06t14:13:11z,null,open,maintenance,none,0
-13848,2026-01-06t01:30:49z,null,open,bug,v1.9,0
-13848,2026-01-06t01:30:49z,null,open,latex,v1.9,0
+13848,2026-01-06t01:30:49z,2026-01-14t10:59:58z,closed,bug,v1.9,0
+13848,2026-01-06t01:30:49z,2026-01-14t10:59:58z,closed,latex,v1.9,0
 13846,2026-01-05t18:44:45z,2026-01-06t00:12:09z,closed,bug,none,0
 13846,2026-01-05t18:44:45z,2026-01-06t00:12:09z,closed,needs-repro,none,0
 13845,2026-01-05t16:24:53z,null,open,enhancement,none,0
@@ -5471,9 +5475,9 @@ number,created,closed,state,label,milestone,reactions
 7832,2023-12-07t15:02:16z,null,open,enhancement,v1.9,0
 7832,2023-12-07t15:02:16z,null,open,crossref,v1.9,0
 7832,2023-12-07t15:02:16z,null,open,figures,v1.9,0
-7824,2023-12-07t00:20:19z,null,open,enhancement,v1.9,0
-7824,2023-12-07t00:20:19z,null,open,typst,v1.9,0
-7824,2023-12-07t00:20:19z,null,open,pandoc,v1.9,0
+7824,2023-12-07t00:20:19z,2026-01-14t10:59:57z,closed,enhancement,v1.9,0
+7824,2023-12-07t00:20:19z,2026-01-14t10:59:57z,closed,typst,v1.9,0
+7824,2023-12-07t00:20:19z,2026-01-14t10:59:57z,closed,pandoc,v1.9,0
 7823,2023-12-07t00:09:04z,2023-12-14t22:13:40z,closed,enhancement,v1.4,1
 7823,2023-12-07t00:09:04z,2023-12-14t22:13:40z,closed,typst,v1.4,1
 7822,2023-12-06t23:55:56z,2023-12-07t19:36:16z,closed,enhancement,v1.4,0

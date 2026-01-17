@@ -1,4 +1,7 @@
 number,created,closed,state,label,milestone,reactions
+13900,2026-01-16t17:17:25z,null,open,bug,v1.9,0
+13900,2026-01-16t17:17:25z,null,open,dark-mode,v1.9,0
+13897,2026-01-16t03:41:05z,2026-01-16t10:06:21z,closed,support,v1.9,0
 13896,2026-01-15t18:35:00z,null,open,documentation,none,0
 13892,2026-01-15t05:01:54z,null,open,enhancement,none,0
 13892,2026-01-15t05:01:54z,null,open,projects,none,0
@@ -15,10 +18,10 @@ number,created,closed,state,label,milestone,reactions
 13878,2026-01-12t19:14:15z,null,open,pandoc,v1.9,1
 13877,2026-01-12t06:31:35z,2026-01-12t14:10:45z,closed,bug,v1.9,1
 13877,2026-01-12t06:31:35z,2026-01-12t14:10:45z,closed,publishing-quartopub,v1.9,1
-13870,2026-01-10t21:30:43z,null,open,enhancement,none,0
-13870,2026-01-10t21:30:43z,null,open,accessibility,none,0
-13870,2026-01-10t21:30:43z,null,open,typst,none,0
-13870,2026-01-10t21:30:43z,null,open,math,none,0
+13870,2026-01-10t21:30:43z,2026-01-16t10:07:03z,closed,enhancement,none,0
+13870,2026-01-10t21:30:43z,2026-01-16t10:07:03z,closed,accessibility,none,0
+13870,2026-01-10t21:30:43z,2026-01-16t10:07:03z,closed,typst,none,0
+13870,2026-01-10t21:30:43z,2026-01-16t10:07:03z,closed,math,none,0
 13869,2026-01-10t20:58:18z,null,open,bug,none,1
 13868,2026-01-10t20:23:00z,null,open,enhancement,none,1
 13868,2026-01-10t20:23:00z,null,open,accessibility,none,1
@@ -2952,9 +2955,9 @@ number,created,closed,state,label,milestone,reactions
 10395,2024-07-26t19:42:53z,2024-08-01t13:16:14z,closed,bug,hot-fix,0
 10395,2024-07-26t19:42:53z,2024-08-01t13:16:14z,closed,backport,hot-fix,0
 10395,2024-07-26t19:42:53z,2024-08-01t13:16:14z,closed,publishing,hot-fix,0
-10392,2024-07-26t16:11:53z,null,open,bug,future,3
-10392,2024-07-26t16:11:53z,null,open,books,future,3
-10392,2024-07-26t16:11:53z,null,open,preview,future,3
+10392,2024-07-26t16:11:53z,null,open,bug,future,4
+10392,2024-07-26t16:11:53z,null,open,books,future,4
+10392,2024-07-26t16:11:53z,null,open,preview,future,4
 10391,2024-07-26t15:04:10z,null,open,bug,future,0
 10391,2024-07-26t15:04:10z,null,open,websites,future,0
 10391,2024-07-26t15:04:10z,null,open,needs-discussion,future,0

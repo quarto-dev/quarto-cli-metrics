@@ -8035,8 +8035,8 @@ number,created,closed,state,label,milestone,reactions
 4944,2023-03-24t13:29:55z,null,open,crossref,future,5
 4944,2023-03-24t13:29:55z,null,open,epic,future,5
 4942,2023-03-24t10:29:51z,2023-03-24t12:17:23z,closed,bug,v1.3,0
-4941,2023-03-24t10:16:55z,2025-03-13t19:03:40z,closed,documentation,v1.7,3
-4941,2023-03-24t10:16:55z,2025-03-13t19:03:40z,closed,publishing-github,v1.7,3
+4941,2023-03-24t10:16:55z,2025-03-13t19:03:40z,closed,documentation,v1.7,4
+4941,2023-03-24t10:16:55z,2025-03-13t19:03:40z,closed,publishing-github,v1.7,4
 4940,2023-03-24t09:07:11z,2023-03-24t15:59:20z,closed,support,none,0
 4938,2023-03-24t02:54:21z,null,open,enhancement,future,0
 4938,2023-03-24t02:54:21z,null,open,crossref,future,0

@@ -1,4 +1,12 @@
 number,created,closed,state,label,milestone,reactions
+13945,2026-01-23t22:54:46z,null,open,bug,none,0
+13944,2026-01-23t22:41:14z,null,open,bug,none,0
+13943,2026-01-23t21:09:51z,null,open,bug,none,0
+13943,2026-01-23t21:09:51z,null,open,revealjs,none,0
+13942,2026-01-23t20:48:36z,null,open,bug,none,0
+13942,2026-01-23t20:48:36z,null,open,accessibility,none,0
+13938,2026-01-23t09:18:57z,null,open,support,none,0
+13937,2026-01-23t04:21:35z,2026-01-23t11:32:24z,closed,documentation,v1.9,1
 13929,2026-01-21t19:05:05z,null,open,bug,v1.9,0
 13929,2026-01-21t19:05:05z,null,open,typst,v1.9,0
 13929,2026-01-21t19:05:05z,null,open,article-layout,v1.9,0
@@ -47,11 +55,11 @@ number,created,closed,state,label,milestone,reactions
 13870,2026-01-10t21:30:43z,2026-01-16t10:07:03z,closed,typst,none,0
 13870,2026-01-10t21:30:43z,2026-01-16t10:07:03z,closed,math,none,0
 13869,2026-01-10t20:58:18z,null,open,bug,none,1
-13868,2026-01-10t20:23:00z,2026-01-23t00:08:05z,closed,enhancement,none,1
-13868,2026-01-10t20:23:00z,2026-01-23t00:08:05z,closed,accessibility,none,1
-13868,2026-01-10t20:23:00z,2026-01-23t00:08:05z,closed,upstream,none,1
-13868,2026-01-10t20:23:00z,2026-01-23t00:08:05z,closed,typst,none,1
-13868,2026-01-10t20:23:00z,2026-01-23t00:08:05z,closed,pandoc,none,1
+13868,2026-01-10t20:23:00z,null,open,enhancement,none,1
+13868,2026-01-10t20:23:00z,null,open,accessibility,none,1
+13868,2026-01-10t20:23:00z,null,open,upstream,none,1
+13868,2026-01-10t20:23:00z,null,open,typst,none,1
+13868,2026-01-10t20:23:00z,null,open,pandoc,none,1
 13866,2026-01-10t08:28:16z,2026-01-10t09:56:01z,closed,support,none,0
 13865,2026-01-09t23:41:40z,null,open,enhancement,none,0
 13865,2026-01-09t23:41:40z,null,open,metadata,none,0
@@ -2527,8 +2535,8 @@ number,created,closed,state,label,milestone,reactions
 10831,2024-09-18t01:20:28z,2024-09-18t01:29:02z,closed,support,none,0
 10830,2024-09-18t00:33:08z,2026-01-15t21:55:06z,closed,documentation,future,1
 10830,2024-09-18t00:33:08z,2026-01-15t21:55:06z,closed,maintenance,future,1
-10828,2024-09-17t23:00:42z,2024-10-17t20:09:15z,closed,bug,v1.6,0
-10828,2024-09-17t23:00:42z,2024-10-17t20:09:15z,closed,project-scripts,v1.6,0
+10828,2024-09-17t23:00:42z,2024-10-17t20:09:15z,closed,bug,v1.6,1
+10828,2024-09-17t23:00:42z,2024-10-17t20:09:15z,closed,project-scripts,v1.6,1
 10821,2024-09-17t12:44:35z,2024-09-25t20:43:39z,closed,bug,v1.6,0
 10819,2024-09-17t09:33:26z,2024-11-06t17:10:40z,closed,bug,v1.6,0
 10819,2024-09-17t09:33:26z,2024-11-06t17:10:40z,closed,html,v1.6,0
@@ -11218,8 +11226,8 @@ number,created,closed,state,label,milestone,reactions
 291,2022-01-26t15:49:44z,2022-01-26t20:13:29z,closed,none,none,0
 290,2022-01-26t13:55:59z,2022-01-28t09:08:33z,closed,none,none,0
 287,2022-01-25t10:36:55z,2022-07-18t14:18:34z,closed,none,1.0 formats,7
-286,2022-01-25t10:02:35z,null,open,enhancement,future,0
-286,2022-01-25t10:02:35z,null,open,revealjs,future,0
+286,2022-01-25t10:02:35z,null,open,enhancement,future,1
+286,2022-01-25t10:02:35z,null,open,revealjs,future,1
 284,2022-01-24t19:33:46z,2022-06-09t17:18:31z,closed,none,none,0
 283,2022-01-24t19:32:03z,2022-02-18t16:15:33z,closed,yaml-validation,none,0
 282,2022-01-24t14:19:21z,2023-07-19t04:54:05z,closed,none,future,0

@@ -1,8 +1,8 @@
-name: Data
+name: Data Downloads
 
 on:
   schedule:
-    - cron: '00 00 * * *'
+    - cron: "30 01 * * *"
   workflow_dispatch:
 
 concurrency:
@@ -20,7 +20,17 @@ jobs:
       BRANCH: ci/update-data
       COMMIT: "ci: automatic data update"
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
+
+      - name: Checkout update branch
+        shell: bash
+        run: |
+          git fetch origin "${BRANCH}" || true
+          if git show-ref --quiet refs/remotes/origin/${BRANCH}; then
+            git checkout "${BRANCH}"
+          else
+            git checkout -b "${BRANCH}"
+          fi
 
       - name: Install uv
         uses: astral-sh/setup-uv@v7
@@ -37,29 +47,15 @@ jobs:
         shell: bash
         run: uv sync
 
-      - name: Update data
+      - name: Get downloads data
+        if: ${{ github.event_name == 'schedule' }}
         env:
           GH_TOKEN: ${{ secrets.QUARTO_CLI_TOKEN }}
         shell: bash
         run: |
           mkdir -p ./data
-          echo "Retrieving data for releases ..."
-          ./assets/scripts/releases.sh
-          sleep 90
-          echo "Retrieving data for issues ..."
-          ./assets/scripts/issues.sh
-          sleep 90
-          echo "Retrieving data for discussions ..."
-          ./assets/scripts/discussions.sh
-          sleep 90
-
-      - name: Get downloads data
-        if: ${{ github.event_name == 'schedule' }}
-        shell: bash
-        run: |
           echo "Retrieving data for downloads ..."
           ./assets/scripts/downloads.sh
-          sleep 30
 
       - name: Tidy downloads data
         shell: bash
@@ -71,21 +67,15 @@ jobs:
         run: |
           git config --local user.name github-actions[bot]
           git config --local user.email 41898282+github-actions[bot]@users.noreply.github.com
-          if git show-ref --quiet refs/heads/${{ env.BRANCH }}; then
-            echo "Branch ${{ env.BRANCH }} already exists."
-            git branch -D "${{ env.BRANCH }}"
-            git push origin --delete "${{ env.BRANCH }}"
-          fi
-          git checkout -b "${{ env.BRANCH }}"
           git add data/* || echo "No changes to add"
-          git commit -m "${{ env.COMMIT }}" || echo "No changes to commit"
-          git push --force origin ${{ env.BRANCH }} || echo "No changes to push"
+          git commit -m "${COMMIT}" || echo "No changes to commit"
+          git push --force origin ${BRANCH} || echo "No changes to push"
 
       - name: Pull Request
         shell: bash
         run: |
           sleep 30
-          gh pr create --fill-first --base "main" --head "${{ env.BRANCH }}" --label "Type: CI/CD :robot:"
+          gh pr create --fill-first --base "main" --head "${BRANCH}" --label "Type: CI/CD :robot:"
 
       - name: Pull Request
         shell: bash

@@ -2,7 +2,7 @@ name: Deploy
 
 on:
   workflow_run:
-    workflows: [Data]
+    workflows: [Data Downloads]
     types:
       - completed
   workflow_dispatch:
@@ -28,7 +28,7 @@ jobs:
     env:
       GH_TOKEN: ${{ secrets.github_token }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
 
       - uses: quarto-dev/quarto-actions/setup@v2
         with:
@@ -57,7 +57,7 @@ jobs:
 
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: '_site'
+          path: "_site"
 
       - name: Deploy to GitHub Pages
         id: deployment

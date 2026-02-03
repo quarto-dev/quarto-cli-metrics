@@ -14,6 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      pull-requests: write
     env:
       GH_TOKEN: ${{ secrets.github_token }}
       BRANCH: ci/update-data
@@ -48,3 +49,15 @@ jobs:
           git add data/* || echo "No changes to add"
           git commit -m "${COMMIT}" || echo "No changes to commit"
           git push --force origin ${BRANCH} || echo "No changes to push"
+
+      - name: Pull Request
+        shell: bash
+        run: |
+          sleep 30
+          gh pr create --fill-first --base "main" --head "${BRANCH}" --label "Type: CI/CD :robot:"
+
+      - name: Pull Request
+        shell: bash
+        run: |
+          sleep 30
+          gh pr merge --auto --squash --delete-branch || echo "No changes to merge"

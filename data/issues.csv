@@ -1073,8 +1073,8 @@ number,created,closed,state,label,milestone,reactions
 12750,2025-05-16t09:52:46z,null,open,enhancement,none,0
 12750,2025-05-16t09:52:46z,null,open,extensions,none,0
 12745,2025-05-15t19:53:30z,null,open,documentation,none,1
-12744,2025-05-15t19:28:41z,null,open,enhancement,future,1
-12744,2025-05-15t19:28:41z,null,open,lint,future,1
+12744,2025-05-15t19:28:41z,null,open,enhancement,future,2
+12744,2025-05-15t19:28:41z,null,open,lint,future,2
 12743,2025-05-15t18:47:55z,2025-05-15t19:35:21z,closed,invalid,none,0
 12741,2025-05-15t13:23:28z,null,open,documentation,none,1
 12741,2025-05-15t13:23:28z,null,open,enhancement,none,1

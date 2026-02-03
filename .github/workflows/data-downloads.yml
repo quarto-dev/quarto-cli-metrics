@@ -48,7 +48,6 @@ jobs:
         run: uv sync
 
       - name: Get downloads data
-        if: ${{ github.event_name == 'schedule' }}
         env:
           GH_TOKEN: ${{ secrets.QUARTO_CLI_TOKEN }}
         shell: bash

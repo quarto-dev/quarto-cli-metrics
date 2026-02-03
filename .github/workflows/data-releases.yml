@@ -14,12 +14,23 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      pull-requests: write
     env:
       GH_TOKEN: ${{ secrets.github_token }}
       BRANCH: ci/update-data
       COMMIT: "ci: automatic data update"
     steps:
       - uses: actions/checkout@v6
+
+      - name: Checkout update branch
+        shell: bash
+        run: |
+          git fetch origin "${BRANCH}" || true
+          if git show-ref --quiet refs/remotes/origin/${BRANCH}; then
+            git checkout "${BRANCH}"
+          else
+            git checkout -b "${BRANCH}"
+          fi
 
       - name: Update data
         env:
@@ -35,11 +46,18 @@ jobs:
         run: |
           git config --local user.name github-actions[bot]
           git config --local user.email 41898282+github-actions[bot]@users.noreply.github.com
-          if git show-ref --quiet refs/remotes/origin/${BRANCH}; then
-            echo "Branch ${BRANCH} already exists."
-            git push origin --delete "${BRANCH}"
-          fi
-          git checkout -b "${BRANCH}"
           git add data/* || echo "No changes to add"
           git commit -m "${COMMIT}" || echo "No changes to commit"
           git push --force origin ${BRANCH} || echo "No changes to push"
+
+      - name: Pull Request
+        shell: bash
+        run: |
+          sleep 30
+          gh pr create --fill-first --base "main" --head "${BRANCH}" --label "Type: CI/CD :robot:"
+
+      - name: Pull Request
+        shell: bash
+        run: |
+          sleep 30
+          gh pr merge --auto --squash --delete-branch || echo "No changes to merge"

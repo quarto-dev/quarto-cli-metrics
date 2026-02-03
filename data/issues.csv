@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+13983,2026-02-02t16:15:28z,null,open,maintenance,v1.9,1
+13983,2026-02-02t16:15:28z,null,open,builds,v1.9,1
+13983,2026-02-02t16:15:28z,null,open,typst,v1.9,1
+13982,2026-02-01t21:36:16z,null,open,documentation,none,0
 13981,2026-01-30t23:14:37z,null,open,bug,none,0
 13981,2026-01-30t23:14:37z,null,open,publishing-quartopub,none,0
 13977,2026-01-30t09:42:44z,null,open,bug,none,0
@@ -27,8 +31,8 @@ number,created,closed,state,label,milestone,reactions
 13954,2026-01-26t01:49:34z,2026-01-29t21:40:19z,closed,typst,v1.9,2
 13952,2026-01-25t20:16:50z,2026-01-26t15:47:08z,closed,bug,v1.9,2
 13952,2026-01-25t20:16:50z,2026-01-26t15:47:08z,closed,publishing-quartopub,v1.9,2
-13951,2026-01-25t19:47:24z,null,open,bug,none,0
-13951,2026-01-25t19:47:24z,null,open,listings,none,0
+13951,2026-01-25t19:47:24z,2026-02-02t16:29:34z,closed,bug,none,0
+13951,2026-01-25t19:47:24z,2026-02-02t16:29:34z,closed,listings,none,0
 13949,2026-01-25t04:42:58z,null,open,bug,none,0
 13949,2026-01-25t04:42:58z,null,open,ojs-engine,none,0
 13949,2026-01-25t04:42:58z,null,open,engines-jupyter,none,0
@@ -310,8 +314,8 @@ number,created,closed,state,label,milestone,reactions
 13616,2025-10-26t17:02:53z,2025-11-12t10:58:07z,closed,latex,v1.9,0
 13616,2025-10-26t17:02:53z,2025-11-12t10:58:07z,closed,manuscript,v1.9,0
 13616,2025-10-26t17:02:53z,2025-11-12t10:58:07z,closed,lua,v1.9,0
-13615,2025-10-25t21:55:58z,null,open,enhancement,v1.9,1
-13615,2025-10-25t21:55:58z,null,open,code-annotation,v1.9,1
+13615,2025-10-25t21:55:58z,2026-02-01t20:08:15z,closed,enhancement,v1.9,1
+13615,2025-10-25t21:55:58z,2026-02-01t20:08:15z,closed,code-annotation,v1.9,1
 13614,2025-10-25t18:45:18z,2025-10-25t18:53:11z,closed,support,v1.9,0
 13613,2025-10-24t20:16:43z,null,open,bug,v1.9,0
 13613,2025-10-24t20:16:43z,null,open,engines-jupyter,v1.9,0
@@ -8283,8 +8287,8 @@ number,created,closed,state,label,milestone,reactions
 4740,2023-03-09t20:28:08z,null,open,lint,future,0
 4739,2023-03-09t17:31:58z,2023-11-30t15:33:40z,closed,bug,v1.4,0
 4739,2023-03-09t17:31:58z,2023-11-30t15:33:40z,closed,books,v1.4,0
-4738,2023-03-09t17:26:23z,null,open,enhancement,future,1
-4738,2023-03-09t17:26:23z,null,open,revealjs,future,1
+4738,2023-03-09t17:26:23z,null,open,enhancement,future,2
+4738,2023-03-09t17:26:23z,null,open,revealjs,future,2
 4737,2023-03-09t15:59:07z,null,open,documentation,v1.9,0
 4737,2023-03-09t15:59:07z,null,open,windows,v1.9,0
 4737,2023-03-09t15:59:07z,null,open,python-setup,v1.9,0

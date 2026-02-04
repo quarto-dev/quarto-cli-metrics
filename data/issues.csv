@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone,reactions
+13992,2026-02-03t21:47:41z,null,open,bug,none,0
+13991,2026-02-03t17:37:06z,null,open,bug,none,0
+13989,2026-02-03t15:28:40z,null,open,revealjs,none,0
+13989,2026-02-03t15:28:40z,null,open,pandoc,none,0
+13988,2026-02-03t15:07:48z,2026-02-03t15:30:21z,closed,bug,v1.9,0
+13988,2026-02-03t15:07:48z,2026-02-03t15:30:21z,closed,publishing-quartopub,v1.9,0
 13983,2026-02-02t16:15:28z,null,open,maintenance,v1.9,1
 13983,2026-02-02t16:15:28z,null,open,builds,v1.9,1
 13983,2026-02-02t16:15:28z,null,open,typst,v1.9,1

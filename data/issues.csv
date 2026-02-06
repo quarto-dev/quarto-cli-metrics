@@ -1,6 +1,9 @@
 number,created,closed,state,label,milestone,reactions
-13997,2026-02-04t18:30:26z,null,open,bug,none,0
-13997,2026-02-04t18:30:26z,null,open,windows,none,0
+13998,2026-02-05t07:19:20z,2026-02-05t17:06:52z,closed,bug,none,0
+13998,2026-02-05t07:19:20z,2026-02-05t17:06:52z,closed,yaml-validation,none,0
+13997,2026-02-04t18:30:26z,null,open,bug,v1.9,0
+13997,2026-02-04t18:30:26z,null,open,windows,v1.9,0
+13997,2026-02-04t18:30:26z,null,open,themes,v1.9,0
 13992,2026-02-03t21:47:41z,null,open,bug,v1.9,0
 13992,2026-02-03t21:47:41z,null,open,crossref,v1.9,0
 13992,2026-02-03t21:47:41z,null,open,lua,v1.9,0
@@ -53,8 +56,8 @@ number,created,closed,state,label,milestone,reactions
 13945,2026-01-23t22:54:46z,2026-01-26t22:43:10z,closed,needs-repro,v1.9,0
 13944,2026-01-23t22:41:14z,null,open,bug,none,0
 13944,2026-01-23t22:41:14z,null,open,engines-jupyter,none,0
-13943,2026-01-23t21:09:51z,null,open,enhancement,none,0
-13943,2026-01-23t21:09:51z,null,open,revealjs,none,0
+13943,2026-01-23t21:09:51z,null,open,enhancement,none,1
+13943,2026-01-23t21:09:51z,null,open,revealjs,none,1
 13942,2026-01-23t20:48:36z,null,open,bug,v1.9,0
 13942,2026-01-23t20:48:36z,null,open,accessibility,v1.9,0
 13938,2026-01-23t09:18:57z,null,open,support,none,0
@@ -6174,8 +6177,8 @@ number,created,closed,state,label,milestone,reactions
 7183,2023-10-09t20:09:31z,2023-12-11t21:04:31z,closed,triaged-to,v1.4,0
 7183,2023-10-09t20:09:31z,2023-12-11t21:04:31z,closed,html,v1.4,0
 7183,2023-10-09t20:09:31z,2023-12-11t21:04:31z,closed,themes,v1.4,0
-7178,2023-10-09t07:55:55z,null,open,bug,future,0
-7178,2023-10-09t07:55:55z,null,open,preview,future,0
+7178,2023-10-09t07:55:55z,null,open,bug,future,1
+7178,2023-10-09t07:55:55z,null,open,preview,future,1
 7176,2023-10-08t18:08:18z,null,open,enhancement,future,0
 7176,2023-10-08t18:08:18z,null,open,engines-jupyter,future,0
 7175,2023-10-08t18:00:13z,2023-10-09t10:04:28z,closed,bug,v1.4,0
@@ -8333,9 +8336,9 @@ number,created,closed,state,label,milestone,reactions
 4704,2023-03-08t16:19:58z,null,open,third-party,future,0
 4699,2023-03-08t13:47:38z,2023-03-10t17:16:11z,closed,bug,v1.3,0
 4699,2023-03-08t13:47:38z,2023-03-10t17:16:11z,closed,publishing-confluence,v1.3,0
-4693,2023-03-08t09:05:15z,null,open,enhancement,v1.9,12
-4693,2023-03-08t09:05:15z,null,open,html,v1.9,12
-4693,2023-03-08t09:05:15z,null,open,code-annotation,v1.9,12
+4693,2023-03-08t09:05:15z,null,open,enhancement,v1.9,13
+4693,2023-03-08t09:05:15z,null,open,html,v1.9,13
+4693,2023-03-08t09:05:15z,null,open,code-annotation,v1.9,13
 4690,2023-03-08t00:37:42z,2023-03-08t22:23:22z,closed,bug,v1.3,0
 4711,2023-03-07t22:05:26z,2023-03-08t17:10:16z,closed,bug,v1.3,0
 4687,2023-03-07t21:41:48z,null,open,enhancement,future,0

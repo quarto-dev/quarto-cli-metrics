@@ -17,8 +17,8 @@ jobs:
       pull-requests: write
     env:
       GH_TOKEN: ${{ secrets.github_token }}
-      BRANCH: ci/update-data
-      COMMIT: "ci: automatic data update"
+      BRANCH: ci/update-data-issues
+      COMMIT: "ci: automatic issues data update"
     steps:
       - uses: actions/checkout@v6
 
@@ -42,21 +42,35 @@ jobs:
           ./assets/scripts/issues.sh
 
       - name: Commit / Push
+        id: commit
         shell: bash
         run: |
           git config --local user.name github-actions[bot]
           git config --local user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add data/* || echo "No changes to add"
-          git commit -m "${COMMIT}" || echo "No changes to commit"
-          git push --force origin ${BRANCH} || echo "No changes to push"
+          if git commit -m "${COMMIT}"; then
+            git push --force origin ${BRANCH}
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No changes to commit"
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Delete branch
+        if: steps.commit.outputs.has_changes == 'false'
+        shell: bash
+        run: |
+          git push origin --delete "${BRANCH}" || echo "No branch to delete"
 
       - name: Pull Request
+        if: steps.commit.outputs.has_changes == 'true'
         shell: bash
         run: |
           sleep 30
           gh pr create --fill-first --base "main" --head "${BRANCH}" --label "Type: CI/CD :robot:"
 
       - name: Pull Request
+        if: steps.commit.outputs.has_changes == 'true'
         shell: bash
         run: |
           sleep 30

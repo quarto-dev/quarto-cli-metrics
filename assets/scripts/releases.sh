@@ -7,17 +7,49 @@ REPO='quarto-cli'
 
 OUTPUT_FILE="data/releases.csv"
 
-# Function to check for API errors
+# Function to check for API errors (returns 1 if rate limited, 2 for other errors, 0 for success)
 check_api_response() {
   local response="$1"
   if echo "${response}" | jq -e '.errors' > /dev/null 2>&1; then
     error_message=$(echo "${response}" | jq -r '.errors[].message' 2>/dev/null || echo "Unknown error")
-    echo "::error file=assets/scripts/releases.sh,title=GitHub API Error::${error_message}"
-    if echo "${error_message}" | grep -qi "resource.*limit.*exceeded\|rate.*limit"; then
-      echo "::error file=assets/scripts/releases.sh,title=Resource Limit Exceeded::Resource limits for this query exceeded."
+    if echo "${error_message}" | grep -qi "resource.*limit.*exceeded\|rate.*limit\|abuse\|secondary"; then
+      echo "::warning file=assets/scripts/releases.sh,title=Rate Limited::${error_message}"
+      return 1
     fi
-    exit 1
+    echo "::error file=assets/scripts/releases.sh,title=GitHub API Error::${error_message}"
+    return 2
   fi
+  return 0
+}
+
+# Function to make API call with retry and exponential backoff
+make_api_call() {
+  local max_retries=5
+  local retry=0
+  local delay=15
+  local response
+
+  while [ $retry -lt $max_retries ]; do
+    response=$(gh api graphql "$@" 2>&1)
+    check_api_response "${response}"
+    local status=$?
+
+    if [ $status -eq 0 ]; then
+      echo "${response}"
+      return 0
+    elif [ $status -eq 1 ]; then
+      retry=$((retry + 1))
+      echo "::notice::Rate limited. Retry ${retry}/${max_retries} after ${delay}s..." >&2
+      sleep "${delay}"
+      delay=$((delay * 2))
+    else
+      echo "${response}"
+      return 1
+    fi
+  done
+
+  echo "::error file=assets/scripts/releases.sh,title=Max Retries::Exceeded maximum retries (${max_retries}) due to rate limiting."
+  return 1
 }
 
 QUERY='
@@ -43,26 +75,25 @@ query ($owner: String!, $repo: String!, $cursor: String) {
 }
 '
 
+# Check current rate limit status
+echo "Checking GraphQL API rate limit status..."
+gh api rate_limit --jq '.resources.graphql | "Remaining: \(.remaining)/\(.limit), Resets: \(.reset | strftime("%Y-%m-%d %H:%M:%S UTC"))"' || true
+
 RESULTS='[]'
 
 PAGE=0
-RESPONSE=$(gh api graphql -f query="${QUERY}" -f owner="${OWNER}" -f repo="${REPO}")
-check_api_response "${RESPONSE}"
+echo "Fetching page ${PAGE}..."
+RESPONSE=$(make_api_call -f query="${QUERY}" -f owner="${OWNER}" -f repo="${REPO}") || exit 1
 RESULTS=$(echo "${RESULTS}" | jq --argjson response "${RESPONSE}" '. + $response.data.repository.releases.nodes')
 
 CURSOR=$(echo "${RESPONSE}" | jq -r '.data.repository.releases.pageInfo | select(.hasNextPage == true) | .endCursor')
-while true; do
-  sleep 5
-  echo "Cursor: ${CURSOR}"
+while [ -n "${CURSOR}" ]; do
+  sleep 15
   PAGE=$((PAGE + 1))
-  echo "Fetching page $PAGE"
-  RESPONSE=$(gh api graphql -f query="${QUERY}" -f owner="${OWNER}" -f repo="${REPO}" -f cursor="${CURSOR}")
-  check_api_response "${RESPONSE}"
+  echo "Fetching page ${PAGE} (cursor: ${CURSOR:0:10}...)..."
+  RESPONSE=$(make_api_call -f query="${QUERY}" -f owner="${OWNER}" -f repo="${REPO}" -f cursor="${CURSOR}") || exit 1
   RESULTS=$(echo "${RESULTS}" | jq --argjson response "${RESPONSE}" '. + $response.data.repository.releases.nodes')
   CURSOR=$(echo "${RESPONSE}" | jq -r '.data.repository.releases.pageInfo | select(.hasNextPage == true) | .endCursor')
-  if [ "${CURSOR}" = "" ]; then
-    break
-  fi
 done
 
 echo "created,name,is_prerelease,download_count" > "${OUTPUT_FILE}"

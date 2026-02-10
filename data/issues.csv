@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone,reactions
+14011,2026-02-09t08:31:34z,2026-02-09t09:08:24z,closed,duplicate,none,0
 14008,2026-02-08t18:50:07z,null,open,bug,none,0
 14008,2026-02-08t18:50:07z,null,open,extensions,none,0
 14007,2026-02-08t11:35:56z,null,open,duplicate,none,0
@@ -9488,8 +9489,8 @@ number,created,closed,state,label,milestone,reactions
 2918,2022-10-18t20:30:02z,2022-10-20t18:28:23z,closed,documentation,v1.2,0
 2916,2022-10-18t19:02:40z,2022-10-19t16:34:42z,closed,third-party,none,0
 2916,2022-10-18t19:02:40z,2022-10-19t16:34:42z,closed,tables,none,0
-2908,2022-10-18t14:00:48z,null,open,enhancement,future,4
-2908,2022-10-18t14:00:48z,null,open,books,future,4
+2908,2022-10-18t14:00:48z,null,open,enhancement,future,5
+2908,2022-10-18t14:00:48z,null,open,books,future,5
 2904,2022-10-18t09:20:07z,2022-10-20t10:25:53z,closed,bug,v1.3,0
 2904,2022-10-18t09:20:07z,2022-10-20t10:25:53z,closed,needs-repro,v1.3,0
 2904,2022-10-18t09:20:07z,2022-10-20t10:25:53z,closed,revealjs,v1.3,0
@@ -9741,9 +9742,9 @@ number,created,closed,state,label,milestone,reactions
 2450,2022-09-15t09:19:43z,2022-09-19t20:51:01z,closed,bug,v1.2,0
 2445,2022-09-15t01:18:45z,2022-09-15t10:34:18z,closed,bug,v1.2,0
 2440,2022-09-14t15:22:49z,2022-09-15t16:54:54z,closed,none,v1.2,0
-2439,2022-09-14t12:45:28z,null,open,enhancement,future,7
-2439,2022-09-14t12:45:28z,null,open,crossref,future,7
-2439,2022-09-14t12:45:28z,null,open,math,future,7
+2439,2022-09-14t12:45:28z,null,open,enhancement,future,8
+2439,2022-09-14t12:45:28z,null,open,crossref,future,8
+2439,2022-09-14t12:45:28z,null,open,math,future,8
 2438,2022-09-14t12:11:47z,null,open,bug,future,2
 2438,2022-09-14t12:11:47z,null,open,windows,future,2
 2438,2022-09-14t12:11:47z,null,open,diagrams-mermaid,future,2

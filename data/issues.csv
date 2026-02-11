@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+14017,2026-02-10t20:50:12z,null,open,bug,none,0
+14016,2026-02-10t17:51:34z,null,open,bug,none,0
+14015,2026-02-10t17:13:37z,null,open,bug,none,0
+14015,2026-02-10t17:13:37z,null,open,needs-repro,none,0
 14011,2026-02-09t08:31:34z,2026-02-09t09:08:24z,closed,duplicate,none,0
 14008,2026-02-08t18:50:07z,null,open,bug,none,0
 14008,2026-02-08t18:50:07z,null,open,extensions,none,0
@@ -107,8 +111,8 @@ number,created,closed,state,label,milestone,reactions
 13883,2026-01-13t23:02:14z,2026-01-29t10:11:29z,closed,callouts,none,0
 13883,2026-01-13t23:02:14z,2026-01-29t10:11:29z,closed,themes,none,0
 13881,2026-01-13t13:16:37z,2026-01-13t13:40:54z,closed,duplicate,none,0
-13878,2026-01-12t19:14:15z,null,open,maintenance,v1.9,1
-13878,2026-01-12t19:14:15z,null,open,pandoc,v1.9,1
+13878,2026-01-12t19:14:15z,2026-02-10t11:23:39z,closed,maintenance,v1.9,1
+13878,2026-01-12t19:14:15z,2026-02-10t11:23:39z,closed,pandoc,v1.9,1
 13877,2026-01-12t06:31:35z,2026-01-12t14:10:45z,closed,bug,v1.9,1
 13877,2026-01-12t06:31:35z,2026-01-12t14:10:45z,closed,publishing-quartopub,v1.9,1
 13870,2026-01-10t21:30:43z,2026-01-16t10:07:03z,closed,enhancement,none,0

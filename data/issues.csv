@@ -1,8 +1,13 @@
 number,created,closed,state,label,milestone,reactions
+14023,2026-02-11t22:21:32z,null,open,enhancement,none,0
+14023,2026-02-11t22:21:32z,null,open,email,none,0
+14021,2026-02-11t20:36:47z,null,open,enhancement,none,0
+14021,2026-02-11t20:36:47z,null,open,email,none,0
 14017,2026-02-10t20:50:12z,null,open,bug,none,0
+14017,2026-02-10t20:50:12z,null,open,latex,none,0
+14017,2026-02-10t20:50:12z,null,open,lua,none,0
 14016,2026-02-10t17:51:34z,null,open,bug,none,0
-14015,2026-02-10t17:13:37z,null,open,bug,none,0
-14015,2026-02-10t17:13:37z,null,open,needs-repro,none,0
+14015,2026-02-10t17:13:37z,2026-02-11t09:32:27z,closed,support,none,0
 14011,2026-02-09t08:31:34z,2026-02-09t09:08:24z,closed,duplicate,none,0
 14008,2026-02-08t18:50:07z,null,open,bug,none,0
 14008,2026-02-08t18:50:07z,null,open,extensions,none,0
@@ -1841,8 +1846,8 @@ number,created,closed,state,label,milestone,reactions
 11810,2025-01-07t17:56:45z,2025-01-08t18:25:56z,closed,support,none,0
 11804,2025-01-06t21:45:27z,null,open,third-party,none,1
 11804,2025-01-06t21:45:27z,null,open,engines-jupyter,none,1
-11800,2025-01-06t12:40:03z,null,open,enhancement,v1.9,3
-11800,2025-01-06t12:40:03z,null,open,latex,v1.9,3
+11800,2025-01-06t12:40:03z,null,open,enhancement,v1.9,4
+11800,2025-01-06t12:40:03z,null,open,latex,v1.9,4
 11796,2025-01-05t10:48:01z,2025-01-05t10:56:01z,closed,support,none,0
 11793,2025-01-05t03:06:15z,2025-03-11t17:06:07z,closed,documentation,v1.7,0
 11789,2025-01-04t20:24:25z,null,open,bug,none,1

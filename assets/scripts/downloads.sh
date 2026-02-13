@@ -99,7 +99,8 @@ done
 
 mkdir -p "${OUTPUT_DIR}/json"
 
-last_json_file=$(find "${OUTPUT_DIR}/json" -name "*.json" -type f | sort -r | head -n 1)
+sorted_json_files=$(find "${OUTPUT_DIR}/json" -name "*.json" -type f | sort -r)
+last_json_file=$(head -n 1 <<< "${sorted_json_files}")
 last_date=$(basename "${last_json_file}" .json)
 next_date=$(date -d "${last_date} +1 day" "+%Y-%m-%d")
 current_date=$(date "+%Y-%m-%d" -d "-1 day")

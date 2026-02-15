@@ -19,7 +19,7 @@ number,created,closed,state,label,milestone,reactions
 14017,2026-02-10t20:50:12z,2026-02-12t14:24:16z,closed,lua,v1.9,0
 14016,2026-02-10t17:51:34z,2026-02-12t12:30:14z,closed,duplicate,none,0
 14015,2026-02-10t17:13:37z,2026-02-11t09:32:27z,closed,support,none,0
-14011,2026-02-09t08:31:34z,2026-02-09t09:08:24z,closed,duplicate,none,0
+14011,2026-02-09t08:31:34z,2026-02-09t09:08:24z,closed,duplicate,none,1
 14008,2026-02-08t18:50:07z,null,open,bug,future,0
 14008,2026-02-08t18:50:07z,null,open,extensions,future,0
 14007,2026-02-08t11:35:56z,null,open,duplicate,v1.10,0

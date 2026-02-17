@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+14042,2026-02-16t16:40:18z,2026-02-16t16:48:12z,closed,bug,none,0
+14042,2026-02-16t16:40:18z,2026-02-16t16:48:12z,closed,crossref,none,0
+14042,2026-02-16t16:40:18z,2026-02-16t16:48:12z,closed,vscode,none,0
+14042,2026-02-16t16:40:18z,2026-02-16t16:48:12z,closed,math,none,0
 14039,2026-02-15t12:51:44z,2026-02-15t13:08:48z,closed,bug,none,0
 14039,2026-02-15t12:51:44z,2026-02-15t13:08:48z,closed,invalid,none,0
 14035,2026-02-13t11:20:04z,2026-02-13t14:38:44z,closed,bug,v1.9,0
@@ -7,9 +11,7 @@ number,created,closed,state,label,milestone,reactions
 14032,2026-02-12t21:42:23z,2026-02-13t10:41:16z,closed,yaml-validation,v1.9,0
 14031,2026-02-12t21:31:13z,2026-02-13t14:44:06z,closed,bug,v1.9,0
 14031,2026-02-12t21:31:13z,2026-02-13t14:44:06z,closed,typst,v1.9,0
-14028,2026-02-12t14:20:08z,null,open,bug,v1.10,0
-14028,2026-02-12t14:20:08z,null,open,project-scripts,v1.10,0
-14028,2026-02-12t14:20:08z,null,open,preview,v1.10,0
+14028,2026-02-12t14:20:08z,2026-02-16t10:15:00z,closed,duplicate,future,0
 14029,2026-02-12t13:13:10z,null,open,bug,future,0
 14029,2026-02-12t13:13:10z,null,open,diagrams-mermaid,future,0
 14027,2026-02-12t12:55:49z,null,open,enhancement,v1.9,0

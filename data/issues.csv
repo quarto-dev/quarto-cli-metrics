@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone,reactions
+14082,2026-02-21t15:39:42z,2026-02-21t17:20:09z,closed,duplicate,none,0
 14081,2026-02-20t21:52:54z,null,open,bug,none,0
 14081,2026-02-20t21:52:54z,null,open,typst,none,0
 14076,2026-02-20t17:02:21z,null,open,documentation,v1.9,0
@@ -10637,8 +10638,8 @@ number,created,closed,state,label,milestone,reactions
 1237,2022-06-28t19:34:00z,2023-12-01t23:55:41z,closed,bug,v1.4,1
 1236,2022-06-28t17:37:46z,2025-03-31t11:31:00z,closed,enhancement,v1.7,0
 1235,2022-06-28t11:36:30z,2023-03-07t17:15:30z,closed,bug,v1.3,0
-1231,2022-06-27t17:15:38z,null,open,enhancement,future,1
-1231,2022-06-27t17:15:38z,null,open,revealjs,future,1
+1231,2022-06-27t17:15:38z,null,open,enhancement,future,2
+1231,2022-06-27t17:15:38z,null,open,revealjs,future,2
 1230,2022-06-27t16:20:13z,2023-11-30t16:26:17z,closed,bug,v1.4,0
 1229,2022-06-27t13:29:08z,2023-09-15t18:58:48z,closed,wontfix,future,0
 1229,2022-06-27t13:29:08z,2023-09-15t18:58:48z,closed,crossref,future,0

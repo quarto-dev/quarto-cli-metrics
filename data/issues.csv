@@ -1,4 +1,9 @@
 number,created,closed,state,label,milestone,reactions
+14086,2026-02-22t22:14:31z,2026-02-22t22:17:13z,closed,support,none,0
+14084,2026-02-22t14:02:26z,null,open,bug,none,0
+14084,2026-02-22t14:02:26z,null,open,triaged-to,none,0
+14084,2026-02-22t14:02:26z,null,open,themes,none,0
+14084,2026-02-22t14:02:26z,null,open,brand,none,0
 14082,2026-02-21t15:39:42z,2026-02-21t17:20:09z,closed,duplicate,none,0
 14081,2026-02-20t21:52:54z,null,open,bug,none,0
 14081,2026-02-20t21:52:54z,null,open,typst,none,0

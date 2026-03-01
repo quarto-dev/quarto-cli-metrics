@@ -1,9 +1,12 @@
 number,created,closed,state,label,milestone,reactions
-14132,2026-02-27t22:43:46z,null,open,none,none,0
+14132,2026-02-27t22:43:46z,null,open,bug,none,0
+14132,2026-02-27t22:43:46z,null,open,crossref,none,0
+14132,2026-02-27t22:43:46z,null,open,books,none,0
 14129,2026-02-27t18:41:31z,2026-02-27t18:43:20z,closed,duplicate,none,0
 14126,2026-02-27t18:04:25z,null,open,bug,none,2
 14126,2026-02-27t18:04:25z,null,open,upstream,none,2
 14126,2026-02-27t18:04:25z,null,open,typst,none,2
+14126,2026-02-27t18:04:25z,null,open,code-blocks,none,2
 14122,2026-02-26t20:17:18z,null,open,bug,future,0
 14122,2026-02-26t20:17:18z,null,open,yaml-validation,future,0
 14114,2026-02-25t09:06:44z,2026-02-25t14:05:45z,closed,support,none,0
@@ -137,6 +140,7 @@ number,created,closed,state,label,milestone,reactions
 13981,2026-01-30t23:14:37z,2026-02-13t14:55:39z,closed,publishing-quartopub,none,0
 13977,2026-01-30t09:42:44z,null,open,bug,future,0
 13977,2026-01-30t09:42:44z,null,open,needs-repro,future,0
+13977,2026-01-30t09:42:44z,null,open,stale,future,0
 13975,2026-01-29t18:20:44z,null,open,bug,v1.10,0
 13975,2026-01-29t18:20:44z,null,open,callouts,v1.10,0
 13975,2026-01-29t18:20:44z,null,open,typst,v1.10,0
@@ -3074,6 +3078,7 @@ number,created,closed,state,label,milestone,reactions
 10454,2024-08-02t21:59:15z,null,open,bug,future,0
 10454,2024-08-02t21:59:15z,null,open,needs-repro,future,0
 10454,2024-08-02t21:59:15z,null,open,revealjs,future,0
+10454,2024-08-02t21:59:15z,null,open,stale,future,0
 10454,2024-08-02t21:59:15z,null,open,preview,future,0
 10453,2024-08-02t18:46:52z,null,open,enhancement,future,0
 10453,2024-08-02t18:46:52z,null,open,latex,future,0

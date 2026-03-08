@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone,reactions
+14175,2026-03-07t23:37:50z,null,open,none,none,0
 14171,2026-03-06t21:58:51z,null,open,bug,v1.10,1
 14171,2026-03-06t21:58:51z,null,open,accessibility,v1.10,1
 14168,2026-03-06t12:38:23z,null,open,bug,future,0
@@ -177,8 +178,8 @@ number,created,closed,state,label,milestone,reactions
 13983,2026-02-02t16:15:28z,null,open,builds,v1.10,1
 13983,2026-02-02t16:15:28z,null,open,typst,v1.10,1
 13982,2026-02-01t21:36:16z,2026-02-06t15:03:14z,closed,documentation,none,0
-13981,2026-01-30t23:14:37z,2026-02-13t14:55:39z,closed,bug,none,0
-13981,2026-01-30t23:14:37z,2026-02-13t14:55:39z,closed,publishing-quartopub,none,0
+13981,2026-01-30t23:14:37z,2026-02-13t14:55:39z,closed,bug,none,1
+13981,2026-01-30t23:14:37z,2026-02-13t14:55:39z,closed,publishing-quartopub,none,1
 13977,2026-01-30t09:42:44z,2026-03-02t19:19:48z,closed,bug,future,0
 13977,2026-01-30t09:42:44z,2026-03-02t19:19:48z,closed,needs-repro,future,0
 13977,2026-01-30t09:42:44z,2026-03-02t19:19:48z,closed,stale,future,0
@@ -11306,9 +11307,9 @@ number,created,closed,state,label,milestone,reactions
 479,2022-03-29t00:57:06z,2022-03-29t23:45:35z,closed,none,none,0
 477,2022-03-28t17:58:00z,2022-07-18t14:15:33z,closed,none,1.0 formats,0
 476,2022-03-28t15:12:40z,2022-03-31t00:52:28z,closed,none,none,0
-474,2022-03-28t11:03:56z,null,open,enhancement,future,10
-474,2022-03-28t11:03:56z,null,open,websites,future,10
-474,2022-03-28t11:03:56z,null,open,books,future,10
+474,2022-03-28t11:03:56z,null,open,enhancement,future,11
+474,2022-03-28t11:03:56z,null,open,websites,future,11
+474,2022-03-28t11:03:56z,null,open,books,future,11
 473,2022-03-28t10:56:41z,2022-03-28t15:24:25z,closed,none,none,0
 472,2022-03-28t02:22:37z,null,open,enhancement,future,3
 472,2022-03-28t02:22:37z,null,open,websites,future,3

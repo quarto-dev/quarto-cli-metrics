@@ -1,5 +1,12 @@
 number,created,closed,state,label,milestone,reactions
-14185,2026-03-09t22:29:43z,null,open,maintenance,none,0
+14191,2026-03-10t16:53:37z,null,open,bug,none,0
+14191,2026-03-10t16:53:37z,null,open,hugo,none,0
+14191,2026-03-10t16:53:37z,null,open,markdown,none,0
+14187,2026-03-10t01:21:08z,null,open,bug,v1.10,0
+14187,2026-03-10t01:21:08z,null,open,accessibility,v1.10,0
+14187,2026-03-10t01:21:08z,null,open,typst,v1.10,0
+14185,2026-03-09t22:29:43z,null,open,early-in-release,v1.10,1
+14185,2026-03-09t22:29:43z,null,open,maintenance,v1.10,1
 14184,2026-03-09t20:39:16z,null,open,bug,none,0
 14184,2026-03-09t20:39:16z,null,open,needs-repro,none,0
 14184,2026-03-09t20:39:16z,null,open,revealjs,none,0

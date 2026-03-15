@@ -9109,7 +9109,7 @@ number,created,closed,state,label,milestone,reactions
 4004,2023-01-18t15:09:58z,null,open,crossref,future,3
 4004,2023-01-18t15:09:58z,null,open,tables,future,3
 4004,2023-01-18t15:09:58z,null,open,docx,future,3
-4003,2023-01-18t13:14:22z,null,open,enhancement,future,2
+4003,2023-01-18t13:14:22z,null,open,enhancement,future,3
 3998,2023-01-17t22:51:36z,2023-02-20t19:13:58z,closed,bug,v1.3,0
 3997,2023-01-17t21:14:21z,2024-08-29t15:01:23z,closed,bug,v1.6,0
 3997,2023-01-17t21:14:21z,2024-08-29t15:01:23z,closed,upstream,v1.6,0

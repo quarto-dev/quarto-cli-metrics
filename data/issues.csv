@@ -1,4 +1,7 @@
 number,created,closed,state,label,milestone,reactions
+14218,2026-03-16t15:01:25z,null,open,maintenance,v1.10,0
+14217,2026-03-16t14:00:48z,null,open,bug,hot-fix,0
+14217,2026-03-16t14:00:48z,null,open,typst,hot-fix,0
 14213,2026-03-15t11:18:30z,2026-03-15t14:17:37z,closed,support,none,0
 14211,2026-03-13t18:50:51z,null,open,bug,none,0
 14211,2026-03-13t18:50:51z,null,open,themes,none,0

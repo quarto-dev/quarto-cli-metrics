@@ -1,4 +1,13 @@
 number,created,closed,state,label,milestone,reactions
+14224,2026-03-17t21:49:03z,null,open,enhancement,v1.10,0
+14224,2026-03-17t21:49:03z,null,open,preview,v1.10,0
+14222,2026-03-17t13:22:14z,null,open,bug,v1.10,0
+14222,2026-03-17t13:22:14z,null,open,dashboards,v1.10,0
+14221,2026-03-17t11:13:44z,null,open,bug,future,1
+14221,2026-03-17t11:13:44z,null,open,upstream,future,1
+14220,2026-03-17t09:55:27z,null,open,bug,v1.10,0
+14220,2026-03-17t09:55:27z,null,open,third-party,v1.10,0
+14220,2026-03-17t09:55:27z,null,open,tables,v1.10,0
 14218,2026-03-16t15:01:25z,null,open,maintenance,v1.10,0
 14217,2026-03-16t14:00:48z,null,open,bug,hot-fix,0
 14217,2026-03-16t14:00:48z,null,open,typst,hot-fix,0
@@ -372,8 +381,8 @@ number,created,closed,state,label,milestone,reactions
 13819,2025-12-22t09:19:23z,2025-12-22t20:25:20z,closed,bug,v1.9,0
 13819,2025-12-22t09:19:23z,2025-12-22t20:25:20z,closed,triaged-to,v1.9,0
 13819,2025-12-22t09:19:23z,2025-12-22t20:25:20z,closed,engine-extensions,v1.9,0
-13815,2025-12-18t20:55:50z,null,open,enhancement,v1.10,1
-13815,2025-12-18t20:55:50z,null,open,engines-knitr,v1.10,1
+13815,2025-12-18t20:55:50z,null,open,enhancement,v1.10,2
+13815,2025-12-18t20:55:50z,null,open,engines-knitr,v1.10,2
 13806,2025-12-17t03:15:49z,null,open,bug,future,0
 13806,2025-12-17t03:15:49z,null,open,file-systems,future,0
 13806,2025-12-17t03:15:49z,null,open,freeze,future,0
@@ -9276,7 +9285,7 @@ number,created,closed,state,label,milestone,reactions
 3735,2022-12-22t10:21:11z,2022-12-22t13:34:13z,closed,support,none,0
 3734,2022-12-22t08:09:41z,2023-02-28t07:23:51z,closed,bug,v1.3,0
 3734,2022-12-22t08:09:41z,2023-02-28t07:23:51z,closed,needs-repro,v1.3,0
-3730,2022-12-22t01:04:10z,null,open,enhancement,future,1
+3730,2022-12-22t01:04:10z,null,open,enhancement,future,2
 3723,2022-12-21t00:21:05z,2023-02-09t16:12:36z,closed,bug,v1.3,0
 3723,2022-12-21t00:21:05z,2023-02-09t16:12:36z,closed,needs-repro,v1.3,0
 3720,2022-12-20t15:21:14z,2023-02-24t08:22:58z,closed,bug,v1.3,0
@@ -9699,7 +9708,7 @@ number,created,closed,state,label,milestone,reactions
 2904,2022-10-18t09:20:07z,2022-10-20t10:25:53z,closed,needs-repro,v1.3,0
 2904,2022-10-18t09:20:07z,2022-10-20t10:25:53z,closed,revealjs,v1.3,0
 2902,2022-10-18t07:04:33z,2023-01-11t18:27:57z,closed,bug,v1.3,0
-2897,2022-10-17t21:32:38z,null,open,enhancement,future,3
+2897,2022-10-17t21:32:38z,null,open,enhancement,future,4
 2896,2022-10-17t21:26:37z,2022-10-18t04:17:28z,closed,enhancement,none,0
 2893,2022-10-17t20:07:04z,2023-02-21t20:08:20z,closed,bug,v1.3,0
 2891,2022-10-17t17:29:44z,null,open,bug,future,0

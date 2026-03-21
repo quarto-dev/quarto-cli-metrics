@@ -1,8 +1,10 @@
 number,created,closed,state,label,milestone,reactions
-14240,2026-03-19t23:45:40z,null,open,none,none,0
-14238,2026-03-19t19:55:06z,null,open,bug,none,0
-14238,2026-03-19t19:55:06z,null,open,listings,none,0
-14238,2026-03-19t19:55:06z,null,open,shortcodes,none,0
+14244,2026-03-20t08:34:46z,2026-03-20t09:04:16z,closed,support,none,0
+14243,2026-03-20t06:21:37z,2026-03-20t08:58:17z,closed,duplicate,none,0
+14240,2026-03-19t23:45:40z,null,open,maintenance,v1.10,2
+14238,2026-03-19t19:55:06z,null,open,bug,v1.10,0
+14238,2026-03-19t19:55:06z,null,open,listings,v1.10,0
+14238,2026-03-19t19:55:06z,null,open,shortcodes,v1.10,0
 14237,2026-03-19t19:34:45z,2026-03-19t23:04:55z,closed,bug,none,0
 14237,2026-03-19t19:34:45z,2026-03-19t23:04:55z,closed,llms-txt,none,0
 14232,2026-03-19t10:03:07z,null,open,enhancement,v1.10,0

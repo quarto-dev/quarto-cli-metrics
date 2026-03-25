@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+14261,2026-03-24t09:34:41z,2026-03-25t00:36:30z,closed,bug,v1.10,0
+14261,2026-03-24t09:34:41z,2026-03-25t00:36:30z,closed,typst,v1.10,0
+14261,2026-03-24t09:34:41z,2026-03-25t00:36:30z,closed,code-blocks,v1.10,0
+14259,2026-03-24t08:29:47z,2026-03-24t08:44:48z,closed,support,none,0
 14255,2026-03-23t14:07:42z,null,open,bug,v1.10,0
 14255,2026-03-23t14:07:42z,null,open,shortcodes,v1.10,0
 14255,2026-03-23t14:07:42z,null,open,math,v1.10,0
@@ -5830,8 +5834,8 @@ number,created,closed,state,label,milestone,reactions
 7818,2023-12-06t20:18:59z,2023-12-07t19:54:41z,closed,bug,v1.4,0
 7818,2023-12-06t20:18:59z,2023-12-07t19:54:41z,closed,crossref,v1.4,0
 7818,2023-12-06t20:18:59z,2023-12-07t19:54:41z,closed,figures,v1.4,0
-7817,2023-12-06t19:50:38z,null,open,enhancement,v1.10,3
-7817,2023-12-06t19:50:38z,null,open,engines-julia,v1.10,3
+7817,2023-12-06t19:50:38z,null,open,enhancement,v1.10,4
+7817,2023-12-06t19:50:38z,null,open,engines-julia,v1.10,4
 7815,2023-12-06t19:11:19z,2023-12-06t19:24:19z,closed,invalid,none,0
 7815,2023-12-06t19:11:19z,2023-12-06t19:24:19z,closed,support,none,0
 7809,2023-12-06t05:17:51z,null,open,enhancement,future,0

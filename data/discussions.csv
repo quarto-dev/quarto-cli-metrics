@@ -1,4 +1,6 @@
 number,createdAt,closed,isAnswered,answerChosenAt,category,repliedAt
+14271,2026-03-26T01:14:01Z,false,null,null,Show and Tell,null
+14269,2026-03-25T16:43:10Z,false,false,null,Q&A,2026-03-25T17:03:14Z
 14264,2026-03-24T22:20:33Z,false,false,null,Q&A,null
 14263,2026-03-24T22:17:49Z,false,null,null,Blog,null
 14230,2026-03-18T16:38:59Z,false,null,null,Feature Requests,2026-03-18T18:01:08Z

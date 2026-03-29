@@ -22,7 +22,7 @@ number,created,closed,state,label,milestone,reactions
 14254,2026-03-23t12:57:22z,null,open,bug,v1.10,0
 14254,2026-03-23t12:57:22z,null,open,file-systems,v1.10,0
 14254,2026-03-23t12:57:22z,null,open,files,v1.10,0
-14250,2026-03-22t14:54:01z,null,open,bug,v1.10,0
+14250,2026-03-22t14:54:01z,2026-03-28t11:01:06z,closed,bug,v1.10,0
 14249,2026-03-21t22:47:27z,null,open,bug,none,0
 14249,2026-03-21t22:47:27z,null,open,accessibility,none,0
 14249,2026-03-21t22:47:27z,null,open,revealjs,none,0

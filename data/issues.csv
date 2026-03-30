@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone,reactions
+14281,2026-03-29t23:18:43z,null,open,bug,none,0
 14278,2026-03-27t16:08:59z,null,open,bug,v1.10,0
 14278,2026-03-27t16:08:59z,null,open,typst,v1.10,0
 14276,2026-03-27t10:01:02z,null,open,enhancement,none,0
@@ -2265,9 +2266,9 @@ number,created,closed,state,label,milestone,reactions
 11609,2024-12-03t22:42:13z,2024-12-05t17:57:15z,closed,support,none,0
 11604,2024-12-02t16:39:46z,2024-12-03t19:12:43z,closed,documentation,hot-fix,0
 11604,2024-12-02t16:39:46z,2024-12-03t19:12:43z,closed,brand,hot-fix,0
-11597,2024-12-02t16:12:57z,null,open,bug,future,0
-11597,2024-12-02t16:12:57z,null,open,publishing,future,0
-11597,2024-12-02t16:12:57z,null,open,files,future,0
+11597,2024-12-02t16:12:57z,null,open,bug,future,1
+11597,2024-12-02t16:12:57z,null,open,publishing,future,1
+11597,2024-12-02t16:12:57z,null,open,files,future,1
 11596,2024-12-02t15:10:16z,2024-12-10t18:40:47z,closed,bug,none,0
 11596,2024-12-02t15:10:16z,2024-12-10t18:40:47z,closed,needs-discussion,none,0
 11596,2024-12-02t15:10:16z,2024-12-10t18:40:47z,closed,regression,none,0
@@ -10285,7 +10286,7 @@ number,created,closed,state,label,milestone,reactions
 2024,2022-08-21t13:04:30z,null,open,latex,future,1
 2023,2022-08-21t12:10:32z,null,open,bug,future,0
 2023,2022-08-21t12:10:32z,null,open,accessibility,future,0
-2022,2022-08-20t23:13:26z,null,open,enhancement,future,24
+2022,2022-08-20t23:13:26z,null,open,enhancement,future,25
 2020,2022-08-20t22:28:04z,2022-08-21t01:26:18z,closed,none,none,0
 2019,2022-08-20t19:18:01z,2022-08-22t14:10:51z,closed,duplicate,none,0
 2017,2022-08-20t16:48:21z,2022-09-23t15:56:46z,closed,bug,v1.2,0

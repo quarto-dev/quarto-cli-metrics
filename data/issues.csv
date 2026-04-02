@@ -1,6 +1,13 @@
 number,created,closed,state,label,milestone,reactions
-14291,2026-03-31t16:16:06z,null,open,bug,none,0
-14291,2026-03-31t16:16:06z,null,open,needs-repro,none,0
+14298,2026-04-02t00:23:44z,null,open,none,none,0
+14296,2026-04-01t14:48:15z,null,open,conda,none,1
+14293,2026-04-01t07:34:17z,null,open,bug,none,0
+14293,2026-04-01t07:34:17z,null,open,revealjs,none,0
+14293,2026-04-01t07:34:17z,null,open,files,none,0
+14291,2026-03-31t16:16:06z,null,open,bug,v1.10,0
+14291,2026-03-31t16:16:06z,null,open,upstream,v1.10,0
+14291,2026-03-31t16:16:06z,null,open,windows,v1.10,0
+14291,2026-03-31t16:16:06z,null,open,deno,v1.10,0
 14290,2026-03-31t12:46:07z,null,open,bug,none,1
 14290,2026-03-31t12:46:07z,null,open,crossref,none,1
 14290,2026-03-31t12:46:07z,null,open,typst,none,1
@@ -90,7 +97,7 @@ number,created,closed,state,label,milestone,reactions
 14202,2026-03-12t18:12:44z,2026-03-13t14:02:49z,closed,windows,v1.10,0
 14202,2026-03-12t18:12:44z,2026-03-13t14:02:49z,closed,typst,v1.10,0
 14202,2026-03-12t18:12:44z,2026-03-13t14:02:49z,closed,lua,v1.10,0
-14201,2026-03-12t17:44:28z,null,open,maintenance,none,1
+14201,2026-03-12t17:44:28z,2026-04-01t16:16:38z,closed,maintenance,none,1
 14198,2026-03-12t14:47:11z,2026-03-12t17:04:25z,closed,enhancement,v1.9,0
 14195,2026-03-11t09:41:54z,2026-03-21t08:34:31z,closed,enhancement,future,1
 14195,2026-03-11t09:41:54z,2026-03-21t08:34:31z,closed,upstream,future,1
@@ -136,8 +143,8 @@ number,created,closed,state,label,milestone,reactions
 14158,2026-03-05t17:01:52z,null,open,enhancement,future,1
 14158,2026-03-05t17:01:52z,null,open,ojs-engine,future,1
 14158,2026-03-05t17:01:52z,null,open,dashboards,future,1
-14157,2026-03-05t16:45:38z,null,open,bug,v1.10,0
-14157,2026-03-05t16:45:38z,null,open,typst,v1.10,0
+14157,2026-03-05t16:45:38z,2026-04-01t20:08:41z,closed,bug,v1.10,0
+14157,2026-03-05t16:45:38z,2026-04-01t20:08:41z,closed,typst,v1.10,0
 14156,2026-03-05t14:03:38z,2026-03-06t00:01:01z,closed,bug,v1.9,0
 14156,2026-03-05t14:03:38z,2026-03-06t00:01:01z,closed,performance,v1.9,0
 14154,2026-03-04t20:18:26z,null,open,bug,future,0

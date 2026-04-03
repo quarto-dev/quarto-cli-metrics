@@ -1,6 +1,13 @@
 number,created,closed,state,label,milestone,reactions
-14298,2026-04-02t00:23:44z,null,open,none,none,0
-14296,2026-04-01t14:48:15z,null,open,conda,none,1
+14304,2026-04-02t14:52:55z,null,open,bug,hot-fix,0
+14304,2026-04-02t14:52:55z,null,open,latex,hot-fix,0
+14299,2026-04-02t09:33:07z,null,open,bug,none,0
+14299,2026-04-02t09:33:07z,null,open,themes,none,0
+14298,2026-04-02t00:23:44z,null,open,bug,hot-fix,0
+14298,2026-04-02t00:23:44z,null,open,preview,hot-fix,0
+14296,2026-04-01t14:48:15z,2026-04-02t08:19:06z,closed,upstream,v1.9,1
+14296,2026-04-01t14:48:15z,2026-04-02t08:19:06z,closed,latex,v1.9,1
+14296,2026-04-01t14:48:15z,2026-04-02t08:19:06z,closed,conda,v1.9,1
 14293,2026-04-01t07:34:17z,null,open,bug,none,0
 14293,2026-04-01t07:34:17z,null,open,revealjs,none,0
 14293,2026-04-01t07:34:17z,null,open,files,none,0
@@ -117,6 +124,7 @@ number,created,closed,state,label,milestone,reactions
 14184,2026-03-09t20:39:16z,null,open,bug,none,0
 14184,2026-03-09t20:39:16z,null,open,needs-repro,none,0
 14184,2026-03-09t20:39:16z,null,open,revealjs,none,0
+14184,2026-03-09t20:39:16z,null,open,stale,none,0
 14184,2026-03-09t20:39:16z,null,open,preview,none,0
 14182,2026-03-09t19:44:05z,null,open,bug,none,0
 14182,2026-03-09t19:44:05z,null,open,code-blocks,none,0
@@ -177,6 +185,7 @@ number,created,closed,state,label,milestone,reactions
 14114,2026-02-25t09:06:44z,2026-02-25t14:05:45z,closed,support,none,0
 14113,2026-02-25t04:22:57z,null,open,bug,v1.10,0
 14113,2026-02-25t04:22:57z,null,open,needs-repro,v1.10,0
+14113,2026-02-25t04:22:57z,null,open,stale,v1.10,0
 14111,2026-02-24t22:23:14z,null,open,accessibility,future,0
 14111,2026-02-24t22:23:14z,null,open,typst,future,0
 14111,2026-02-24t22:23:14z,null,open,math,future,0

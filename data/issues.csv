@@ -1,4 +1,11 @@
 number,created,closed,state,label,milestone,reactions
+14315,2026-04-04t17:31:49z,null,open,bug,none,0
+14315,2026-04-04t17:31:49z,null,open,accessibility,none,0
+14315,2026-04-04t17:31:49z,null,open,figures,none,0
+14314,2026-04-04t17:05:30z,2026-04-04t17:26:26z,closed,duplicate,none,0
+14313,2026-04-04t16:50:53z,2026-04-04t17:23:56z,closed,duplicate,none,0
+14311,2026-04-04t01:54:51z,2026-04-04t10:32:33z,closed,bug,none,0
+14311,2026-04-04t01:54:51z,2026-04-04t10:32:33z,closed,needs-repro,none,0
 14310,2026-04-03t22:45:44z,null,open,maintenance,v1.10,0
 14310,2026-04-03t22:45:44z,null,open,builds,v1.10,0
 14306,2026-04-03t05:39:01z,null,open,enhancement,none,0
@@ -19,9 +26,9 @@ number,created,closed,state,label,milestone,reactions
 14291,2026-03-31t16:16:06z,null,open,upstream,v1.10,0
 14291,2026-03-31t16:16:06z,null,open,windows,v1.10,0
 14291,2026-03-31t16:16:06z,null,open,deno,v1.10,0
-14290,2026-03-31t12:46:07z,null,open,bug,none,1
-14290,2026-03-31t12:46:07z,null,open,crossref,none,1
-14290,2026-03-31t12:46:07z,null,open,typst,none,1
+14290,2026-03-31t12:46:07z,null,open,bug,v1.10,1
+14290,2026-03-31t12:46:07z,null,open,crossref,v1.10,1
+14290,2026-03-31t12:46:07z,null,open,typst,v1.10,1
 14289,2026-03-31t10:19:04z,null,open,bug,future,0
 14289,2026-03-31t10:19:04z,null,open,lint,future,0
 14285,2026-03-30t16:42:37z,null,open,bug,none,1

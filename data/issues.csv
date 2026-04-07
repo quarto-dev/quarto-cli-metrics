@@ -1,4 +1,16 @@
 number,created,closed,state,label,milestone,reactions
+14324,2026-04-06t20:43:39z,null,open,enhancement,none,0
+14324,2026-04-06t20:43:39z,null,open,windows,none,0
+14324,2026-04-06t20:43:39z,null,open,installers,none,0
+14322,2026-04-06t17:10:21z,null,open,bug,none,0
+14322,2026-04-06t17:10:21z,null,open,upstream,none,0
+14322,2026-04-06t17:10:21z,null,open,typst,none,0
+14322,2026-04-06t17:10:21z,null,open,pandoc,none,0
+14321,2026-04-06t13:16:28z,null,open,bug,none,0
+14321,2026-04-06t13:16:28z,null,open,upstream,none,0
+14321,2026-04-06t13:16:28z,null,open,typst,none,0
+14321,2026-04-06t13:16:28z,null,open,pandoc,none,0
+14321,2026-04-06t13:16:28z,null,open,math,none,0
 14317,2026-04-05t05:03:40z,2026-04-05t17:18:29z,closed,bug,none,0
 14315,2026-04-04t17:31:49z,null,open,bug,none,0
 14315,2026-04-04t17:31:49z,null,open,accessibility,none,0
@@ -11206,8 +11218,8 @@ number,created,closed,state,label,milestone,reactions
 851,2022-05-12t07:47:10z,2022-05-18t16:35:07z,closed,none,none,0
 850,2022-05-12t07:13:07z,2022-06-01t08:59:05z,closed,none,none,0
 848,2022-05-11t21:58:11z,null,open,enhancement,future,1
-844,2022-05-11t16:38:46z,null,open,enhancement,future,24
-844,2022-05-11t16:38:46z,null,open,callouts,future,24
+844,2022-05-11t16:38:46z,null,open,enhancement,future,25
+844,2022-05-11t16:38:46z,null,open,callouts,future,25
 842,2022-05-11t10:31:03z,2022-05-18t09:44:20z,closed,none,none,0
 841,2022-05-10t20:57:33z,2022-05-12t15:36:57z,closed,none,none,0
 840,2022-05-10t14:03:07z,2022-05-11t20:21:27z,closed,none,none,0

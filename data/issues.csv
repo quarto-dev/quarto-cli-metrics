@@ -1,7 +1,7 @@
 number,created,closed,state,label,milestone,reactions
-14348,2026-04-10t17:31:19z,null,open,accessibility,none,1
-14348,2026-04-10t17:31:19z,null,open,epic,none,1
-14348,2026-04-10t17:31:19z,null,open,figures,none,1
+14348,2026-04-10t17:31:19z,null,open,accessibility,none,2
+14348,2026-04-10t17:31:19z,null,open,epic,none,2
+14348,2026-04-10t17:31:19z,null,open,figures,none,2
 14347,2026-04-10t16:23:22z,null,open,bug,v1.10,0
 14347,2026-04-10t16:23:22z,null,open,extensions,v1.10,0
 14346,2026-04-10t14:46:55z,2026-04-10t14:52:15z,closed,bug,none,0
@@ -6941,10 +6941,10 @@ number,created,closed,state,label,milestone,reactions
 6746,2023-09-06t21:30:27z,2023-09-07t19:03:46z,closed,bug,v1.4,0
 6745,2023-09-06t21:07:55z,2023-09-07t16:51:10z,closed,bug,v1.4,0
 6745,2023-09-06t21:07:55z,2023-09-07t16:51:10z,closed,listings,v1.4,0
-6741,2023-09-06t14:35:46z,null,open,enhancement,future,17
-6741,2023-09-06t14:35:46z,null,open,html,future,17
-6741,2023-09-06t14:35:46z,null,open,themes,future,17
-6741,2023-09-06t14:35:46z,null,open,dark-mode,future,17
+6741,2023-09-06t14:35:46z,null,open,enhancement,future,16
+6741,2023-09-06t14:35:46z,null,open,html,future,16
+6741,2023-09-06t14:35:46z,null,open,themes,future,16
+6741,2023-09-06t14:35:46z,null,open,dark-mode,future,16
 6739,2023-09-06t13:16:40z,2025-08-21t01:15:07z,closed,bug,future,0
 6739,2023-09-06t13:16:40z,2025-08-21t01:15:07z,closed,upstream,future,0
 6739,2023-09-06t13:16:40z,2025-08-21t01:15:07z,closed,footnotes,future,0

@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+14361,2026-04-14t15:09:09z,2026-04-14t15:42:26z,closed,support,none,0
+14359,2026-04-14t14:46:33z,null,open,bug,none,0
+14359,2026-04-14t14:46:33z,null,open,preview,none,0
+14358,2026-04-14t14:33:47z,null,open,bug,none,0
 14353,2026-04-13t14:52:50z,null,open,bug,none,0
 14353,2026-04-13t14:52:50z,null,open,regression,none,0
 14348,2026-04-10t17:31:19z,null,open,accessibility,none,2
@@ -409,8 +413,8 @@ number,created,closed,state,label,milestone,reactions
 13945,2026-01-23t22:54:46z,2026-01-26t22:43:10z,closed,needs-repro,v1.9,0
 13944,2026-01-23t22:41:14z,null,open,bug,future,0
 13944,2026-01-23t22:41:14z,null,open,engines-jupyter,future,0
-13943,2026-01-23t21:09:51z,null,open,enhancement,v1.10,1
-13943,2026-01-23t21:09:51z,null,open,revealjs,v1.10,1
+13943,2026-01-23t21:09:51z,null,open,enhancement,v1.10,2
+13943,2026-01-23t21:09:51z,null,open,revealjs,v1.10,2
 13942,2026-01-23t20:48:36z,2026-02-17t21:19:01z,closed,bug,v1.9,0
 13942,2026-01-23t20:48:36z,2026-02-17t21:19:01z,closed,accessibility,v1.9,0
 13938,2026-01-23t09:18:57z,2026-02-13t15:04:04z,closed,support,none,0

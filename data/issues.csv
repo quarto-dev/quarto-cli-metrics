@@ -1,7 +1,12 @@
 number,created,closed,state,label,milestone,reactions
-14405,2026-04-21t20:26:37z,null,open,bug,none,0
-14405,2026-04-21t20:26:37z,null,open,triaged-to,none,0
-14405,2026-04-21t20:26:37z,null,open,engines-knitr,none,0
+14411,2026-04-22t17:09:54z,null,open,bug,none,0
+14411,2026-04-22t17:09:54z,null,open,themes,none,0
+14407,2026-04-22t09:14:27z,2026-04-22t12:10:38z,closed,support,none,0
+14406,2026-04-22t08:56:12z,null,open,bug,none,0
+14406,2026-04-22t08:56:12z,null,open,bibliography,none,0
+14406,2026-04-22t08:56:12z,null,open,preview,none,0
+14405,2026-04-21t20:26:37z,2026-04-22t11:36:17z,closed,bug,v1.10,0
+14405,2026-04-21t20:26:37z,2026-04-22t11:36:17z,closed,engines-knitr,v1.10,0
 14402,2026-04-21t16:15:02z,null,open,documentation,none,0
 14400,2026-04-21t06:24:23z,2026-04-21t13:01:40z,closed,invalid,none,0
 14399,2026-04-21t05:50:58z,null,open,enhancement,future,0
@@ -56,8 +61,8 @@ number,created,closed,state,label,milestone,reactions
 14364,2026-04-15t17:52:11z,null,open,bug,none,0
 14364,2026-04-15t17:52:11z,null,open,projects,none,0
 14361,2026-04-14t15:09:09z,2026-04-14t15:42:26z,closed,support,none,0
-14359,2026-04-14t14:46:33z,null,open,bug,none,0
-14359,2026-04-14t14:46:33z,null,open,preview,none,0
+14359,2026-04-14t14:46:33z,2026-04-22t09:08:20z,closed,bug,none,0
+14359,2026-04-14t14:46:33z,2026-04-22t09:08:20z,closed,preview,none,0
 14358,2026-04-14t14:33:47z,null,open,bug,none,0
 14358,2026-04-14t14:33:47z,null,open,needs-repro,none,0
 14353,2026-04-13t14:52:50z,2026-04-15t13:57:07z,closed,bug,none,0

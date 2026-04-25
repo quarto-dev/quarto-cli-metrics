@@ -1,10 +1,14 @@
 number,created,closed,state,label,milestone,reactions
+14428,2026-04-24t15:09:06z,null,open,documentation,future,0
+14428,2026-04-24t15:09:06z,null,open,installers,future,0
+14426,2026-04-24t11:23:08z,null,open,bug,none,0
+14426,2026-04-24t11:23:08z,null,open,builds,none,0
 14423,2026-04-23t16:46:30z,2026-04-23t18:00:42z,closed,duplicate,none,0
 14422,2026-04-23t16:22:30z,null,open,bug,none,0
 14422,2026-04-23t16:22:30z,null,open,accessibility,none,0
 14422,2026-04-23t16:22:30z,null,open,latex,none,0
-14420,2026-04-23t13:27:47z,null,open,bug,v1.10,0
-14420,2026-04-23t13:27:47z,null,open,builds,v1.10,0
+14420,2026-04-23t13:27:47z,2026-04-24t14:08:27z,closed,bug,v1.10,0
+14420,2026-04-23t13:27:47z,2026-04-24t14:08:27z,closed,builds,v1.10,0
 14419,2026-04-23t12:44:29z,null,open,bug,none,1
 14418,2026-04-23t12:37:50z,null,open,documentation,none,0
 14417,2026-04-23t12:36:42z,null,open,bug,none,0

@@ -1,4 +1,9 @@
 number,created,closed,state,label,milestone,reactions
+14494,2026-05-06t17:49:15z,null,open,documentation,none,0
+14493,2026-05-06t15:23:42z,null,open,bug,none,0
+14493,2026-05-06t15:23:42z,null,open,listings,none,0
+14489,2026-05-06t11:26:10z,2026-05-06t17:42:55z,closed,regression,hot-fix,0
+14489,2026-05-06t11:26:10z,2026-05-06t17:42:55z,closed,preview,hot-fix,0
 14488,2026-05-05t23:56:53z,null,open,bug,none,0
 14486,2026-05-05t21:42:28z,2026-05-05t22:32:53z,closed,support,none,0
 14484,2026-05-05t01:12:36z,null,open,enhancement,none,0
@@ -14,9 +19,9 @@ number,created,closed,state,label,milestone,reactions
 14468,2026-05-01t16:21:26z,2026-05-01t20:55:04z,closed,html,none,0
 14466,2026-05-01t10:02:09z,2026-05-01t20:45:49z,closed,documentation,v1.10,0
 14462,2026-04-30t06:12:36z,2026-04-30t06:53:07z,closed,duplicate,none,0
-14461,2026-04-30t01:16:13z,null,open,bug,none,0
-14461,2026-04-30t01:16:13z,null,open,needs-repro,none,0
-14461,2026-04-30t01:16:13z,null,open,latex,none,0
+14461,2026-04-30t01:16:13z,2026-05-06t13:10:56z,closed,bug,none,0
+14461,2026-04-30t01:16:13z,2026-05-06t13:10:56z,closed,needs-repro,none,0
+14461,2026-04-30t01:16:13z,2026-05-06t13:10:56z,closed,latex,none,0
 14460,2026-04-29t16:43:36z,2026-05-01t19:11:19z,closed,bug,v1.10,0
 14460,2026-04-29t16:43:36z,2026-05-01t19:11:19z,closed,tables,v1.10,0
 14460,2026-04-29t16:43:36z,2026-05-01t19:11:19z,closed,typst,v1.10,0
@@ -554,6 +559,7 @@ number,created,closed,state,label,milestone,reactions
 13929,2026-01-21t19:05:05z,2026-03-01t20:29:50z,closed,article-layout,v1.9,0
 13927,2026-01-21t13:47:55z,null,open,bug,v1.10,0
 13927,2026-01-21t13:47:55z,null,open,needs-repro,v1.10,0
+13927,2026-01-21t13:47:55z,null,open,stale,v1.10,0
 13927,2026-01-21t13:47:55z,null,open,files,v1.10,0
 13925,2026-01-21t09:11:21z,2026-02-17t19:09:39z,closed,bug,v1.9,0
 13925,2026-01-21t09:11:21z,2026-02-17t19:09:39z,closed,pandoc,v1.9,0
@@ -7076,10 +7082,10 @@ number,created,closed,state,label,milestone,reactions
 6746,2023-09-06t21:30:27z,2023-09-07t19:03:46z,closed,bug,v1.4,0
 6745,2023-09-06t21:07:55z,2023-09-07t16:51:10z,closed,bug,v1.4,0
 6745,2023-09-06t21:07:55z,2023-09-07t16:51:10z,closed,listings,v1.4,0
-6741,2023-09-06t14:35:46z,null,open,enhancement,future,18
-6741,2023-09-06t14:35:46z,null,open,html,future,18
-6741,2023-09-06t14:35:46z,null,open,themes,future,18
-6741,2023-09-06t14:35:46z,null,open,dark-mode,future,18
+6741,2023-09-06t14:35:46z,null,open,enhancement,future,19
+6741,2023-09-06t14:35:46z,null,open,html,future,19
+6741,2023-09-06t14:35:46z,null,open,themes,future,19
+6741,2023-09-06t14:35:46z,null,open,dark-mode,future,19
 6739,2023-09-06t13:16:40z,2025-08-21t01:15:07z,closed,bug,future,0
 6739,2023-09-06t13:16:40z,2025-08-21t01:15:07z,closed,upstream,future,0
 6739,2023-09-06t13:16:40z,2025-08-21t01:15:07z,closed,footnotes,future,0

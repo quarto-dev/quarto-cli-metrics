@@ -2052,8 +2052,8 @@ number,created,closed,state,label,milestone,reactions
 12107,2025-02-18t14:32:43z,null,open,third-party,future,0
 12105,2025-02-18t03:06:59z,null,open,bug,future,0
 12105,2025-02-18t03:06:59z,null,open,crossref,future,0
-12104,2025-02-17t17:45:26z,null,open,documentation,future,4
-12104,2025-02-17t17:45:26z,null,open,python-setup,future,4
+12104,2025-02-17t17:45:26z,null,open,documentation,future,5
+12104,2025-02-17t17:45:26z,null,open,python-setup,future,5
 12098,2025-02-16t19:43:19z,2025-02-17t03:21:01z,closed,support,none,0
 12096,2025-02-15t15:57:09z,null,open,enhancement,future,1
 12096,2025-02-15t15:57:09z,null,open,needs-discussion,future,1

@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone,reactions
+14502,2026-05-11t10:27:07z,null,open,enhancement,none,0
 14496,2026-05-07t10:30:45z,null,open,bug,none,0
 14496,2026-05-07t10:30:45z,null,open,latex,none,0
 14494,2026-05-06t17:49:15z,2026-05-07t19:16:07z,closed,documentation,none,0
@@ -7,8 +8,10 @@ number,created,closed,state,label,milestone,reactions
 14489,2026-05-06t11:26:10z,2026-05-06t17:42:55z,closed,regression,hot-fix,0
 14489,2026-05-06t11:26:10z,2026-05-06t17:42:55z,closed,preview,hot-fix,0
 14498,2026-05-06t07:15:09z,null,open,bug,none,0
+14498,2026-05-06t07:15:09z,null,open,projects,none,0
 14498,2026-05-06t07:15:09z,null,open,shortcodes,none,0
 14488,2026-05-05t23:56:53z,null,open,bug,none,0
+14488,2026-05-05t23:56:53z,null,open,needs-repro,none,0
 14488,2026-05-05t23:56:53z,null,open,rstudio,none,0
 14486,2026-05-05t21:42:28z,2026-05-05t22:32:53z,closed,support,none,0
 14484,2026-05-05t01:12:36z,null,open,enhancement,none,0
@@ -6981,7 +6984,7 @@ number,created,closed,state,label,milestone,reactions
 6859,2023-09-16t18:39:42z,null,open,enhancement,future,0
 6859,2023-09-16t18:39:42z,null,open,projects,future,0
 6859,2023-09-16t18:39:42z,null,open,metadata,future,0
-6858,2023-09-16t16:10:18z,null,open,documentation,future,0
+6858,2023-09-16t16:10:18z,2026-05-11t15:19:42z,closed,documentation,v1.10,0
 6857,2023-09-16t15:47:12z,2023-09-16t15:49:09z,closed,support,none,0
 6856,2023-09-16t15:00:08z,null,open,bug,future,1
 6856,2023-09-16t15:00:08z,null,open,revealjs,future,1
@@ -11550,8 +11553,8 @@ number,created,closed,state,label,milestone,reactions
 602,2022-04-09t23:08:55z,2022-06-08t17:17:34z,closed,none,none,0
 599,2022-04-09t11:48:46z,2022-04-10t14:58:01z,closed,none,none,0
 596,2022-04-09t06:34:57z,2022-04-13t19:47:27z,closed,none,none,0
-598,2022-04-09t06:28:05z,null,open,documentation,future,9
-598,2022-04-09t06:28:05z,null,open,epic,future,9
+598,2022-04-09t06:28:05z,2026-05-11t09:17:36z,closed,documentation,future,9
+598,2022-04-09t06:28:05z,2026-05-11t09:17:36z,closed,epic,future,9
 595,2022-04-09t01:02:36z,2022-04-09t03:14:36z,closed,none,none,0
 594,2022-04-08t23:20:37z,2022-06-08t17:18:06z,closed,none,none,0
 593,2022-04-08t21:24:15z,2022-04-15t12:55:14z,closed,none,none,0

@@ -2847,10 +2847,10 @@ number,created,closed,state,label,milestone,reactions
 11160,2024-10-22t23:57:49z,null,open,bug,future,0
 11160,2024-10-22t23:57:49z,null,open,preview,future,0
 11159,2024-10-22t21:39:04z,2025-04-01t14:57:38z,closed,enhancement,v1.7,2
-11158,2024-10-22t21:16:05z,null,open,bug,future,6
-11158,2024-10-22t21:16:05z,null,open,enhancement,future,6
-11158,2024-10-22t21:16:05z,null,open,revealjs,future,6
-11158,2024-10-22t21:16:05z,null,open,themes,future,6
+11158,2024-10-22t21:16:05z,null,open,bug,future,7
+11158,2024-10-22t21:16:05z,null,open,enhancement,future,7
+11158,2024-10-22t21:16:05z,null,open,revealjs,future,7
+11158,2024-10-22t21:16:05z,null,open,themes,future,7
 11156,2024-10-22t21:06:59z,2024-10-22t21:08:57z,closed,support,none,0
 11150,2024-10-22t18:08:17z,null,open,enhancement,v1.10,0
 11150,2024-10-22t18:08:17z,null,open,engines-jupyter,v1.10,0

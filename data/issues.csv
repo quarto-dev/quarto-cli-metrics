@@ -1,5 +1,8 @@
 number,created,closed,state,label,milestone,reactions
-14522,2026-05-17t15:22:19z,2026-05-17t16:01:20z,closed,support,none,0
+14524,2026-05-18t15:44:10z,null,open,bug,v1.10,0
+14524,2026-05-18t15:44:10z,null,open,typst,v1.10,0
+14522,2026-05-17t15:22:19z,null,open,publishing-quartopub,none,0
+14522,2026-05-17t15:22:19z,null,open,support,none,0
 14520,2026-05-17t01:21:22z,null,open,bug,none,0
 14520,2026-05-17t01:21:22z,null,open,websites,none,0
 14518,2026-05-15t18:03:45z,null,open,bug,none,0
@@ -4360,8 +4363,8 @@ number,created,closed,state,label,milestone,reactions
 9655,2024-05-13t19:48:19z,null,open,tables,v1.10,1
 9655,2024-05-13t19:48:19z,null,open,docx,v1.10,1
 9655,2024-05-13t19:48:19z,null,open,triaged-to,v1.10,1
-9649,2024-05-13t13:37:59z,null,open,bug,future,0
-9649,2024-05-13t13:37:59z,null,open,embed,future,0
+9649,2024-05-13t13:37:59z,null,open,bug,future,1
+9649,2024-05-13t13:37:59z,null,open,embed,future,1
 9647,2024-05-13t07:45:26z,2024-05-13t09:26:37z,closed,bug,none,0
 9647,2024-05-13t07:45:26z,2024-05-13t09:26:37z,closed,editors,none,0
 9642,2024-05-12t00:39:37z,2024-06-05t17:33:55z,closed,third-party,none,0

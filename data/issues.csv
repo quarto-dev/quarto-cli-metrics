@@ -1,8 +1,8 @@
 number,created,closed,state,label,milestone,reactions
 14524,2026-05-18t15:44:10z,null,open,bug,v1.10,0
 14524,2026-05-18t15:44:10z,null,open,typst,v1.10,0
-14522,2026-05-17t15:22:19z,null,open,publishing-quartopub,none,0
-14522,2026-05-17t15:22:19z,null,open,support,none,0
+14522,2026-05-17t15:22:19z,2026-05-19t12:36:30z,closed,publishing-quartopub,v1.10,0
+14522,2026-05-17t15:22:19z,2026-05-19t12:36:30z,closed,support,v1.10,0
 14520,2026-05-17t01:21:22z,null,open,bug,none,0
 14520,2026-05-17t01:21:22z,null,open,websites,none,0
 14518,2026-05-15t18:03:45z,null,open,bug,none,0
@@ -2388,10 +2388,10 @@ number,created,closed,state,label,milestone,reactions
 11757,2024-12-30t09:51:05z,null,open,revealjs,future,0
 11757,2024-12-30t09:51:05z,null,open,code-blocks,future,0
 11757,2024-12-30t09:51:05z,null,open,code-annotation,future,0
-11756,2024-12-30t09:07:05z,null,open,enhancement,v1.10,1
-11756,2024-12-30t09:07:05z,null,open,crossref,v1.10,1
-11756,2024-12-30t09:07:05z,null,open,docx,v1.10,1
-11756,2024-12-30t09:07:05z,null,open,triaged-to,v1.10,1
+11756,2024-12-30t09:07:05z,null,open,enhancement,v1.10,2
+11756,2024-12-30t09:07:05z,null,open,crossref,v1.10,2
+11756,2024-12-30t09:07:05z,null,open,docx,v1.10,2
+11756,2024-12-30t09:07:05z,null,open,triaged-to,v1.10,2
 11752,2024-12-29t19:56:01z,2025-01-03t10:17:49z,closed,bug,hot-fix,0
 11752,2024-12-29t19:56:01z,2025-01-03t10:17:49z,closed,regression,hot-fix,0
 11752,2024-12-29t19:56:01z,2025-01-03t10:17:49z,closed,listings,hot-fix,0

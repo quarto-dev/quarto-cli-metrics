@@ -1,4 +1,14 @@
 number,created,closed,state,label,milestone,reactions
+14534,2026-05-20t22:50:13z,null,open,bug,none,0
+14533,2026-05-20t22:42:08z,null,open,bug,none,0
+14532,2026-05-20t16:52:57z,null,open,enhancement,future,0
+14529,2026-05-20t11:22:50z,null,open,bug,none,0
+14529,2026-05-20t11:22:50z,null,open,extensions,none,0
+14529,2026-05-20t11:22:50z,null,open,metadata,none,0
+14528,2026-05-20t09:33:56z,null,open,bug,hot-fix,0
+14528,2026-05-20t09:33:56z,null,open,extensions,hot-fix,0
+14527,2026-05-20t09:03:40z,null,open,enhancement,v1.10,0
+14527,2026-05-20t09:03:40z,null,open,extensions,v1.10,0
 14524,2026-05-18t15:44:10z,null,open,bug,v1.10,0
 14524,2026-05-18t15:44:10z,null,open,typst,v1.10,0
 14522,2026-05-17t15:22:19z,2026-05-19t12:36:30z,closed,publishing-quartopub,v1.10,0
@@ -7311,8 +7321,8 @@ number,created,closed,state,label,milestone,reactions
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,bug,v1.4,0
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,triaged-to,v1.4,0
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,includes,v1.4,0
-6518,2023-08-14t16:54:22z,null,open,epic,future,19
-6518,2023-08-14t16:54:22z,null,open,files,future,19
+6518,2023-08-14t16:54:22z,null,open,epic,future,20
+6518,2023-08-14t16:54:22z,null,open,files,future,20
 6516,2023-08-14t10:31:28z,2023-08-14t16:05:44z,closed,enhancement,v1.4,0
 6516,2023-08-14t10:31:28z,2023-08-14t16:05:44z,closed,ojs-engine,v1.4,0
 6509,2023-08-13t04:22:56z,null,open,enhancement,future,2
@@ -8836,8 +8846,8 @@ number,created,closed,state,label,milestone,reactions
 4737,2023-03-09t15:59:07z,null,open,early-in-release,v1.10,0
 4733,2023-03-09t14:52:49z,2023-03-09t14:54:38z,closed,support,none,0
 4731,2023-03-09t11:37:22z,2023-03-10t18:25:28z,closed,bug,v1.3,1
-4730,2023-03-09t09:18:16z,null,open,enhancement,future,0
-4730,2023-03-09t09:18:16z,null,open,files,future,0
+4730,2023-03-09t09:18:16z,null,open,enhancement,future,1
+4730,2023-03-09t09:18:16z,null,open,files,future,1
 4725,2023-03-09t07:55:03z,2023-03-09t08:48:12z,closed,bug,v1.3,0
 4725,2023-03-09t07:55:03z,2023-03-09t08:48:12z,closed,publishing-confluence,v1.3,0
 4723,2023-03-09t07:51:35z,2023-03-09t13:45:08z,closed,bug,v1.3,0

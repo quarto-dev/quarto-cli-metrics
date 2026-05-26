@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+14547,2026-05-26t01:10:43z,null,open,bug,none,0
+14546,2026-05-25t14:29:53z,null,open,bug,none,0
+14546,2026-05-25t14:29:53z,null,open,editors,none,0
+14544,2026-05-25t14:06:25z,2026-05-25t14:20:55z,closed,support,none,0
 14534,2026-05-20t22:50:13z,null,open,bug,none,0
 14534,2026-05-20t22:50:13z,null,open,windows,none,0
 14534,2026-05-20t22:50:13z,null,open,themes,none,0
@@ -898,9 +902,9 @@ number,created,closed,state,label,milestone,reactions
 13587,2025-10-21t13:34:29z,null,open,engines-julia,future,0
 13587,2025-10-21t13:34:29z,null,open,manuscript,future,0
 13587,2025-10-21t13:34:29z,null,open,embed,future,0
-13583,2025-10-20t14:42:08z,null,open,bug,v1.10,2
-13583,2025-10-20t14:42:08z,null,open,regression,v1.10,2
-13583,2025-10-20t14:42:08z,null,open,code-blocks,v1.10,2
+13583,2025-10-20t14:42:08z,null,open,bug,v1.10,3
+13583,2025-10-20t14:42:08z,null,open,regression,v1.10,3
+13583,2025-10-20t14:42:08z,null,open,code-blocks,v1.10,3
 13581,2025-10-20t10:32:51z,2025-10-20t11:04:46z,closed,duplicate,none,0
 13577,2025-10-17t15:10:24z,null,open,bug,future,0
 13577,2025-10-17t15:10:24z,null,open,manuscript,future,0
@@ -3587,9 +3591,11 @@ number,created,closed,state,label,milestone,reactions
 10395,2024-07-26t19:42:53z,2024-08-01t13:16:14z,closed,bug,hot-fix,0
 10395,2024-07-26t19:42:53z,2024-08-01t13:16:14z,closed,backport,hot-fix,0
 10395,2024-07-26t19:42:53z,2024-08-01t13:16:14z,closed,publishing,hot-fix,0
-10392,2024-07-26t16:11:53z,null,open,bug,future,6
-10392,2024-07-26t16:11:53z,null,open,books,future,6
-10392,2024-07-26t16:11:53z,null,open,preview,future,6
+10392,2024-07-26t16:11:53z,null,open,bug,v1.10,6
+10392,2024-07-26t16:11:53z,null,open,websites,v1.10,6
+10392,2024-07-26t16:11:53z,null,open,books,v1.10,6
+10392,2024-07-26t16:11:53z,null,open,projects,v1.10,6
+10392,2024-07-26t16:11:53z,null,open,preview,v1.10,6
 10391,2024-07-26t15:04:10z,null,open,bug,future,0
 10391,2024-07-26t15:04:10z,null,open,websites,future,0
 10391,2024-07-26t15:04:10z,null,open,needs-discussion,future,0

@@ -4,6 +4,8 @@ number,created,closed,state,label,milestone,reactions
 14577,2026-06-06t17:24:20z,null,open,embed,none,0
 14576,2026-06-06t09:03:12z,null,open,enhancement,none,0
 14575,2026-06-05t16:09:40z,null,open,bug,none,0
+14575,2026-06-05t16:09:40z,null,open,tables,none,0
+14575,2026-06-05t16:09:40z,null,open,latex,none,0
 14574,2026-06-04t22:14:45z,null,open,documentation,none,0
 14574,2026-06-04t22:14:45z,null,open,typst,none,0
 14573,2026-06-04t21:04:40z,null,open,bug,none,0

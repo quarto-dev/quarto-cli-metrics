@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+14590,2026-06-11t17:33:22z,null,open,bug,v1.10,0
+14590,2026-06-11t17:33:22z,null,open,llms-txt,v1.10,0
 14585,2026-06-10t04:34:55z,2026-06-10t14:10:14z,closed,bug,v1.10,0
 14585,2026-06-10t04:34:55z,2026-06-10t14:10:14z,closed,revealjs,v1.10,0
 14583,2026-06-09t15:22:04z,null,open,documentation,none,1
@@ -10910,9 +10912,9 @@ number,created,closed,state,label,milestone,reactions
 1574,2022-07-29t09:24:31z,null,open,enhancement,future,0
 1574,2022-07-29t09:24:31z,null,open,revealjs,future,0
 1574,2022-07-29t09:24:31z,null,open,tabsets,future,0
-1630,2022-07-28t21:55:52z,2023-11-29t21:25:34z,closed,needs-repro,v1.4,0
-1630,2022-07-28t21:55:52z,2023-11-29t21:25:34z,closed,stale,v1.4,0
-1630,2022-07-28t21:55:52z,2023-11-29t21:25:34z,closed,pptx,v1.4,0
+1630,2022-07-28t21:55:52z,2023-11-29t21:25:34z,closed,needs-repro,v1.4,1
+1630,2022-07-28t21:55:52z,2023-11-29t21:25:34z,closed,stale,v1.4,1
+1630,2022-07-28t21:55:52z,2023-11-29t21:25:34z,closed,pptx,v1.4,1
 1570,2022-07-28t21:24:31z,null,open,enhancement,future,0
 1570,2022-07-28t21:24:31z,null,open,extensions,future,0
 1569,2022-07-28t20:52:01z,null,open,enhancement,future,0

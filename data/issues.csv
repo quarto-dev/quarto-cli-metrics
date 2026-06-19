@@ -1,4 +1,13 @@
 number,created,closed,state,label,milestone,reactions
+14607,2026-06-18t23:57:30z,null,open,enhancement,none,0
+14607,2026-06-18t23:57:30z,null,open,accessibility,none,0
+14607,2026-06-18t23:57:30z,null,open,html,none,0
+14605,2026-06-18t22:11:18z,null,open,bug,none,0
+14605,2026-06-18t22:11:18z,null,open,accessibility,none,0
+14605,2026-06-18t22:11:18z,null,open,html,none,0
+14604,2026-06-18t22:07:03z,null,open,bug,none,0
+14604,2026-06-18t22:07:03z,null,open,accessibility,none,0
+14604,2026-06-18t22:07:03z,null,open,html,none,0
 14598,2026-06-17t09:30:04z,2026-06-17t09:40:07z,closed,support,none,0
 14597,2026-06-16t15:08:22z,null,open,bug,v1.10,0
 14597,2026-06-16t15:08:22z,null,open,books,v1.10,0
@@ -3106,8 +3115,8 @@ number,created,closed,state,label,milestone,reactions
 10943,2024-10-01t16:55:13z,null,open,article-layout,future,0
 10943,2024-10-01t16:55:13z,null,open,layout,future,0
 10941,2024-10-01t16:43:46z,2024-10-01t18:51:28z,closed,support,none,0
-10938,2024-10-01t07:27:20z,null,open,enhancement,future,0
-10938,2024-10-01t07:27:20z,null,open,engines-jupyter,future,0
+10938,2024-10-01t07:27:20z,null,open,enhancement,future,1
+10938,2024-10-01t07:27:20z,null,open,engines-jupyter,future,1
 10936,2024-09-30t17:03:10z,2024-09-30t21:19:08z,closed,enhancement,v1.6,0
 10936,2024-09-30t17:03:10z,2024-09-30t21:19:08z,closed,shortcodes,v1.6,0
 10935,2024-09-30t16:48:08z,2024-09-30t18:47:00z,closed,support,none,0

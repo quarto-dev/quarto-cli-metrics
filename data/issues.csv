@@ -475,9 +475,9 @@ number,created,closed,state,label,milestone,reactions
 14146,2026-03-03t14:30:12z,null,open,latex,future,0
 14138,2026-03-02t11:51:23z,2026-03-02t12:12:07z,closed,none,none,0
 14137,2026-03-02t11:51:20z,2026-03-02t12:11:30z,closed,none,none,0
-14135,2026-03-01t12:11:06z,null,open,bug,v1.10,0
-14135,2026-03-01t12:11:06z,null,open,accessibility,v1.10,0
-14135,2026-03-01t12:11:06z,null,open,themes,v1.10,0
+14135,2026-03-01t12:11:06z,null,open,bug,v1.10,1
+14135,2026-03-01t12:11:06z,null,open,accessibility,v1.10,1
+14135,2026-03-01t12:11:06z,null,open,themes,v1.10,1
 14132,2026-02-27t22:43:46z,null,open,bug,v1.10,0
 14132,2026-02-27t22:43:46z,null,open,crossref,v1.10,0
 14132,2026-02-27t22:43:46z,null,open,books,v1.10,0
@@ -9429,10 +9429,10 @@ number,created,closed,state,label,milestone,reactions
 4142,2023-01-29t19:37:26z,2024-01-02t17:18:49z,closed,verify-fixed,v1.4,2
 4142,2023-01-29t19:37:26z,2024-01-02t17:18:49z,closed,crossref,v1.4,2
 4142,2023-01-29t19:37:26z,2024-01-02t17:18:49z,closed,latex,v1.4,2
-4160,2023-01-29t13:13:21z,null,open,bug,future,1
-4160,2023-01-29t13:13:21z,null,open,crossref,future,1
-4160,2023-01-29t13:13:21z,null,open,books,future,1
-4160,2023-01-29t13:13:21z,null,open,bibliography,future,1
+4160,2023-01-29t13:13:21z,null,open,bug,future,2
+4160,2023-01-29t13:13:21z,null,open,crossref,future,2
+4160,2023-01-29t13:13:21z,null,open,books,future,2
+4160,2023-01-29t13:13:21z,null,open,bibliography,future,2
 4139,2023-01-28t22:16:26z,2023-01-29t00:21:59z,closed,support,none,1
 4138,2023-01-28t19:19:47z,2023-01-29t00:25:45z,closed,bug,none,0
 4497,2023-01-28t16:29:13z,null,open,documentation,future,0

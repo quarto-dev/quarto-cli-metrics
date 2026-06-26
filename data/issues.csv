@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+14623,2026-06-25t18:56:46z,2026-06-25t23:13:35z,closed,bug,none,0
+14622,2026-06-25t17:53:26z,null,open,editors,none,0
+14622,2026-06-25t17:53:26z,null,open,maintenance,none,0
+14622,2026-06-25t17:53:26z,null,open,vscode,none,0
 14619,2026-06-24t14:18:46z,null,open,enhancement,v1.10,0
 14618,2026-06-24t13:31:07z,null,open,bug,v1.10,0
 14618,2026-06-24t13:31:07z,null,open,upstream,v1.10,0

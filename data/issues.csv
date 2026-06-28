@@ -1,5 +1,6 @@
 number,created,closed,state,label,milestone,reactions
-14627,2026-06-27t01:15:53z,null,open,none,none,0
+14627,2026-06-27t01:15:53z,null,open,enhancement,none,0
+14627,2026-06-27t01:15:53z,null,open,manuscript,none,0
 14624,2026-06-26t19:34:19z,2026-06-26t19:39:53z,closed,invalid,none,0
 14623,2026-06-25t18:56:46z,2026-06-25t23:13:35z,closed,support,v1.10,0
 14619,2026-06-24t14:18:46z,null,open,enhancement,v1.10,0
@@ -14,6 +15,7 @@ number,created,closed,state,label,milestone,reactions
 14615,2026-06-23t16:00:32z,null,open,html,none,0
 14615,2026-06-23t16:00:32z,null,open,website-navigation,none,0
 14613,2026-06-23t13:03:36z,null,open,bug,none,0
+14613,2026-06-23t13:03:36z,null,open,needs-repro,none,0
 14611,2026-06-23t02:48:40z,2026-06-23t11:06:19z,closed,support,none,0
 14610,2026-06-19t20:48:16z,null,open,documentation,future,0
 14610,2026-06-19t20:48:16z,null,open,enhancement,future,0

@@ -1,8 +1,12 @@
 number,created,closed,state,label,milestone,reactions
-14641,2026-06-30t23:38:50z,null,open,none,none,0
-14640,2026-06-30t20:54:44z,null,open,bug,none,0
-14640,2026-06-30t20:54:44z,null,open,html,none,0
-14640,2026-06-30t20:54:44z,null,open,themes,none,0
+14642,2026-07-01t01:30:46z,2026-07-01t13:07:46z,closed,windows,future,0
+14642,2026-07-01t01:30:46z,2026-07-01t13:07:46z,closed,support,future,0
+14641,2026-06-30t23:38:50z,null,open,enhancement,future,0
+14641,2026-06-30t23:38:50z,null,open,ojs-engine,future,0
+14641,2026-06-30t23:38:50z,null,open,needs-discussion,future,0
+14640,2026-06-30t20:54:44z,null,open,bug,v1.10,0
+14640,2026-06-30t20:54:44z,null,open,html,v1.10,0
+14640,2026-06-30t20:54:44z,null,open,themes,v1.10,0
 14635,2026-06-29t13:18:09z,null,open,enhancement,none,0
 14627,2026-06-27t01:15:53z,null,open,enhancement,future,0
 14627,2026-06-27t01:15:53z,null,open,manuscript,future,0

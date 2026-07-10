@@ -3,8 +3,7 @@ number,created,closed,state,label,milestone,reactions
 14660,2026-07-08t17:11:59z,null,open,accessibility,v1.10,0
 14660,2026-07-08t17:11:59z,null,open,revealjs,v1.10,0
 14660,2026-07-08t17:11:59z,null,open,typst,v1.10,0
-14659,2026-07-08t13:35:31z,null,open,bug,none,0
-14659,2026-07-08t13:35:31z,null,open,needs-repro,none,0
+14659,2026-07-08t13:35:31z,2026-07-09t10:56:51z,closed,support,v1.10,0
 14657,2026-07-07t22:25:04z,2026-07-07t22:33:27z,closed,none,none,0
 14655,2026-07-07t19:16:29z,null,open,bug,v1.10,0
 14655,2026-07-07t19:16:29z,null,open,accessibility,v1.10,0

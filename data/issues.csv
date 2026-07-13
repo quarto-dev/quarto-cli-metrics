@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+14673,2026-07-12t18:35:22z,null,open,bug,none,0
+14673,2026-07-12t18:35:22z,null,open,crossref,none,0
+14673,2026-07-12t18:35:22z,null,open,lua,none,0
+14673,2026-07-12t18:35:22z,null,open,code-annotation,none,0
 14669,2026-07-11t00:07:31z,null,open,bug,v1.10,0
 14668,2026-07-10t22:24:14z,null,open,accessibility,none,0
 14668,2026-07-10t22:24:14z,null,open,html,none,0

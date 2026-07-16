@@ -1,6 +1,9 @@
 number,created,closed,state,label,milestone,reactions
-14694,2026-07-14t23:19:06z,null,open,none,none,0
-14693,2026-07-14t22:51:41z,null,open,bug,none,0
+14698,2026-07-15t21:33:48z,null,open,enhancement,none,0
+14698,2026-07-15t21:33:48z,null,open,accessibility,none,0
+14698,2026-07-15t21:33:48z,null,open,dashboards,none,0
+14693,2026-07-14t22:51:41z,2026-07-15t14:52:22z,closed,bug,v1.10,0
+14693,2026-07-14t22:51:41z,2026-07-15t14:52:22z,closed,ipynb-format,v1.10,0
 14692,2026-07-14t22:13:59z,null,open,enhancement,none,0
 14692,2026-07-14t22:13:59z,null,open,accessibility,none,0
 14692,2026-07-14t22:13:59z,null,open,engines-knitr,none,0
@@ -23,8 +26,10 @@ number,created,closed,state,label,milestone,reactions
 14684,2026-07-13t23:56:11z,null,open,accessibility,v1.10,0
 14684,2026-07-13t23:56:11z,null,open,dashboards,v1.10,0
 14684,2026-07-13t23:56:11z,null,open,html,v1.10,0
-14683,2026-07-13t20:55:36z,null,open,bug,none,0
-14683,2026-07-13t20:55:36z,null,open,preview,none,0
+14683,2026-07-13t20:55:36z,null,open,bug,hot-fix,0
+14683,2026-07-13t20:55:36z,null,open,backport,hot-fix,0
+14683,2026-07-13t20:55:36z,null,open,regression,hot-fix,0
+14683,2026-07-13t20:55:36z,null,open,preview,hot-fix,0
 14679,2026-07-13t17:17:02z,null,open,bug,none,0
 14679,2026-07-13t17:17:02z,null,open,accessibility,none,0
 14679,2026-07-13t17:17:02z,null,open,html,none,0

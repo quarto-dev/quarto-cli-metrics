@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+14703,2026-07-17t02:25:04z,null,open,bug,none,0
+14703,2026-07-17t02:25:04z,null,open,listings,none,0
 14698,2026-07-15t21:33:48z,null,open,enhancement,none,0
 14698,2026-07-15t21:33:48z,null,open,accessibility,none,0
 14698,2026-07-15t21:33:48z,null,open,dashboards,none,0
@@ -7095,9 +7097,9 @@ number,created,closed,state,label,milestone,reactions
 6977,2023-09-24t20:36:07z,2023-09-26t20:19:49z,closed,bug,v1.4,0
 6977,2023-09-24t20:36:07z,2023-09-26t20:19:49z,closed,typst,v1.4,0
 6977,2023-09-24t20:36:07z,2023-09-26t20:19:49z,closed,pandoc,v1.4,0
-6976,2023-09-24t20:25:47z,null,open,enhancement,future,1
-6976,2023-09-24t20:25:47z,null,open,projects,future,1
-6976,2023-09-24t20:25:47z,null,open,preview,future,1
+6976,2023-09-24t20:25:47z,null,open,enhancement,future,2
+6976,2023-09-24t20:25:47z,null,open,projects,future,2
+6976,2023-09-24t20:25:47z,null,open,preview,future,2
 6971,2023-09-24t12:12:56z,2024-02-26t19:04:31z,closed,diagrams-mermaid,v1.5,0
 6970,2023-09-24t12:06:03z,null,open,enhancement,future,0
 6970,2023-09-24t12:06:03z,null,open,diagrams-mermaid,future,0
@@ -9864,8 +9866,8 @@ number,created,closed,state,label,milestone,reactions
 3557,2022-12-03t14:57:11z,2023-03-08t15:53:55z,closed,bug,v1.3,1
 3557,2022-12-03t14:57:11z,2023-03-08t15:53:55z,closed,needs-repro,v1.3,1
 3557,2022-12-03t14:57:11z,2023-03-08t15:53:55z,closed,crossref,v1.3,1
-3550,2022-12-02t13:44:56z,null,open,enhancement,future,2
-3550,2022-12-02t13:44:56z,null,open,html,future,2
+3550,2022-12-02t13:44:56z,null,open,enhancement,future,3
+3550,2022-12-02t13:44:56z,null,open,html,future,3
 3548,2022-12-02t02:19:01z,2023-01-03t22:43:24z,closed,bug,none,0
 3543,2022-12-01t17:13:19z,2022-12-01t22:11:18z,closed,none,none,0
 3539,2022-12-01t08:03:18z,null,open,enhancement,future,1

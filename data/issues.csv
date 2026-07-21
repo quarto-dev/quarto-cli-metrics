@@ -1,4 +1,7 @@
 number,created,closed,state,label,milestone,reactions
+14711,2026-07-20t18:25:38z,null,open,maintenance,future,0
+14710,2026-07-20t17:39:31z,null,open,bug,none,0
+14710,2026-07-20t17:39:31z,null,open,accessibility,none,0
 14703,2026-07-17t02:25:04z,null,open,bug,none,0
 14703,2026-07-17t02:25:04z,null,open,listings,none,0
 14698,2026-07-15t21:33:48z,null,open,enhancement,none,0
@@ -100,9 +103,9 @@ number,created,closed,state,label,milestone,reactions
 14610,2026-06-19t20:48:16z,null,open,enhancement,future,0
 14610,2026-06-19t20:48:16z,null,open,latex,future,0
 14610,2026-06-19t20:48:16z,null,open,pandoc,future,0
-14607,2026-06-18t23:57:30z,null,open,enhancement,none,0
-14607,2026-06-18t23:57:30z,null,open,accessibility,none,0
-14607,2026-06-18t23:57:30z,null,open,html,none,0
+14607,2026-06-18t23:57:30z,2026-07-20t14:08:09z,closed,enhancement,none,0
+14607,2026-06-18t23:57:30z,2026-07-20t14:08:09z,closed,accessibility,none,0
+14607,2026-06-18t23:57:30z,2026-07-20t14:08:09z,closed,html,none,0
 14605,2026-06-18t22:11:18z,null,open,bug,none,1
 14605,2026-06-18t22:11:18z,null,open,accessibility,none,1
 14605,2026-06-18t22:11:18z,null,open,html,none,1
@@ -10389,8 +10392,8 @@ number,created,closed,state,label,milestone,reactions
 2566,2022-09-22t21:17:14z,2022-12-02t20:48:08z,closed,needs-repro,v1.3,0
 2565,2022-09-22t21:00:39z,2022-09-23t11:17:11z,closed,none,none,0
 2557,2022-09-22t15:24:32z,2022-09-23t09:17:13z,closed,none,none,0
-2556,2022-09-22t14:38:57z,null,open,enhancement,future,17
-2556,2022-09-22t14:38:57z,null,open,books,future,17
+2556,2022-09-22t14:38:57z,null,open,enhancement,future,18
+2556,2022-09-22t14:38:57z,null,open,books,future,18
 2555,2022-09-22t14:28:54z,2022-09-22t14:48:38z,closed,invalid,none,0
 2553,2022-09-22t13:53:22z,2022-09-22t14:54:25z,closed,enhancement,none,0
 2553,2022-09-22t13:53:22z,2022-09-22t14:54:25z,closed,third-party,none,0

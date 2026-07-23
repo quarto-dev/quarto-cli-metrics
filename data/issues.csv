@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+14719,2026-07-22t18:58:56z,null,open,bug,none,0
+14719,2026-07-22t18:58:56z,null,open,dashboards,none,0
 14712,2026-07-21t09:11:29z,null,open,enhancement,none,0
 14712,2026-07-21t09:11:29z,null,open,math,none,0
 14711,2026-07-20t18:25:38z,null,open,maintenance,future,0
@@ -3729,8 +3731,7 @@ number,created,closed,state,label,milestone,reactions
 10420,2024-07-30t09:15:13z,null,open,html,future,0
 10419,2024-07-30t09:05:04z,null,open,enhancement,future,0
 10419,2024-07-30t09:05:04z,null,open,html,future,0
-10418,2024-07-30t09:03:11z,null,open,enhancement,future,0
-10418,2024-07-30t09:03:11z,null,open,html,future,0
+10418,2024-07-30t09:03:11z,2026-07-22t16:34:20z,closed,duplicate,future,0
 10601,2024-07-30t07:29:27z,2024-08-27t05:50:29z,closed,needs-repro,none,0
 10601,2024-07-30t07:29:27z,2024-08-27t05:50:29z,closed,websites,none,0
 10601,2024-07-30t07:29:27z,2024-08-27t05:50:29z,closed,support,none,0
@@ -4194,9 +4195,9 @@ number,created,closed,state,label,milestone,reactions
 9999,2024-06-13t19:29:29z,2024-10-16t13:11:38z,closed,bug,v1.6,0
 9999,2024-06-13t19:29:29z,2024-10-16t13:11:38z,closed,revealjs,v1.6,0
 9999,2024-06-13t19:29:29z,2024-10-16t13:11:38z,closed,themes,v1.6,0
-9995,2024-06-13t13:58:52z,null,open,bug,future,0
-9995,2024-06-13t13:58:52z,null,open,triaged-to,future,0
-9995,2024-06-13t13:58:52z,null,open,html,future,0
+9995,2024-06-13t13:58:52z,null,open,bug,v1.11,0
+9995,2024-06-13t13:58:52z,null,open,triaged-to,v1.11,0
+9995,2024-06-13t13:58:52z,null,open,html,v1.11,0
 9993,2024-06-13t12:16:26z,2024-06-13t12:36:18z,closed,publishing-quartopub,none,0
 9993,2024-06-13t12:16:26z,2024-06-13t12:36:18z,closed,support,none,0
 9990,2024-06-13t09:42:10z,2024-06-13t10:27:11z,closed,duplicate,none,1

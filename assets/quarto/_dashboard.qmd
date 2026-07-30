@@ -43,7 +43,7 @@ if not is_prev:
 
 ## Row {height=25%}
 
-::: {.valuebox icon="crosshair" color="#3fb618" .opened-issues}
+::: {.valuebox icon="crosshair" color="success"}
 
 Opened Issues
 
@@ -51,7 +51,7 @@ Opened Issues
 
 :::
 
-::: {.valuebox icon="check2-circle" color="#9954bb" .closed-issues}
+::: {.valuebox icon="check2-circle" color="warning"}
 
 Closed Issues
 
@@ -62,7 +62,7 @@ Closed Issues
 ::::
 :::
 
-::: {.valuebox icon="chat-text" color="#2780e3" .opened-discussions}
+::: {.valuebox icon="chat-text" color="info"}
 Opened Discussions (Q&A)
 
 `{python} Markdown("[" + do_value_box + "]{}")`
@@ -79,6 +79,7 @@ Opened Discussions (Q&A)
 ::: {.card title="Counts Over Time"}
 
 ```{python}
+#| renderings: [light, dark]
 counts_data = pl.concat([
     issues_df_period \
         .with_columns(
@@ -106,63 +107,70 @@ counts_data = pl.concat([
     .group_by(["date", "state"]) \
     .agg(pl.col("number").n_unique().alias("unique_count"))
 
-(
-    ggplot(
-        data = (
-            pl.DataFrame({"date": counts_data["date"].unique()})
-                .join(
-                    pl.DataFrame({"state": counts_data["state"].unique()}),
-                    how="cross"
-                )
-                .join(counts_data, on=["date", "state"], how="left")
-                .with_columns(
-                    pl.col("unique_count").fill_null(pl.lit(0))
-                )
-                .with_columns(
-                    pl.when(pl.col("state") == "closed\nissue")
-                        .then(pl.col("unique_count") * -1)
-                        .otherwise(pl.col("unique_count"))
-                        .alias("unique_count")
-                )
+counts_plot_data = (
+    pl.DataFrame({"date": counts_data["date"].unique()})
+        .join(
+            pl.DataFrame({"state": counts_data["state"].unique()}),
+            how="cross"
         )
-    ) +
-    aes(x="date", y="unique_count") +
-    geom_area(mapping=aes(fill="state"), colour="#ffffff") +
-    geom_hline(yintercept=0, colour="#ffffff") +
-    geom_vline(
-        data=releases_dates_df_period,
-        mapping=aes(xintercept="created"),
-        linetype="dashed",
-        colour="#d55e00"
-    ) +
-    geom_text(
-        data=releases_dates_df_period,
-        mapping=aes(x="created", y=float("inf"), label="major_minor"),
-        size=8,
-        colour="#d55e00",
-        va="top",
-        ha="left"
-    ) +
-    scale_x_date(
-        date_breaks=count_days(counts_data["date"]),
-        date_labels=("%b\n%Y" if is_year else "%d %b\n%Y")
-    ) +
-    scale_y_continuous(
-        labels=absolute
-    ) +
-    scale_colour_manual(
-        labels=to_title_case,
-        values=["#3fb618", "#9954bb", "#2780e3"],
-        breaks=["opened\nissue", "closed\nissue", "opened\ndiscussion"]
-    ) +
-    scale_fill_manual(
-        labels=to_title_case,
-        values=["#3fb618", "#9954bb", "#2780e3"],
-        breaks=["opened\nissue", "closed\nissue", "opened\ndiscussion"]
-    ) +
-    labs(x="", y="Count", colour="", fill="") +
-    theme(figure_size=(10, 5))
+        .join(counts_data, on=["date", "state"], how="left")
+        .with_columns(
+            pl.col("unique_count").fill_null(pl.lit(0))
+        )
+        .with_columns(
+            pl.when(pl.col("state") == "closed\nissue")
+                .then(pl.col("unique_count") * -1)
+                .otherwise(pl.col("unique_count"))
+                .alias("unique_count")
+        )
 )
+
+for mode in ["light", "dark"]:
+    state_colours = [
+        brand_colour("success", mode),
+        brand_colour("warning", mode),
+        brand_colour("info", mode)
+    ]
+    (
+        ggplot(data=counts_plot_data) +
+        aes(x="date", y="unique_count") +
+        geom_area(mapping=aes(fill="state"), colour=brand_colour("background", mode)) +
+        geom_hline(yintercept=0, colour=brand_colour("background", mode)) +
+        geom_vline(
+            data=releases_dates_df_period,
+            mapping=aes(xintercept="created"),
+            linetype="dashed",
+            colour=brand_colour("danger", mode)
+        ) +
+        geom_text(
+            data=releases_dates_df_period,
+            mapping=aes(x="created", y=float("inf"), label="major_minor"),
+            size=8,
+            colour=brand_colour("danger", mode),
+            va="top",
+            ha="left"
+        ) +
+        scale_x_date(
+            date_breaks=count_days(counts_data["date"]),
+            date_labels=("%b\n%Y" if is_year else "%d %b\n%Y")
+        ) +
+        scale_y_continuous(
+            labels=absolute
+        ) +
+        scale_colour_manual(
+            labels=to_title_case,
+            values=state_colours,
+            breaks=["opened\nissue", "closed\nissue", "opened\ndiscussion"]
+        ) +
+        scale_fill_manual(
+            labels=to_title_case,
+            values=state_colours,
+            breaks=["opened\nissue", "closed\nissue", "opened\ndiscussion"]
+        ) +
+        labs(x="", y="Count", colour="", fill="") +
+        theme_brand(brand_mode=mode) +
+        theme(figure_size=(10, 5))
+    ).show()
 ```
 
 :::
@@ -172,6 +180,7 @@ counts_data = pl.concat([
 :::: {.card title="Top 10 Labels (Issues)"}
 
 ```{python}
+#| include: false
 labels_to_exclude = [
     "bug", "enhancement", "duplicate",
     "triaged-to", "needs-repro", "documentation",
@@ -196,12 +205,29 @@ issues_df_period_labels = issues_df_period \
     .sort(["unique_count", "reactions_count"], descending=True) \
     .limit(10)
 
-gt.GT(data=issues_df_period_labels) \
-    .fmt_number(columns=["unique_count", "reactions_count"], compact=True, decimals=0) \
-    .cols_label(unique_count="Count", reactions_count="👍") \
-    .opt_all_caps() \
-    .tab_options(table_width="100%") \
-    .tab_source_note(source_note = 'Only issues with labels "bug" and "enhancement" are included.')
+def issues_labels_table(mode):
+    return gt_brand(issues_df_period_labels, brand_mode=mode) \
+        .fmt_number(columns=["unique_count", "reactions_count"], compact=True, decimals=0) \
+        .cols_label(unique_count="Count", reactions_count="👍") \
+        .opt_all_caps() \
+        .tab_options(table_width="100%") \
+        .tab_source_note(source_note = 'Only issues with labels "bug" and "enhancement" are included.')
 ```
+
+::::: {.light-content}
+
+```{python}
+issues_labels_table("light")
+```
+
+:::::
+
+::::: {.dark-content}
+
+```{python}
+issues_labels_table("dark")
+```
+
+:::::
 
 ::::

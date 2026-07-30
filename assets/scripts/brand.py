@@ -132,13 +132,10 @@ def brand_ramp(n: int, brand_mode: str = "light") -> list[str]:
         high = min(low + 1, len(anchors) - 1)
         ramp.append(_col_mix(anchors[low], anchors[high], position - low))
 
-    if brand_mode == "dark":
-        # The palette is tuned for a white background; lift it towards the
-        # foreground so the darkest anchors stay readable on the dark one.
-        foreground = brand_colour("foreground", brand_mode)
-        ramp = [_col_mix(colour, foreground, 0.2) for colour in ramp]
-
-    return ramp
+    # Pull the ramp towards the foreground so its palest anchor, yellow, does
+    # not disappear into the background at either end of the toggle.
+    foreground = brand_colour("foreground", brand_mode)
+    return [_col_mix(colour, foreground, 0.2) for colour in ramp]
 
 
 def theme_brand(base_size: int = 11, brand_mode: str = "light") -> theme:

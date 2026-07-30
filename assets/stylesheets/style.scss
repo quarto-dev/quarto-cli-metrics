@@ -1,5 +1,56 @@
+/*-- scss:defaults --*/
+
+// The logo is quarto-blue. Left to its default the navbar takes $primary,
+// which in light mode was the same colour, so the logo vanished into it.
+// Pinning the navbar to the navy in both modes keeps the logo at 3.5:1 and
+// white navbar text at 8.7:1, and decouples the bar from the link colour.
+$navbar-bg: $brand-quarto-navy;
+$navbar-fg: $brand-paper;
+
 /*-- scss:rules --*/
 
+// Value box numbers are sized by container width. The original lower bound of
+// .1em could render the figure at a couple of pixels in a narrow column; 1rem
+// keeps it readable at any width.
 .quarto-dashboard .bslib-value-box .value-box-value {
-  font-size: clamp(.1em, 10cqw, 5em);
+  font-size: clamp(1rem, 10cqw, 5em);
+}
+
+// Bootstrap ships both of these as literal near-black in the dark bundle as
+// well as the light one: the card border is rgba(0, 0, 0, .175), invisible on
+// a dark surface, and the active tab label is #000, which is unreadable on
+// it. Pointing them at the theme's own custom properties resolves each to the
+// right value per mode instead of hardcoding a second set of colours.
+.quarto-dashboard .card {
+  --bs-card-border-color: var(--bs-border-color);
+}
+
+.quarto-dashboard .nav-tabs {
+  --bs-nav-tabs-link-active-color: var(--bs-body-color);
+  --bs-nav-tabs-link-active-border-color: var(--bs-border-color)
+    var(--bs-border-color) var(--bs-body-bg);
+}
+
+.quarto-dashboard .nav-tabs .nav-link {
+  color: var(--bs-body-color);
+}
+
+// Keyboard focus was relying on the browser default, which is close to
+// invisible against the dark surface.
+.quarto-dashboard {
+  a:focus-visible,
+  button:focus-visible,
+  .nav-link:focus-visible,
+  .quarto-color-scheme-toggle:focus-visible {
+    outline: 2px solid var(--bs-body-color);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quarto-dashboard * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

@@ -13,14 +13,35 @@ Finally, it writes the tidied data to 'data/downloads-tidy.csv'.
 import glob
 import polars as pl
 
-# Every snapshot must be read, not just the last of each month: a third of the
-# historical snapshots are truncated (the pre-`--paginate` fetch loop could exit
-# early and write a partial page), so the newest snapshot in a month does not
-# necessarily contain every version that month saw.
-downloads_df = pl.concat([
+snapshots_df = pl.concat([
     pl.read_json(source=file).with_columns(pl.lit(file).alias("filename"))
     for file in glob.glob("data/downloads/json/*.json")
 ]) \
+    .unique(subset=["filename", "tagName"], keep="first", maintain_order=True)
+
+# A third of the snapshots written before the fetch script used `gh api
+# --paginate` are truncated: the hand-rolled cursor loop could stop early and
+# still write the pages it had. Truncation drops the *oldest* releases, so the
+# cumulative total for an old version collapses and then springs back on the
+# next complete snapshot, and the diff() below turns each rebound into a
+# spike of several hundred thousand downloads against real traffic of a few
+# thousand a month.
+#
+# The API caps this connection at 1000 releases, so a complete snapshot has
+# exactly as many as the fullest one ever seen and anything short is a partial
+# read. Every month retains at least one complete snapshot, so discarding the
+# rest costs no coverage. Comparing against the observed maximum rather than a
+# hardcoded 1000 keeps this correct if the cap ever moves.
+snapshot_sizes = snapshots_df \
+    .group_by("filename") \
+    .agg(pl.col("tagName").n_unique().alias("release_count"))
+
+complete_snapshots = snapshot_sizes \
+    .filter(pl.col("release_count") >= snapshot_sizes["release_count"].max()) \
+    .select("filename")
+
+downloads_df = snapshots_df \
+    .join(complete_snapshots, on="filename", how="semi") \
     .unnest("releaseAssets") \
     .explode("nodes", empty_as_null=True) \
     .with_columns(

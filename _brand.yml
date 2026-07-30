@@ -10,11 +10,18 @@ logo:
 # hold contrast against the dark background.
 color:
   palette:
+    # The logo is quarto-blue, so the navbar uses quarto-navy behind it
+    # (3.5:1 against the logo, 8.7:1 for white navbar text).
+    quarto-navy: "#1f4e79"
     quarto-blue: "#74aadb"
     quarto-blue-light: "#9cc4e6"
+    # The -dark entries are the light-mode variants: the Okabe-Ito originals
+    # are tuned for large marks and fall below 3:1 against white.
     orange: "#e69f00"
+    orange-dark: "#b87f00"
     orange-light: "#f2b93d"
     sky-blue: "#56b4e9"
+    sky-blue-dark: "#1c91d4"
     sky-blue-light: "#86caf0"
     green: "#009e73"
     green-light: "#28c496"
@@ -31,8 +38,10 @@ color:
   background:
     light: paper
     dark: ink
+  # primary is the link colour: quarto-blue only reaches 2.5:1 on white, which
+  # fails WCAG AA for text, so light mode uses the navy instead.
   primary:
-    light: quarto-blue
+    light: quarto-navy
     dark: quarto-blue-light
   # Value boxes read these through Bootstrap's bg-* classes, which is what
   # lets them follow the light/dark toggle. Opened issues are green, closed
@@ -41,7 +50,7 @@ color:
     light: green
     dark: green-light
   warning:
-    light: orange
+    light: orange-dark
     dark: orange-light
   info:
     light: blue
@@ -50,7 +59,7 @@ color:
     light: vermillion
     dark: vermillion-light
   secondary:
-    light: sky-blue
+    light: sky-blue-dark
     dark: sky-blue-light
 
 typography:

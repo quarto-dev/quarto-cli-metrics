@@ -80,6 +80,7 @@ Opened Discussions (Q&A)
 
 ```{python}
 #| renderings: [light, dark]
+#| fig-alt: "Area chart over time of issues opened above the axis and closed below it, with Q&A discussions opened stacked on the opened issues, and dashed vertical lines marking stable releases."
 counts_data = pl.concat([
     issues_df_period \
         .with_columns(

@@ -304,6 +304,7 @@ discussions_df_period_prev = discussions_df_period
 
 ```{python}
 #| renderings: [light, dark]
+#| fig-alt: "Stacked bar chart of issues and Q&A discussions opened each year, labelled with the total and the average per day."
 yearly_overview = issues_df \
     .with_columns(pl.col("date").dt.year().alias("year")) \
     .group_by("year") \
@@ -428,6 +429,7 @@ Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
 
 ```{python}
 #| renderings: [light, dark]
+#| fig-alt: "Stacked area chart of monthly Quarto CLI downloads by minor version, with dashed vertical lines marking each stable release."
 # major_minor must be read as text: left to inference it becomes a float,
 # which silently merges 1.10 into 1.1.
 downloads_df = pl.read_csv(
@@ -510,6 +512,7 @@ for mode in ["light", "dark"]:
 
 ```{python}
 #| renderings: [light, dark]
+#| fig-alt: "Stacked bar chart of total downloads per minor version, split into release and pre-release panels and coloured by installer asset."
 assets_plot_data = assets_releases_df \
     .sort("download_count", descending = True) \
     .with_columns(
@@ -541,6 +544,7 @@ for mode in ["light", "dark"]:
 
 ```{python}
 #| renderings: [light, dark]
+#| fig-alt: "Stacked bar chart of bug and enhancement issues per milestone, split into open and closed."
 milestone_state_df = issues_wide_df \
     .filter(
         ((pl.col("milestone").is_in(["none", "future"])) & pl.col("state").is_in(["open"])) |
@@ -715,6 +719,7 @@ def plot_top_labels(data, mode):
 
 ```{python}
 #| renderings: [light, dark]
+#| fig-alt: "Diverging bar chart of the 25 most used labels on open issues, ranked by issue count, with bugs to the left and enhancements to the right."
 milestones_labels_number_df = top_labels_df(["count_label", "count_reactions", "label"])
 
 for mode in ["light", "dark"]:
@@ -725,6 +730,7 @@ for mode in ["light", "dark"]:
 
 ```{python}
 #| renderings: [light, dark]
+#| fig-alt: "Diverging bar chart of the 25 most used labels on open issues, ranked by thumbs-up reactions, with bugs to the left and enhancements to the right."
 milestones_labels_reaction_df = top_labels_df(["count_reactions", "count_label", "label"])
 
 for mode in ["light", "dark"]:

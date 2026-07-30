@@ -126,6 +126,16 @@ counts_plot_data = (
         )
 )
 
+# On the monthly pages each bucket stands for a whole month, so draw it as a
+# band across that month rather than as a point on the 1st. Daily pages are
+# left alone: a one-day ramp is not worth doubling the points for.
+if is_year:
+    counts_period_end = max(
+        issues_df_period["date"].max().date(),
+        discussions_df_period["createdAt"].max().date()
+    )
+    counts_plot_data = as_monthly_steps(counts_plot_data, counts_period_end)
+
 for mode in ["light", "dark"]:
     state_colours = [
         brand_colour("success", mode),

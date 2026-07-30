@@ -6,7 +6,10 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: "data"
+  # Serialise each workflow against itself only. GitHub keeps a single
+  # pending run per group, so a shared group meant a newly queued run
+  # cancelled the one already waiting.
+  group: "${{ github.workflow }}"
   cancel-in-progress: false
 
 jobs:
@@ -34,13 +37,4 @@ jobs:
 
       - name: Commit / Push
         shell: bash
-        run: |
-          git config --local user.name github-actions[bot]
-          git config --local user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add data/* || echo "No changes to add"
-          if git commit -m "${COMMIT}"; then
-            git pull --rebase origin main
-            git push origin HEAD:main
-          else
-            echo "No changes to commit"
-          fi
+        run: ./assets/scripts/commit_data.sh "${COMMIT}"

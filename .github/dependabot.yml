@@ -3,12 +3,12 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "yearly"
+      interval: "monthly"
     labels:
       - "Type: Dependencies :arrow_up:"
   - package-ecosystem: "uv"
     directory: "/"
     schedule:
-      interval: "yearly"
+      interval: "monthly"
     labels:
       - "Type: Dependencies :arrow_up:"

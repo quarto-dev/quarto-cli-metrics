@@ -18,7 +18,7 @@ downloads_df = pl.concat([
     for file in glob.glob("data/downloads/json/*.json")
 ]) \
     .unnest("releaseAssets") \
-    .explode("nodes") \
+    .explode("nodes", empty_as_null=True) \
     .with_columns(
         pl.col("nodes").struct.field("name").alias("assets"),
         pl.col("nodes").struct.field("downloadCount").alias("downloadCount"),
@@ -60,7 +60,7 @@ downloads_df = pl.concat([
         pl.col("download_count").diff().fill_null(pl.col("download_count")).alias("monthly_count"),
         pl.col("date")
     ) \
-    .explode(["monthly_count", "date"]) \
+    .explode(["monthly_count", "date"], empty_as_null=True) \
     .filter(pl.col("date") >= pl.lit("2024-07-01").str.to_date("%Y-%m-%d")) \
     .with_columns(
         pl.when(pl.col("monthly_count") < 0)
@@ -68,7 +68,7 @@ downloads_df = pl.concat([
           .otherwise(pl.col("monthly_count"))
           .alias("monthly_count")
     ) \
-    .sort("date", "major_minor") \
+    .sort("date", "major_minor", "type") \
     .select([
         "date",
         "major_minor",

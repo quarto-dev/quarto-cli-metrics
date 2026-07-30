@@ -18,7 +18,7 @@ import polars as pl
 import great_tables as gt
 from plotnine import *
 from dateutil.relativedelta import relativedelta
-from IPython.display import display, Markdown
+from IPython.display import Markdown
 
 theme_set(
     theme_minimal() +
@@ -547,9 +547,9 @@ milestones_labels_df = issues_wide_df \
     ) \
     .explode(["label", "milestone", "reactions"]) \
     .filter(pl.col("label").is_in(labels_to_exclude).not_()) \
-    .melt(
-        id_vars=["number", "label", "milestone", "reactions"],
-        value_vars=["bug", "enhancement"],
+    .unpivot(
+        index=["number", "label", "milestone", "reactions"],
+        on=["bug", "enhancement"],
         variable_name="type",
         value_name="value"
     ) \

@@ -20,7 +20,7 @@ jobs:
       BRANCH: ci/update-data-discussions
       COMMIT: "ci: automatic discussions data update"
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Checkout update branch
         shell: bash

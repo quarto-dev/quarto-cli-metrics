@@ -13,7 +13,7 @@ rate_limit_status() {
 }
 
 # Decide whether a failure is worth retrying.
-# 0: retryable (rate limited), 1: fatal.
+# 0: retryable, 1: fatal.
 _is_retryable() {
   local text="$1"
 
@@ -24,6 +24,13 @@ _is_retryable() {
   fi
 
   if echo "${text}" | grep -qi "rate.*limit\|abuse\|secondary\|resource.*limit.*exceeded"; then
+    return 0
+  fi
+
+  # Transient server-side failures. GitHub returns 502/503/504 under load, and
+  # a long pagination is exactly when that happens; treating them as fatal
+  # fails the whole run over a blip.
+  if echo "${text}" | grep -qiE "HTTP (50[0-9]|429)|couldn't respond to your request in time|timed? ?out|connection reset|unexpected EOF|bad gateway|service unavailable"; then
     return 0
   fi
 

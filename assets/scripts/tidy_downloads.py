@@ -13,6 +13,10 @@ Finally, it writes the tidied data to 'data/downloads-tidy.csv'.
 import glob
 import polars as pl
 
+# Every snapshot must be read, not just the last of each month: a third of the
+# historical snapshots are truncated (the pre-`--paginate` fetch loop could exit
+# early and write a partial page), so the newest snapshot in a month does not
+# necessarily contain every version that month saw.
 downloads_df = pl.concat([
     pl.read_json(source=file).with_columns(pl.lit(file).alias("filename"))
     for file in glob.glob("data/downloads/json/*.json")

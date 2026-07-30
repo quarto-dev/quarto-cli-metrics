@@ -2,24 +2,29 @@
 
 set -euo pipefail
 
+# shellcheck source=assets/scripts/_lib.sh
+. "$(dirname "${BASH_SOURCE[0]}")/_lib.sh"
+
 OWNER='quarto-dev'
 REPO='quarto-cli'
 LIMIT=50000
 
+SCRIPT='issues.sh'
 OUTPUT_FILE="data/issues.csv"
 
 mkdir -p data
 
-# Function to make API call with retry and exponential backoff
+# gh issue list already paginates internally at 100 per page, so there is no
+# pagination to hand-roll here; only the rate limit retry is ours.
 make_api_call() {
   local max_retries=5
   local retry=0
   local delay=15
   local response
 
-  while [ $retry -lt $max_retries ]; do
+  while [ "${retry}" -lt "${max_retries}" ]; do
     if response=$(gh issue list \
-      --repo ${OWNER}/${REPO} \
+      --repo "${OWNER}/${REPO}" \
       --state all \
       --limit ${LIMIT} \
       --json number,createdAt,closedAt,state,labels,milestone,reactionGroups \
@@ -35,31 +40,22 @@ make_api_call() {
       sleep "${delay}"
       delay=$((delay * 2))
     else
-      echo "::error file=assets/scripts/issues.sh,title=GitHub API Error::${response}"
+      echo "::error file=assets/scripts/${SCRIPT},title=GitHub API Error::${response}" >&2
       return 1
     fi
   done
 
-  echo "::error file=assets/scripts/issues.sh,title=Max Retries::Exceeded maximum retries (${max_retries}) due to rate limiting."
+  echo "::error file=assets/scripts/${SCRIPT},title=Max Retries::Exceeded maximum retries (${max_retries}) due to rate limiting." >&2
   return 1
 }
 
-# Check current rate limit status
-echo "Checking REST API rate limit status..."
-gh api rate_limit --jq '.resources.core | "Remaining: \(.remaining)/\(.limit), Resets: \(.reset | strftime("%Y-%m-%d %H:%M:%S UTC"))"' || true
+rate_limit_status core
 
-echo "number,created,closed,state,label,milestone,reactions" > "${OUTPUT_FILE}"
+echo "number,created,closed,state,label,milestone,reactions" >"${OUTPUT_FILE}"
 
-if ! make_api_call | tr '[:upper:]' '[:lower:]' >> "${OUTPUT_FILE}"; then
-  echo "::error file=assets/scripts/issues.sh,title=GitHub API Error::Failed to fetch issues from GitHub."
+if ! make_api_call | tr '[:upper:]' '[:lower:]' >>"${OUTPUT_FILE}"; then
+  echo "::error file=assets/scripts/${SCRIPT},title=GitHub API Error::Failed to fetch issues from GitHub."
   exit 1
 fi
 
-# Validate output has more than just the header
-line_count=$(wc -l < "${OUTPUT_FILE}")
-if [ "${line_count}" -le 1 ]; then
-  echo "::error file=assets/scripts/issues.sh,title=Invalid Output::Output file ${OUTPUT_FILE} has only ${line_count} line(s). Expected more than 1 (header + data)."
-  exit 1
-fi
-
-echo "Successfully wrote ${line_count} lines to ${OUTPUT_FILE}"
+require_nonempty_csv "${SCRIPT}" "${OUTPUT_FILE}"

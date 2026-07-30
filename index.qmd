@@ -6,6 +6,7 @@ format:
     nav-buttons: [github]
     theme:
       - cosmo
+      - brand
       - assets/stylesheets/style.scss
 ---
 
@@ -14,23 +15,25 @@ format:
 #| include: false
 
 import datetime
+import sys
 import polars as pl
-import great_tables as gt
 from plotnine import *
 from dateutil.relativedelta import relativedelta
-from IPython.display import display, Markdown
+from IPython.display import Markdown
 
-theme_set(
-    theme_minimal() +
-    theme(
-        legend_position="top",
-        panel_grid_major_x=element_blank(),
-        panel_grid_minor_x=element_blank(),
-        axis_line=element_line(),
-        axis_ticks=element_line(),
-        axis_ticks_minor=element_blank()
-    )
+sys.path.insert(0, "assets/scripts")
+from brand import (
+    brand_colour,
+    brand_ramp,
+    configure_brand_fonts,
+    gt_brand,
+    theme_brand,
 )
+
+# Every colour and font below comes from _brand.yml by way of these helpers,
+# and each figure is drawn twice, once per mode, so it follows the dashboard's
+# light/dark toggle.
+configure_brand_fonts()
 ```
 
 ```{python}
@@ -51,6 +54,31 @@ def number(x):
 
 def to_title_case(arr):
     return list(map(lambda s: s.title(), arr))
+
+def version_parts(version):
+    """("v1.10") -> (1, 10). Used to order versions numerically."""
+    return tuple(int(part) for part in version.lstrip("v").split("."))
+
+def version_sort_key(column):
+    """Expression ordering a "major.minor" column numerically.
+
+    Sorting these as text puts 1.10 between 1.1 and 1.2, and casting them to a
+    float silently merges 1.1 with 1.10.
+    """
+    parts = pl.col(column).str.strip_chars_start("v").str.split(".")
+    return parts.list.get(0).cast(pl.Int64) * 1000 + parts.list.get(1).cast(pl.Int64)
+
+def version_enum(values):
+    """Enum over "major.minor" values whose categories follow numeric order."""
+    return pl.Enum(sorted({v for v in values if v is not None}, key=version_parts))
+
+def milestone_enum(values):
+    """Enum over milestones: released versions in order, then future, then none."""
+    trailing = [v for v in ["future", "none"] if v in values]
+    versions = sorted(
+        {v for v in values if v is not None and v not in trailing}, key=version_parts
+    )
+    return pl.Enum(versions + trailing)
 
 def count_days(date):
     num_days = (date.max() - date.min()).days
@@ -275,6 +303,7 @@ discussions_df_period_prev = discussions_df_period
 # I&D: Summary
 
 ```{python}
+#| renderings: [light, dark]
 yearly_overview = issues_df \
     .with_columns(pl.col("date").dt.year().alias("year")) \
     .group_by("year") \
@@ -305,33 +334,36 @@ yearly_overview = issues_df \
         ).alias("label")
     )
 
-(
-    ggplot(data = yearly_overview) +
-    aes(x="year", y="unique_count", fill="state") +
-    geom_bar(position="stack", stat="identity") +
-    geom_label(
-        mapping=aes(label="label"),
-        position="stack",
-        stat="identity",
-        size=8,
-        show_legend=False,
-        boxcolor="#ffffff"
-    ) +
-    scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
-    scale_colour_manual(
-        labels=to_title_case,
-        values=["#3fb618", "#2780e3"],
-        breaks=["Issues", "Discussions"]
-    ) +
-    scale_fill_manual(
-        labels=to_title_case,
-        values=["#3fb618", "#2780e3"],
-        breaks=["Issues", "Discussions"]
-    ) +
-    labs(x="", y="Count", fill="") +
-    theme(panel_grid_minor_y=element_blank()) +
-    theme(figure_size=(10, 5))
-)
+for mode in ["light", "dark"]:
+    overview_colours = [brand_colour("success", mode), brand_colour("info", mode)]
+    (
+        ggplot(data = yearly_overview) +
+        aes(x="year", y="unique_count", fill="state") +
+        geom_bar(position="stack", stat="identity") +
+        geom_label(
+            mapping=aes(label="label"),
+            position="stack",
+            stat="identity",
+            size=8,
+            show_legend=False,
+            boxcolor=brand_colour("background", mode)
+        ) +
+        scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
+        scale_colour_manual(
+            labels=to_title_case,
+            values=overview_colours,
+            breaks=["Issues", "Discussions"]
+        ) +
+        scale_fill_manual(
+            labels=to_title_case,
+            values=overview_colours,
+            breaks=["Issues", "Discussions"]
+        ) +
+        labs(x="", y="Count", fill="") +
+        theme_brand(brand_mode=mode) +
+        theme(panel_grid_minor_y=element_blank()) +
+        theme(figure_size=(10, 5))
+    ).show()
 ```
 
 # Downloads
@@ -347,8 +379,7 @@ minor_releases_df = releases_df \
 release_counts = minor_releases_df \
     .group_by(["major_minor", "type"]) \
     .agg(pl.col("download_count").sum().alias("download_count")) \
-    .with_columns(pl.col("major_minor").cast(pl.Float64).alias("major_minor")) \
-    .sort("major_minor", descending=True)
+    .sort(version_sort_key("major_minor"), descending=True)
 
 stable_release_counts = release_counts \
     .filter(pl.col("type") == "RELEASE") \
@@ -396,7 +427,13 @@ Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
 ### Column {width=50%}
 
 ```{python}
-downloads_df = pl.read_csv(source="data/downloads-tidy.csv") \
+#| renderings: [light, dark]
+# major_minor must be read as text: left to inference it becomes a float,
+# which silently merges 1.10 into 1.1.
+downloads_df = pl.read_csv(
+    source="data/downloads-tidy.csv",
+    schema_overrides={"major_minor": pl.Utf8}
+) \
     .with_columns(
         pl.col("date").str.replace("-[0-9]{2}$", "-01").str.strptime(pl.Date, "%Y-%m-%d"),
         pl.col("type").cast(pl.Enum(["RELEASE", "PRE-RELEASE"]))
@@ -408,69 +445,90 @@ downloads_df = pl.read_csv(source="data/downloads-tidy.csv") \
     .group_by(["date", "version"]) \
     .agg(pl.col("monthly_count").sum().alias("monthly_count"))
 
+# A version has no row before it exists, and geom_area only draws between the
+# points it has, so the stack tears open wherever a combination is absent.
+# Complete the date x version grid with zeros, as the counts chart does.
+downloads_versions = version_enum(downloads_df["version"].to_list())
+downloads_df = pl.DataFrame({"date": downloads_df["date"].unique()}) \
+    .join(pl.DataFrame({"version": downloads_df["version"].unique()}), how="cross") \
+    .join(downloads_df, on=["date", "version"], how="left") \
+    .with_columns(
+        pl.col("monthly_count").fill_null(pl.lit(0)),
+        pl.col("version").cast(downloads_versions)
+    ) \
+    .sort("date", "version")
+
 releases_dates_df_period = releases_dates_df \
     .filter(pl.col("created") >= downloads_df['date'].min() - datetime.timedelta(days=7)) \
     .with_columns(pl.col("major_minor").cast(pl.Utf8).alias("version"))
 
-(
-    ggplot(data = downloads_df) +
-    aes(x="date", y="monthly_count") +
-    geom_vline(
-        data=releases_dates_df_period,
-        mapping=aes(xintercept="created"),
-        linetype="dashed",
-        colour="#d55e00"
-    ) +
-    geom_text(
-        data=releases_dates_df_period,
-        mapping=aes(x="created", y=float("inf"), label="version"),
-        size=8,
-        colour="#d55e00",
-        va="top",
-        ha="left"
-    ) +
-    geom_area(mapping=aes(fill="version")) +
-    geom_hline(yintercept=0, colour="#ffffff") +
-    scale_x_date(
-        date_breaks=count_days(downloads_df["date"]),
-        date_labels="%b\n%Y"
-    ) +
-    scale_y_continuous(labels=number_formatter_abs, expand=(0, 0, 0.05, 0)) +
-    scale_fill_brewer(type="qualitative", palette=2, direction=-1) +
-    scale_colour_manual(values = ["none", "none"]) +
-    expand_limits(y=0) +
-    labs(
-        x="",
-        y="Downloads",
-        fill="Version",
-        colour="Version"
-    ) +
-    theme(
-        legend_position="right",
-        panel_grid_minor_y=element_blank(),
-        plot_caption=element_text(size=6, ha="right")
-    ) +
-    guides(
-        fill=guide_legend(byrow=True),
-        colour=False
-    )
-)
+n_versions = downloads_df["version"].n_unique()
+
+for mode in ["light", "dark"]:
+    (
+        ggplot(data = downloads_df) +
+        aes(x="date", y="monthly_count") +
+        geom_vline(
+            data=releases_dates_df_period,
+            mapping=aes(xintercept="created"),
+            linetype="dashed",
+            colour=brand_colour("danger", mode)
+        ) +
+        geom_text(
+            data=releases_dates_df_period,
+            mapping=aes(x="created", y=float("inf"), label="version"),
+            size=8,
+            colour=brand_colour("danger", mode),
+            va="top",
+            ha="left"
+        ) +
+        geom_area(mapping=aes(fill="version")) +
+        geom_hline(yintercept=0, colour=brand_colour("background", mode)) +
+        scale_x_date(
+            date_breaks=count_days(downloads_df["date"]),
+            date_labels="%b\n%Y"
+        ) +
+        scale_y_continuous(labels=number_formatter_abs, expand=(0, 0, 0.05, 0)) +
+        scale_fill_manual(values=brand_ramp(n_versions, mode)) +
+        expand_limits(y=0) +
+        labs(
+            x="",
+            y="Downloads",
+            fill="Version"
+        ) +
+        theme_brand(brand_mode=mode) +
+        theme(
+            legend_position="right",
+            panel_grid_minor_y=element_blank(),
+            plot_caption=element_text(size=6, ha="right")
+        ) +
+        guides(fill=guide_legend(byrow=True))
+    ).show()
 ```
 
 ### Column {width=50%}
 
 ```{python}
-(
-    ggplot(
-        data = assets_releases_df.sort("download_count", descending = True)
-    ) +
-    aes(x="major_minor", y="download_count", fill="assets") +
-    geom_bar(position="stack", stat="identity") +
-    scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
-    labs(x="Version", y="Downloads", fill="Assets") +
-    theme(legend_position="right", panel_grid_minor_y=element_blank()) +
-    facet_grid(rows="type")
-)
+#| renderings: [light, dark]
+assets_plot_data = assets_releases_df \
+    .sort("download_count", descending = True) \
+    .with_columns(
+        pl.col("major_minor").cast(version_enum(assets_releases_df["major_minor"].to_list()))
+    )
+n_assets = assets_plot_data["assets"].n_unique()
+
+for mode in ["light", "dark"]:
+    (
+        ggplot(data = assets_plot_data) +
+        aes(x="major_minor", y="download_count", fill="assets") +
+        geom_bar(position="stack", stat="identity") +
+        scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
+        scale_fill_manual(values=brand_ramp(n_assets, mode)) +
+        labs(x="Version", y="Downloads", fill="Assets") +
+        theme_brand(brand_mode=mode) +
+        theme(legend_position="right", panel_grid_minor_y=element_blank()) +
+        facet_grid(rows="type")
+    ).show()
 ```
 
 # Milestones
@@ -482,41 +540,50 @@ releases_dates_df_period = releases_dates_df \
 :::: {.card title="Issues by Milestone and State"}
 
 ```{python}
-(
-    ggplot(
-        data=issues_wide_df \
-            .filter(
-                ((pl.col("milestone").is_in(["none", "future"])) & pl.col("state").is_in(["open"])) |
-                (pl.col("milestone").str.starts_with("v"))
-            ) \
-            .filter(pl.col("label").is_in(["bug", "enhancement"])) \
-            .sort("state", descending=True) \
-            .with_columns(pl.col("state").cast(pl.datatypes.Categorical))
-    ) +
-    aes(x="milestone") +
-    geom_bar(mapping=aes(fill="state"), position="stack") +
-    geom_label(
-        mapping=aes(
-            label=after_stat("count"),
-            y=stage(after_stat="count", after_scale="y + max(y) * 0.03"),
-        ),
-        stat="count",
-        format_string="{:,}",
-        size=9,
-    ) +
-    scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.06, 0)) +
-    scale_fill_manual(
-        labels=["Opened", "Closed"],
-        values=["#3fb618", "#9954bb"],
-        breaks=["open", "closed"]
-    ) +
-    labs(
-        x="Milestones",
-        y="Number of Issues",
-        fill="",
-        caption='Only issues with labels "bug" and "enhancement" are included.'
-    )
+#| renderings: [light, dark]
+milestone_state_df = issues_wide_df \
+    .filter(
+        ((pl.col("milestone").is_in(["none", "future"])) & pl.col("state").is_in(["open"])) |
+        (pl.col("milestone").str.starts_with("v"))
+    ) \
+    .filter(pl.col("label").is_in(["bug", "enhancement"])) \
+    .sort("state", descending=True) \
+    .with_columns(pl.col("state").cast(pl.datatypes.Categorical))
+
+milestone_state_df = milestone_state_df.with_columns(
+    pl.col("milestone").cast(milestone_enum(milestone_state_df["milestone"].to_list()))
 )
+
+for mode in ["light", "dark"]:
+    (
+        ggplot(data=milestone_state_df) +
+        aes(x="milestone") +
+        geom_bar(mapping=aes(fill="state"), position="stack") +
+        geom_label(
+            mapping=aes(
+                label=after_stat("count"),
+                y=stage(after_stat="count", after_scale="y + max(y) * 0.03"),
+            ),
+            stat="count",
+            format_string="{:,}",
+            size=9,
+            fill=brand_colour("background", mode),
+            colour=brand_colour("foreground", mode),
+        ) +
+        scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.06, 0)) +
+        scale_fill_manual(
+            labels=["Opened", "Closed"],
+            values=[brand_colour("success", mode), brand_colour("warning", mode)],
+            breaks=["open", "closed"]
+        ) +
+        labs(
+            x="Milestones",
+            y="Number of Issues",
+            fill="",
+            caption='Only issues with labels "bug" and "enhancement" are included.'
+        ) +
+        theme_brand(brand_mode=mode)
+    ).show()
 ```
 
 ::::
@@ -545,11 +612,11 @@ milestones_labels_df = issues_wide_df \
         pl.col("milestone").alias("milestone"),
         pl.col("reactions").alias("reactions")
     ) \
-    .explode(["label", "milestone", "reactions"]) \
+    .explode(["label", "milestone", "reactions"], empty_as_null=True) \
     .filter(pl.col("label").is_in(labels_to_exclude).not_()) \
-    .melt(
-        id_vars=["number", "label", "milestone", "reactions"],
-        value_vars=["bug", "enhancement"],
+    .unpivot(
+        index=["number", "label", "milestone", "reactions"],
+        on=["bug", "enhancement"],
         variable_name="type",
         value_name="value"
     ) \
@@ -566,7 +633,78 @@ milestones_labels_df = issues_wide_df \
         pl.col("count").alias("count"),
         pl.col("reactions").sum().alias("count_reactions")
     ) \
-    .explode(["type", "count"])
+    .explode(["type", "count"], empty_as_null=True)
+
+def top_labels_df(sort_by):
+    """Top 25 labels, ranked by `sort_by` then broken out into bug vs enhancement."""
+    return milestones_labels_df \
+        .sort(sort_by, descending=[False, False, True]) \
+        .with_columns(
+            (pl.col("label") + " (" + pl.col("count_label").cast(pl.String) + ")")
+                .str.to_uppercase().cast(pl.datatypes.Categorical)
+        ) \
+        .filter(pl.col("label").is_in(pl.col("label").cat.get_categories().tail(25))) \
+        .with_columns(
+            pl.when(pl.col("type").is_in(["bug"]))
+                .then((pl.col("count")) * -1)
+                .otherwise(pl.col("count"))
+                .alias("count")
+        )
+
+def plot_top_labels(data, mode):
+    """The diverging bug/enhancement bar chart used by both Top 25 tabs."""
+    limit = data["count"].abs().max() + 1
+    return (
+        ggplot(data=data) +
+        aes(x="label", y="count") +
+        geom_col(mapping=aes(fill="type"), width=0.5) +
+        geom_text(
+            data=data \
+                .select(["label", "count_label"]) \
+                .unique() \
+                .with_columns(pl.lit(0).alias("count")),
+            mapping=aes(label="label"),
+            size=5,
+            nudge_x=0.45,
+            colour=brand_colour("foreground", mode)
+        ) +
+        geom_text(
+            data=data \
+                .with_columns(
+                    pl.when(pl.col("type").is_in(["bug"])).then((pl.col("count")) - 0.75).otherwise(pl.col("count") + 0.75).alias("count_type")
+                ),
+            mapping=aes(label="abs(count)", y="count_type", fill="type"),
+            format_string="{:,}",
+            size=5,
+            colour=brand_colour("foreground", mode)
+        ) +
+        scale_x_discrete(expand=(0, 0, 0.05, 0)) +
+        scale_y_continuous(
+            labels=number_formatter,
+            expand=(0, 2, 0, 2),
+            limits=[-limit, limit]
+        ) +
+        scale_fill_manual(
+            labels=to_title_case,
+            values=[brand_colour("danger", mode), brand_colour("secondary", mode)],
+            breaks=["bug", "enhancement"]
+        ) +
+        labs(
+            x="",
+            y="",
+            fill="",
+            caption='Only opened issues with milestone "future" or no milestone are included.'
+        ) +
+        coord_flip() +
+        theme_brand(brand_mode=mode) +
+        theme(
+            axis_line=element_blank(),
+            axis_ticks=element_blank(),
+            axis_text=element_blank(),
+            panel_grid=element_blank(),
+            legend_title=element_blank()
+        )
+    )
 ```
 
 :::: {.card title="Top 25 Labels"}
@@ -576,133 +714,21 @@ milestones_labels_df = issues_wide_df \
 ## By Number of Issues
 
 ```{python}
-milestones_labels_number_df = milestones_labels_df \
-    .sort(["count_label", "count_reactions", "label"], descending=[False, False, True]) \
-    .with_columns(
-        (pl.col("label") + " (" + pl.col("count_label").cast(pl.String) + ")")
-            .str.to_uppercase().cast(pl.datatypes.Categorical)
-    ) \
-    .filter(pl.col("label").is_in(pl.col("label").cat.get_categories().tail(25))) \
-    .with_columns(
-        pl.when(pl.col("type").is_in(["bug"]))
-            .then((pl.col("count")) * -1)
-            .otherwise(pl.col("count"))
-            .alias("count")
-    )
-(
-    ggplot(data=milestones_labels_number_df) +
-    aes(x="label", y="count") +
-    geom_col(mapping=aes(fill="type"), width=0.5) +
-    geom_text(
-        data=milestones_labels_number_df \
-            .select(["label", "count_label"]) \
-            .unique() \
-            .with_columns(pl.lit(0).alias("count")),
-        mapping=aes(label="label"),
-        size=5,
-        nudge_x=0.45
-    ) +
-    geom_text(
-        data=milestones_labels_number_df \
-            .with_columns(
-                pl.when(pl.col("type").is_in(["bug"])).then((pl.col("count")) - 0.75).otherwise(pl.col("count") + 0.75).alias("count_type")
-            ),
-        mapping=aes(label="abs(count)", y="count_type", fill="type"),
-        format_string="{:,}",
-        size=5
-    ) +
-    scale_x_discrete(expand=(0, 0, 0.05, 0)) +
-    scale_y_continuous(
-        labels=number_formatter,
-        expand=(0, 2, 0, 2),
-        limits=[-milestones_labels_number_df['count'].abs().max() + 1, milestones_labels_number_df['count'].abs().max() + 1]
-    ) +
-    scale_fill_manual(
-        labels=to_title_case,
-        values=["#d73a4a", "#a2eeef"],
-        breaks=["bug", "enhancement"]
-    ) +
-    labs(
-        x="",
-        y="",
-        fill="",
-        caption='Only opened issues with milestone "future" or no milestone are included.'
-    ) +
-    coord_flip() +
-    theme(
-        axis_line=element_blank(),
-        axis_ticks=element_blank(),
-        axis_text=element_blank(),
-        panel_grid=element_blank(),
-        legend_title=element_blank()
-    )
-)
+#| renderings: [light, dark]
+milestones_labels_number_df = top_labels_df(["count_label", "count_reactions", "label"])
+
+for mode in ["light", "dark"]:
+    plot_top_labels(milestones_labels_number_df, mode).show()
 ```
 
 ## By Number of Reactions
 
 ```{python}
-milestones_labels_reaction_df = milestones_labels_df \
-    .sort(["count_reactions", "count_label", "label"], descending=[False, False, True]) \
-    .with_columns(
-        (pl.col("label") + " (" + pl.col("count_label").cast(pl.String) + ")")
-            .str.to_uppercase().cast(pl.datatypes.Categorical)
-    ) \
-    .filter(pl.col("label").is_in(pl.col("label").cat.get_categories().tail(25))) \
-    .with_columns(
-        pl.when(pl.col("type").is_in(["bug"]))
-            .then((pl.col("count")) * -1)
-            .otherwise(pl.col("count"))
-            .alias("count")
-    )
-(
-    ggplot(data=milestones_labels_reaction_df) +
-    aes(x="label", y="count") +
-    geom_col(mapping=aes(fill="type"), width=0.5) +
-    geom_text(
-        data=milestones_labels_reaction_df \
-            .select(["label", "count_label"]) \
-            .unique() \
-            .with_columns(pl.lit(0).alias("count")),
-        mapping=aes(label="label"),
-        size=5,
-        nudge_x=0.45
-    ) +
-    geom_text(
-        data=milestones_labels_reaction_df \
-            .with_columns(
-                pl.when(pl.col("type").is_in(["bug"])).then((pl.col("count")) - 0.75).otherwise(pl.col("count") + 0.75).alias("count_type")
-            ),
-        mapping=aes(label="abs(count)", y="count_type", fill="type"),
-        format_string="{:,}",
-        size=5
-    ) +
-    scale_x_discrete(expand=(0, 0, 0.05, 0)) +
-    scale_y_continuous(
-        labels=number_formatter,
-        expand=(0, 2, 0, 2),
-        limits=[-milestones_labels_reaction_df['count'].abs().max() + 1, milestones_labels_reaction_df['count'].abs().max() + 1]
-    ) +
-    scale_fill_manual(
-        labels=to_title_case,
-        values=["#d73a4a", "#a2eeef"],
-        breaks=["bug", "enhancement"]
-    ) +
-    labs(
-        x="",
-        y="",
-        fill="",
-        caption='Only opened issues with milestone "future" or no milestone are included.'
-    ) +
-    coord_flip() +
-    theme(
-        axis_line=element_blank(),
-        axis_ticks=element_blank(),
-        axis_text=element_blank(),
-        panel_grid=element_blank(),
-        legend_title=element_blank()
-    )
-)
+#| renderings: [light, dark]
+milestones_labels_reaction_df = top_labels_df(["count_reactions", "count_label", "label"])
+
+for mode in ["light", "dark"]:
+    plot_top_labels(milestones_labels_reaction_df, mode).show()
 ```
 
 :::::

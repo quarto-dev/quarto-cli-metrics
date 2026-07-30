@@ -2,60 +2,27 @@
 
 set -euo pipefail
 
+# shellcheck source=assets/scripts/_lib.sh
+. "$(dirname "${BASH_SOURCE[0]}")/_lib.sh"
+
 OWNER='quarto-dev'
 REPO='quarto-cli'
 
+SCRIPT='downloads.sh'
 OUTPUT_DIR="data/downloads"
+RELEASES_FILE="data/releases.csv"
 
-# Function to check for API errors (returns 1 if rate limited, 2 for other errors, 0 for success)
-check_api_response() {
-  local response="$1"
-  if echo "${response}" | jq -e '.errors' > /dev/null 2>&1; then
-    error_message=$(echo "${response}" | jq -r '.errors[].message' 2>/dev/null || echo "Unknown error")
-    if echo "${error_message}" | grep -qi "resource.*limit.*exceeded\|rate.*limit\|abuse\|secondary"; then
-      echo "::warning file=assets/scripts/downloads.sh,title=Rate Limited::${error_message}"
-      return 1
-    fi
-    echo "::error file=assets/scripts/downloads.sh,title=GitHub API Error::${error_message}"
-    return 2
-  fi
-  return 0
-}
+mkdir -p data
 
-# Function to make API call with retry and exponential backoff
-make_api_call() {
-  local max_retries=5
-  local retry=0
-  local delay=15
-  local response
-
-  while [ $retry -lt $max_retries ]; do
-    response=$(gh api graphql "$@" 2>&1)
-    check_api_response "${response}"
-    local status=$?
-
-    if [ $status -eq 0 ]; then
-      echo "${response}"
-      return 0
-    elif [ $status -eq 1 ]; then
-      retry=$((retry + 1))
-      echo "::notice::Rate limited. Retry ${retry}/${max_retries} after ${delay}s..." >&2
-      sleep "${delay}"
-      delay=$((delay * 2))
-    else
-      echo "${response}"
-      return 1
-    fi
-  done
-
-  echo "::error file=assets/scripts/downloads.sh,title=Max Retries::Exceeded maximum retries (${max_retries}) due to rate limiting."
-  return 1
-}
-
+# Page size stays at 50: GitHub caps the nodes a single query may request, and
+# 100 releases x 20 assets exceeds it with "Resource limits for this query
+# exceeded". Pagination is cheap now that it is not artificially delayed.
+# shellcheck disable=SC2016  # $owner, $repo and $endCursor are GraphQL variables, not shell ones.
 QUERY='
-query ($owner: String!, $repo: String!, $cursor: String) {
+query ($owner: String!, $repo: String!, $endCursor: String) {
   repository(name: $repo, owner: $owner) {
-    releases(first: 50, after: $cursor) {
+    releases(first: 50, after: $endCursor) {
+      totalCount
       nodes {
         tagName
         createdAt
@@ -76,31 +43,41 @@ query ($owner: String!, $repo: String!, $cursor: String) {
 }
 '
 
-# Check current rate limit status
-echo "Checking GraphQL API rate limit status..."
-gh api rate_limit --jq '.resources.graphql | "Remaining: \(.remaining)/\(.limit), Resets: \(.reset | strftime("%Y-%m-%d %H:%M:%S UTC"))"' || true
+rate_limit_status graphql
 
-RESULTS='[]'
+echo "Fetching releases..."
+RESPONSES=$(gh_graphql_paginate "${SCRIPT}" "${QUERY}" -f owner="${OWNER}" -f repo="${REPO}") || exit 1
 
-PAGE=0
-echo "Fetching page ${PAGE}..."
-RESPONSE=$(make_api_call -f query="${QUERY}" -f owner="${OWNER}" -f repo="${REPO}") || exit 1
-RESULTS=$(echo "${RESULTS}" | jq --argjson response "${RESPONSE}" '. + $response.data.repository.releases.nodes')
+RESULTS=$(echo "${RESPONSES}" | jq '[.[].data.repository.releases.nodes[]]')
 
-CURSOR=$(echo "${RESPONSE}" | jq -r '.data.repository.releases.pageInfo | select(.hasNextPage == true) | .endCursor')
-while [ -n "${CURSOR}" ]; do
-  sleep 15
-  PAGE=$((PAGE + 1))
-  echo "Fetching page ${PAGE} (cursor: ${CURSOR:0:10}...)..."
-  RESPONSE=$(make_api_call -f query="${QUERY}" -f owner="${OWNER}" -f repo="${REPO}" -f cursor="${CURSOR}") || exit 1
-  RESULTS=$(echo "${RESULTS}" | jq --argjson response "${RESPONSE}" '. + $response.data.repository.releases.nodes')
-  CURSOR=$(echo "${RESPONSE}" | jq -r '.data.repository.releases.pageInfo | select(.hasNextPage == true) | .endCursor')
-done
+# A third of the snapshots committed before this script used `gh api
+# --paginate` are truncated at a page boundary: the hand-rolled cursor loop
+# could stop early and still write a partial file, because the only check was
+# that the result was non-empty. Compare against the connection's own
+# totalCount so a short read fails loudly instead of entering the dataset.
+fetched_count=$(echo "${RESULTS}" | jq 'length')
+total_count=$(echo "${RESPONSES}" | jq '.[0].data.repository.releases.totalCount')
+
+if [ "${fetched_count}" -ne "${total_count}" ]; then
+  echo "::error file=assets/scripts/${SCRIPT},title=Incomplete Fetch::Fetched ${fetched_count} releases but the API reports ${total_count}. Refusing to write truncated data."
+  exit 1
+fi
+
+echo "Fetched ${fetched_count} releases (API reports ${total_count})."
+
+# data/releases.csv is a snapshot of the current download counts, so it is
+# rewritten on every run from the same payload as the daily JSON below.
+echo "created,name,is_prerelease,download_count" >"${RELEASES_FILE}"
+echo "${RESULTS}" |
+  jq -r '.[] | .createdAt as $date | .isPrerelease as $isPrerelease | .releaseAssets.nodes[] | [$date, .name, $isPrerelease, .downloadCount] | @csv' \
+    >>"${RELEASES_FILE}"
+
+require_nonempty_csv "${SCRIPT}" "${RELEASES_FILE}"
 
 mkdir -p "${OUTPUT_DIR}/json"
 
 sorted_json_files=$(find "${OUTPUT_DIR}/json" -name "*.json" -type f | sort -r)
-last_json_file=$(head -n 1 <<< "${sorted_json_files}")
+last_json_file=$(head -n 1 <<<"${sorted_json_files}")
 last_date=$(basename "${last_json_file}" .json)
 next_date=$(date -d "${last_date} +1 day" "+%Y-%m-%d")
 current_date=$(date "+%Y-%m-%d" -d "-1 day")
@@ -114,20 +91,15 @@ current_date_epoch=$(date -d "${current_date}" "+%s")
 
 if [ "${next_date_epoch}" -gt "${current_date_epoch}" ]; then
   echo "Today's data already exists."
-else
-  OUTPUT_JSON="${OUTPUT_DIR}/json/${next_date}.json"
-  if [ ! -f "${OUTPUT_JSON}" ]; then
-    echo "Writing JSON to ${OUTPUT_JSON}"
-    echo "${RESULTS}" > "${OUTPUT_JSON}"
-
-    # Validate output has data
-    result_count=$(echo "${RESULTS}" | jq '. | length')
-    if [ "${result_count}" -le 0 ]; then
-      echo "::error file=assets/scripts/downloads.sh,title=Invalid Output::Output file ${OUTPUT_JSON} has no data."
-      exit 1
-    fi
-    echo "Successfully wrote ${result_count} releases to ${OUTPUT_JSON}"
-  else
-    echo "JSON already exists."
-  fi
+  exit 0
 fi
+
+OUTPUT_JSON="${OUTPUT_DIR}/json/${next_date}.json"
+if [ -f "${OUTPUT_JSON}" ]; then
+  echo "JSON already exists."
+  exit 0
+fi
+
+echo "Writing JSON to ${OUTPUT_JSON}"
+echo "${RESULTS}" >"${OUTPUT_JSON}"
+echo "Successfully wrote ${fetched_count} releases to ${OUTPUT_JSON}"

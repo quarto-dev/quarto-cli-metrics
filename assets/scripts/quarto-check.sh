@@ -1,8 +1,21 @@
 #!/usr/bin/env bash
 
+set -euo pipefail
+
 OWNER='quarto-dev'
 REPO='quarto-cli'
 LIMIT=50000
+
+ISSUES_JSON=$(mktemp)
+trap 'rm -f "${ISSUES_JSON}"' EXIT
+
+echo "Fetching issue bodies once for all windows..."
+gh issue list \
+  --repo "${OWNER}/${REPO}" \
+  --state all \
+  --limit ${LIMIT} \
+  --json body,createdAt \
+  >"${ISSUES_JSON}"
 
 calculate_ratio() {
   local date_start=""
@@ -12,12 +25,15 @@ calculate_ratio() {
     date_end="$2"
   fi
   result=$(
-    gh issue list \
-    --repo ${OWNER}/${REPO} \
-    --state all \
-    --limit ${LIMIT} \
-    --json body,createdAt \
-    --jq ".[] | select(.createdAt >= \"${date_start}\") | select(.createdAt < \"${date_end}\") | select(.body | startswith(\"### Bug description\n\")) | if (.body | contains(\"Checking versions of quarto binary dependencies\")) then 1 else 0 end"
+    jq -r \
+      --arg start "${date_start}" \
+      --arg end "${date_end}" \
+      '.[]
+       | select(.createdAt >= $start)
+       | select(.createdAt < $end)
+       | select(.body | startswith("### Bug description\n"))
+       | if (.body | contains("Checking versions of quarto binary dependencies")) then 1 else 0 end' \
+      "${ISSUES_JSON}"
   )
   total=$(echo "${result}" | wc -l)
   count=$(echo "${result}" | grep -c '^1$')

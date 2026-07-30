@@ -1,0 +1,70 @@
+meta:
+  name: Quarto CLI Metrics
+  link: https://github.com/quarto-dev/quarto-cli
+
+logo:
+  small: assets/images/quarto-icon.svg
+
+# Categorical colours are Okabe-Ito, which stays legible under every common
+# form of colour vision deficiency. The dark variants are lightened so they
+# hold contrast against the dark background.
+color:
+  palette:
+    quarto-blue: "#74aadb"
+    quarto-blue-light: "#9cc4e6"
+    orange: "#e69f00"
+    orange-light: "#f2b93d"
+    sky-blue: "#56b4e9"
+    sky-blue-light: "#86caf0"
+    green: "#009e73"
+    green-light: "#28c496"
+    blue: "#0072b2"
+    blue-light: "#4da3d9"
+    vermillion: "#d55e00"
+    vermillion-light: "#f07d23"
+    yellow: "#f0e442"
+    ink: "#1a1d21"
+    paper: "#ffffff"
+  foreground:
+    light: ink
+    dark: "#e9ecef"
+  background:
+    light: paper
+    dark: ink
+  primary:
+    light: quarto-blue
+    dark: quarto-blue-light
+  # Value boxes read these through Bootstrap's bg-* classes, which is what
+  # lets them follow the light/dark toggle. Opened issues are green, closed
+  # issues orange, discussions blue.
+  success:
+    light: green
+    dark: green-light
+  warning:
+    light: orange
+    dark: orange-light
+  info:
+    light: blue
+    dark: blue-light
+  danger:
+    light: vermillion
+    dark: vermillion-light
+  secondary:
+    light: sky-blue
+    dark: sky-blue-light
+
+typography:
+  fonts:
+    - family: Source Sans 3
+      source: bunny
+      weight: [400, 600, 700]
+    - family: JetBrains Mono
+      source: bunny
+      weight: [400]
+  base:
+    family: Source Sans 3
+    line-height: 1.5
+  headings:
+    family: Source Sans 3
+    weight: 600
+  monospace: JetBrains Mono

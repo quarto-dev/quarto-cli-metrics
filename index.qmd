@@ -55,6 +55,26 @@ def number(x):
 def to_title_case(arr):
     return list(map(lambda s: s.title(), arr))
 
+def as_monthly_steps(data, last_date, date_col="date"):
+    """Expand month-start buckets into flat bands spanning each month.
+
+    A monthly count describes an interval, but plotting one point per month
+    makes geom_area ramp from one month's value to the next, so the band
+    between the June and July ticks actually interpolates June into July
+    rather than showing June. Adding a second point at the end of each
+    month's coverage draws every month flat across its own extent instead.
+
+    The final month is still in progress, so its band stops at `last_date`
+    and is visibly shorter than a full one.
+    """
+    ends = data.with_columns(
+        pl.min_horizontal(
+            pl.col(date_col).dt.month_end(),
+            pl.lit(last_date, dtype=pl.Date)
+        ).alias(date_col)
+    )
+    return pl.concat([data, ends]).sort(date_col)
+
 def version_parts(version):
     """("v1.10") -> (1, 10). Used to order versions numerically."""
     return tuple(int(part) for part in version.lstrip("v").split("."))
@@ -432,10 +452,16 @@ Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
 #| fig-alt: "Stacked area chart of monthly Quarto CLI downloads by minor version, with dashed vertical lines marking each stable release."
 # major_minor must be read as text: left to inference it becomes a float,
 # which silently merges 1.10 into 1.1.
-downloads_df = pl.read_csv(
+downloads_raw = pl.read_csv(
     source="data/downloads-tidy.csv",
     schema_overrides={"major_minor": pl.Utf8}
-) \
+)
+
+# The snapshot the newest month was measured on, so its band can stop there
+# rather than running to a month end that has not happened yet.
+downloads_period_end = downloads_raw["date"].str.to_date("%Y-%m-%d").max()
+
+downloads_df = downloads_raw \
     .with_columns(
         pl.col("date").str.replace("-[0-9]{2}$", "-01").str.strptime(pl.Date, "%Y-%m-%d"),
         pl.col("type").cast(pl.Enum(["RELEASE", "PRE-RELEASE"]))
@@ -459,6 +485,9 @@ downloads_df = pl.DataFrame({"date": downloads_df["date"].unique()}) \
         pl.col("version").cast(downloads_versions)
     ) \
     .sort("date", "version")
+
+# Each row is a month's downloads, so draw it as a band across that month.
+downloads_df = as_monthly_steps(downloads_df, downloads_period_end)
 
 releases_dates_df_period = releases_dates_df \
     .filter(pl.col("created") >= downloads_df['date'].min() - datetime.timedelta(days=7)) \

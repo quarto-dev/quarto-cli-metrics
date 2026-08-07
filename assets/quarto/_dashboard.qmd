@@ -130,9 +130,18 @@ counts_plot_data = (
 # band across that month rather than as a point on the 1st. Daily pages are
 # left alone: a one-day ramp is not worth doubling the points for.
 if is_year:
+    # A period with no activity at all has no maximum to end the band on, so
+    # fall back to the render date.
     counts_period_end = max(
-        issues_df_period["date"].max().date(),
-        discussions_df_period["createdAt"].max().date()
+        (
+            value.date()
+            for value in [
+                issues_df_period["date"].max(),
+                discussions_df_period["createdAt"].max()
+            ]
+            if value is not None
+        ),
+        default=now.date()
     )
     counts_plot_data = as_monthly_steps(counts_plot_data, counts_period_end)
 

@@ -101,6 +101,8 @@ def milestone_enum(values):
     return pl.Enum(versions + trailing)
 
 def count_days(date):
+    if date.is_empty():
+        return "1 day"
     num_days = (date.max() - date.min()).days
     if num_days <= 7:
         return "1 day"
@@ -136,7 +138,9 @@ def get_issues_counts(df):
         )
     if ic_counts.shape[0] == 0:
         ic_counts = 0
-        time_closed = ""
+        # An inline expression that evaluates to an empty string is left as its
+        # own source text by Quarto, so say NA rather than nothing.
+        time_closed = "Average time to close (days): NA"
     else:
         ic_counts = ic_counts.item()
         time_closed = "Average time to close (days): " \
@@ -163,7 +167,7 @@ def get_discussions_counts(df):
 
     if do_counts.shape[0] == 0:
         do_counts = 0
-        time_replied = ""
+        time_replied = "Average time to reply (days): NA"
     else:
         do_counts = do_counts.item()
         time_replied = "Average time to reply (days): " \
@@ -246,17 +250,21 @@ releases_dates_df = releases_df \
 ```{python}
 #| include: false
 is_year = False
-issues_df_period = issues_df.filter(pl.col("date") >= now - datetime.timedelta(days=7))
-discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=7))
-releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= now - datetime.timedelta(days=7))
+period_offset = relativedelta(weeks=1)
+period_start = now - period_offset
+prev_start = period_start - period_offset
+
+issues_df_period = issues_df.filter(pl.col("date") >= period_start)
+discussions_df_period = discussions_df.filter(pl.col("createdAt") >= period_start)
+releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= period_start)
 
 issues_df_period_prev = issues_df.filter(
-    pl.col("date") >= issues_df_period["date"].min() - relativedelta(weeks=1),
-    pl.col("date") <= issues_df_period["date"].max() - relativedelta(weeks=1)
+    pl.col("date") >= prev_start,
+    pl.col("date") < period_start
 )
 discussions_df_period_prev = discussions_df.filter(
-    pl.col("createdAt") >= discussions_df_period["createdAt"].min() - relativedelta(weeks=1),
-    pl.col("createdAt") <= discussions_df_period["createdAt"].max() - relativedelta(weeks=1)
+    pl.col("createdAt") >= prev_start,
+    pl.col("createdAt") < period_start
 )
 ```
 
@@ -267,17 +275,21 @@ discussions_df_period_prev = discussions_df.filter(
 ```{python}
 #| include: false
 is_year = False
-issues_df_period = issues_df.filter(pl.col("date") >= now - datetime.timedelta(days=30))
-discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=30))
-releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= now - datetime.timedelta(days=30))
+period_offset = relativedelta(months=1)
+period_start = now - period_offset
+prev_start = period_start - period_offset
+
+issues_df_period = issues_df.filter(pl.col("date") >= period_start)
+discussions_df_period = discussions_df.filter(pl.col("createdAt") >= period_start)
+releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= period_start)
 
 issues_df_period_prev = issues_df.filter(
-    pl.col("date") >= issues_df_period["date"].min() - relativedelta(months=1),
-    pl.col("date") <= issues_df_period["date"].max() - relativedelta(months=1)
+    pl.col("date") >= prev_start,
+    pl.col("date") < period_start
 )
 discussions_df_period_prev = discussions_df.filter(
-    pl.col("createdAt") >= discussions_df_period["createdAt"].min() - relativedelta(months=1),
-    pl.col("createdAt") <= discussions_df_period["createdAt"].max() - relativedelta(months=1)
+    pl.col("createdAt") >= prev_start,
+    pl.col("createdAt") < period_start
 )
 ```
 
@@ -288,18 +300,21 @@ discussions_df_period_prev = discussions_df.filter(
 ```{python}
 #| include: false
 is_year = True
-issues_df_period = issues_df.filter(pl.col("date") >= now - datetime.timedelta(days=365))
-discussions_df_period = discussions_df.filter(pl.col("createdAt") >= now - datetime.timedelta(days=365))
-releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= now - datetime.timedelta(days=365))
+period_offset = relativedelta(years=1)
+period_start = now - period_offset
+prev_start = period_start - period_offset
+
+issues_df_period = issues_df.filter(pl.col("date") >= period_start)
+discussions_df_period = discussions_df.filter(pl.col("createdAt") >= period_start)
+releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= period_start)
 
 issues_df_period_prev = issues_df.filter(
-    pl.col("date") >= issues_df_period["date"].min() - relativedelta(years=1),
-    pl.col("date") <= issues_df_period["date"].max() - relativedelta(years=1)
+    pl.col("date") >= prev_start,
+    pl.col("date") < period_start
 )
-
 discussions_df_period_prev = discussions_df.filter(
-    pl.col("createdAt") >= discussions_df_period["createdAt"].min() - relativedelta(years=1),
-    pl.col("createdAt") <= discussions_df_period["createdAt"].max() - relativedelta(years=1)
+    pl.col("createdAt") >= prev_start,
+    pl.col("createdAt") < period_start
 )
 ```
 

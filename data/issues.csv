@@ -7943,6 +7943,7 @@ number,created,closed,state,label,milestone,reactions
 5964,2023-06-18t18:01:29z,2023-12-12t18:21:26z,closed,bug,v1.4,0
 5964,2023-06-18t18:01:29z,2023-12-12t18:21:26z,closed,triaged-to,v1.4,0
 5961,2023-06-18t13:32:41z,null,open,enhancement,future,21
+5961,2023-06-18t13:32:41z,null,open,accessibility,future,21
 5961,2023-06-18t13:32:41z,null,open,websites,future,21
 5961,2023-06-18t13:32:41z,null,open,html,future,21
 5961,2023-06-18t13:32:41z,null,open,themes,future,21

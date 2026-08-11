@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+14757,2026-08-10t00:56:49z,null,open,bug,none,0
+14757,2026-08-10t00:56:49z,null,open,websites,none,0
 14756,2026-08-08t13:11:08z,null,open,enhancement,none,0
 14756,2026-08-08t13:11:08z,null,open,websites,none,0
 14756,2026-08-08t13:11:08z,null,open,dashboards,none,0
@@ -5023,10 +5025,10 @@ number,created,closed,state,label,milestone,reactions
 9181,2024-03-24t21:12:47z,2024-03-25t03:51:35z,closed,support,none,0
 9179,2024-03-24t16:01:49z,2024-04-10t17:21:34z,closed,bug,v1.5,0
 9179,2024-03-24t16:01:49z,2024-04-10t17:21:34z,closed,docusaurus,v1.5,0
-9178,2024-03-24t11:51:43z,null,open,bug,future,6
-9178,2024-03-24t11:51:43z,null,open,accessibility,future,6
-9178,2024-03-24t11:51:43z,null,open,diagrams-mermaid,future,6
-9178,2024-03-24t11:51:43z,null,open,themes,future,6
+9178,2024-03-24t11:51:43z,null,open,bug,future,7
+9178,2024-03-24t11:51:43z,null,open,accessibility,future,7
+9178,2024-03-24t11:51:43z,null,open,diagrams-mermaid,future,7
+9178,2024-03-24t11:51:43z,null,open,themes,future,7
 9176,2024-03-23t17:23:55z,2024-03-23t18:06:47z,closed,editors,none,0
 9174,2024-03-23t16:34:30z,2024-03-23t16:44:47z,closed,support,none,0
 9171,2024-03-23t07:23:40z,2024-06-05t19:36:21z,closed,bug,v1.5,0
@@ -6778,10 +6780,10 @@ number,created,closed,state,label,milestone,reactions
 7325,2023-10-23t09:14:09z,null,open,bug,future,1
 7325,2023-10-23t09:14:09z,null,open,latex,future,1
 7324,2023-10-23t05:13:43z,2023-10-23t05:59:38z,closed,duplicate,none,0
-7321,2023-10-22t20:23:12z,null,open,bug,future,11
-7321,2023-10-22t20:23:12z,null,open,crossref,future,11
-7321,2023-10-22t20:23:12z,null,open,tables,future,11
-7321,2023-10-22t20:23:12z,null,open,docx,future,11
+7321,2023-10-22t20:23:12z,null,open,bug,future,12
+7321,2023-10-22t20:23:12z,null,open,crossref,future,12
+7321,2023-10-22t20:23:12z,null,open,tables,future,12
+7321,2023-10-22t20:23:12z,null,open,docx,future,12
 7319,2023-10-22t11:12:07z,2023-10-29t21:21:52z,closed,bug,v1.4,0
 7319,2023-10-22t11:12:07z,2023-10-29t21:21:52z,closed,books,v1.4,0
 7319,2023-10-22t11:12:07z,2023-10-29t21:21:52z,closed,triaged-to,v1.4,0

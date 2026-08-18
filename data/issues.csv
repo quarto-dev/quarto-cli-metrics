@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+14782,2026-08-17t12:59:24z,null,open,bug,none,0
+14782,2026-08-17t12:59:24z,null,open,needs-repro,none,0
 14778,2026-08-15t13:12:04z,null,open,bug,none,0
 14775,2026-08-14t17:38:46z,null,open,bug,none,0
 14774,2026-08-13t21:24:49z,null,open,bug,none,0
@@ -5156,9 +5158,9 @@ number,created,closed,state,label,milestone,reactions
 9073,2024-03-14t10:51:24z,2024-03-14t11:59:17z,closed,bug,v1.5,0
 9073,2024-03-14t10:51:24z,2024-03-14t11:59:17z,closed,tables,v1.5,0
 9070,2024-03-13t22:53:43z,null,open,maintenance,future,0
-9069,2024-03-13t22:52:24z,null,open,enhancement,future,1
-9069,2024-03-13t22:52:24z,null,open,extensions,future,1
-9069,2024-03-13t22:52:24z,null,open,file-systems,future,1
+9069,2024-03-13t22:52:24z,null,open,enhancement,future,2
+9069,2024-03-13t22:52:24z,null,open,extensions,future,2
+9069,2024-03-13t22:52:24z,null,open,file-systems,future,2
 9067,2024-03-13t20:37:13z,2024-03-14t13:42:07z,closed,third-party,v1.5,1
 9067,2024-03-13t20:37:13z,2024-03-14t13:42:07z,closed,engines-jupyter,v1.5,1
 9067,2024-03-13t20:37:13z,2024-03-14t13:42:07z,closed,vscode,v1.5,1

@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone,reactions
+14786,2026-08-18t18:18:26z,null,open,enhancement,none,0
+14786,2026-08-18t18:18:26z,null,open,metadata,none,0
+14783,2026-08-18t07:13:26z,null,open,bug,none,0
+14783,2026-08-18t07:13:26z,null,open,extensions,none,0
+14783,2026-08-18t07:13:26z,null,open,preview,none,0
+14783,2026-08-18t07:13:26z,null,open,brand,none,0
 14782,2026-08-17t12:59:24z,null,open,bug,none,0
 14782,2026-08-17t12:59:24z,null,open,needs-repro,none,0
 14778,2026-08-15t13:12:04z,null,open,bug,none,0

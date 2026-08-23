@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone,reactions
+14798,2026-08-22t19:40:24z,null,open,enhancement,none,0
 14796,2026-08-21t21:58:59z,null,open,documentation,none,0
 14795,2026-08-21t21:46:50z,null,open,bug,none,0
 14794,2026-08-21t18:38:26z,null,open,documentation,none,1
@@ -5512,8 +5513,8 @@ number,created,closed,state,label,milestone,reactions
 8711,2024-02-12t23:01:01z,2024-02-16t18:14:44z,closed,tables,v1.5,0
 8711,2024-02-12t23:01:01z,2024-02-16t18:14:44z,closed,triaged-to,v1.5,0
 8711,2024-02-12t23:01:01z,2024-02-16t18:14:44z,closed,engines-knitr,v1.5,0
-8710,2024-02-12t22:45:02z,null,open,enhancement,future,3
-8710,2024-02-12t22:45:02z,null,open,typst,future,3
+8710,2024-02-12t22:45:02z,null,open,enhancement,future,4
+8710,2024-02-12t22:45:02z,null,open,typst,future,4
 8708,2024-02-12t18:17:22z,2024-02-13t14:41:25z,closed,bug,v1.5,0
 8707,2024-02-12t17:36:44z,null,open,epic,future,0
 8706,2024-02-12t17:17:13z,null,open,enhancement,v1.11,0

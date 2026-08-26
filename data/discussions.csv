@@ -1,6 +1,6 @@
 number,createdAt,closed,isAnswered,answerChosenAt,category,repliedAt
-7496,2023-11-06T22:35:39Z,true,false,null,Q&A,2023-11-06T22:44:38Z
-14799,2026-08-23T02:22:20Z,false,false,null,Q&A,2026-08-23T07:31:46Z
+7496,2023-11-06T22:35:39Z,true,true,2026-08-25T13:17:32Z,Q&A,2023-11-06T22:44:38Z
+14799,2026-08-23T02:22:20Z,false,true,2026-08-25T20:58:15Z,Q&A,2026-08-23T07:31:46Z
 14802,2026-08-24T09:24:42Z,false,false,null,Q&A,2026-08-24T09:38:16Z
 14797,2026-08-22T18:50:01Z,false,null,null,Show and Tell,null
 14792,2026-08-21T16:31:36Z,false,false,null,Q&A,2026-08-21T16:36:43Z

@@ -75,9 +75,9 @@ number,created,closed,state,label,milestone,reactions
 14751,2026-08-04t14:04:14z,null,open,maintenance,none,0
 14749,2026-08-03t23:21:03z,2026-08-04t12:47:54z,closed,bug,none,0
 14749,2026-08-03t23:21:03z,2026-08-04t12:47:54z,closed,needs-repro,none,0
-14741,2026-07-30t09:38:51z,null,open,bug,none,0
-14741,2026-07-30t09:38:51z,null,open,latex,none,0
-14741,2026-07-30t09:38:51z,null,open,regression,none,0
+14741,2026-07-30t09:38:51z,2026-08-26t14:28:26z,closed,bug,none,0
+14741,2026-07-30t09:38:51z,2026-08-26t14:28:26z,closed,latex,none,0
+14741,2026-07-30t09:38:51z,2026-08-26t14:28:26z,closed,regression,none,0
 14737,2026-07-28t20:11:47z,null,open,enhancement,future,0
 14737,2026-07-28t20:11:47z,null,open,crossref,future,0
 14735,2026-07-27t20:25:15z,2026-07-28t12:09:24z,closed,bug,v1.11,1
@@ -7592,8 +7592,8 @@ number,created,closed,state,label,milestone,reactions
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,bug,v1.4,0
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,triaged-to,v1.4,0
 6520,2023-08-14t19:28:02z,2023-12-13t18:22:46z,closed,includes,v1.4,0
-6518,2023-08-14t16:54:22z,null,open,epic,future,20
-6518,2023-08-14t16:54:22z,null,open,files,future,20
+6518,2023-08-14t16:54:22z,null,open,epic,future,21
+6518,2023-08-14t16:54:22z,null,open,files,future,21
 6516,2023-08-14t10:31:28z,2023-08-14t16:05:44z,closed,enhancement,v1.4,0
 6516,2023-08-14t10:31:28z,2023-08-14t16:05:44z,closed,ojs-engine,v1.4,0
 6509,2023-08-13t04:22:56z,null,open,enhancement,future,2

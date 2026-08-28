@@ -1,4 +1,15 @@
 number,created,closed,state,label,milestone,reactions
+14819,2026-08-27t21:55:11z,null,open,bug,none,0
+14819,2026-08-27t21:55:11z,null,open,accessibility,none,0
+14819,2026-08-27t21:55:11z,null,open,dashboards,none,0
+14818,2026-08-27t21:55:04z,null,open,bug,none,0
+14818,2026-08-27t21:55:04z,null,open,dashboards,none,0
+14817,2026-08-27t20:42:28z,null,open,bug,none,0
+14817,2026-08-27t20:42:28z,null,open,accessibility,none,0
+14814,2026-08-27t10:59:18z,null,open,enhancement,none,0
+14814,2026-08-27t10:59:18z,null,open,latex,none,0
+14814,2026-08-27t10:59:18z,null,open,engines-knitr,none,0
+14814,2026-08-27t10:59:18z,null,open,figures,none,0
 14810,2026-08-25t21:17:23z,null,open,bug,none,0
 14810,2026-08-25t21:17:23z,null,open,accessibility,none,0
 14810,2026-08-25t21:17:23z,null,open,listings,none,0
@@ -59,8 +70,8 @@ number,created,closed,state,label,milestone,reactions
 14765,2026-08-11t22:20:36z,null,open,diagrams-mermaid,none,0
 14761,2026-08-11t11:25:24z,null,open,bug,none,0
 14761,2026-08-11t11:25:24z,null,open,brand,none,0
-14757,2026-08-10t00:56:49z,null,open,bug,none,0
-14757,2026-08-10t00:56:49z,null,open,websites,none,0
+14757,2026-08-10t00:56:49z,null,open,bug,none,1
+14757,2026-08-10t00:56:49z,null,open,websites,none,1
 14756,2026-08-08t13:11:08z,null,open,enhancement,none,0
 14756,2026-08-08t13:11:08z,null,open,websites,none,0
 14756,2026-08-08t13:11:08z,null,open,dashboards,none,0

@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+14834,2026-08-31t19:59:07z,null,open,bug,none,0
+14834,2026-08-31t19:59:07z,null,open,engines-julia,none,0
 14829,2026-08-28t17:11:36z,null,open,bug,none,0
 14829,2026-08-28t17:11:36z,null,open,accessibility,none,0
 14829,2026-08-28t17:11:36z,null,open,dashboards,none,0
@@ -146,10 +148,10 @@ number,created,closed,state,label,milestone,reactions
 14684,2026-07-13t23:56:11z,null,open,accessibility,v1.11,0
 14684,2026-07-13t23:56:11z,null,open,dashboards,v1.11,0
 14684,2026-07-13t23:56:11z,null,open,html,v1.11,0
-14683,2026-07-13t20:55:36z,2026-07-21t14:11:52z,closed,bug,hot-fix,0
-14683,2026-07-13t20:55:36z,2026-07-21t14:11:52z,closed,backport,hot-fix,0
-14683,2026-07-13t20:55:36z,2026-07-21t14:11:52z,closed,regression,hot-fix,0
-14683,2026-07-13t20:55:36z,2026-07-21t14:11:52z,closed,preview,hot-fix,0
+14683,2026-07-13t20:55:36z,2026-07-21t14:11:52z,closed,bug,hot-fix,1
+14683,2026-07-13t20:55:36z,2026-07-21t14:11:52z,closed,backport,hot-fix,1
+14683,2026-07-13t20:55:36z,2026-07-21t14:11:52z,closed,regression,hot-fix,1
+14683,2026-07-13t20:55:36z,2026-07-21t14:11:52z,closed,preview,hot-fix,1
 14679,2026-07-13t17:17:02z,null,open,bug,none,0
 14679,2026-07-13t17:17:02z,null,open,accessibility,none,0
 14679,2026-07-13t17:17:02z,null,open,html,none,0
@@ -557,9 +559,9 @@ number,created,closed,state,label,milestone,reactions
 14281,2026-03-29t23:18:43z,2026-03-31t13:46:19z,closed,engines-jupyter,v1.10,1
 14278,2026-03-27t16:08:59z,null,open,bug,v1.11,0
 14278,2026-03-27t16:08:59z,null,open,typst,v1.11,0
-14276,2026-03-27t10:01:02z,null,open,enhancement,none,0
-14276,2026-03-27t10:01:02z,null,open,books,none,0
-14276,2026-03-27t10:01:02z,null,open,llms-txt,none,0
+14276,2026-03-27t10:01:02z,null,open,enhancement,v1.11,0
+14276,2026-03-27t10:01:02z,null,open,books,v1.11,0
+14276,2026-03-27t10:01:02z,null,open,llms-txt,v1.11,0
 14270,2026-03-25t20:28:58z,null,open,enhancement,v1.11,1
 14270,2026-03-25t20:28:58z,null,open,books,v1.11,1
 14270,2026-03-25t20:28:58z,null,open,typst,v1.11,1
@@ -4284,8 +4286,8 @@ number,created,closed,state,label,milestone,reactions
 10017,2024-06-14t18:39:38z,2024-06-14t18:50:10z,closed,duplicate,none,0
 10015,2024-06-14t16:52:30z,null,open,documentation,future,0
 10015,2024-06-14t16:52:30z,null,open,metadata,future,0
-10014,2024-06-14t15:47:11z,null,open,bug,future,0
-10014,2024-06-14t15:47:11z,null,open,books,future,0
+10014,2024-06-14t15:47:11z,null,open,bug,v1.11,0
+10014,2024-06-14t15:47:11z,null,open,books,v1.11,0
 10013,2024-06-14t15:09:50z,2024-06-14t15:32:24z,closed,bug,none,0
 10013,2024-06-14t15:09:50z,2024-06-14t15:32:24z,closed,websites,none,0
 10009,2024-06-14t11:29:12z,2024-06-29t01:54:02z,closed,bug,none,0

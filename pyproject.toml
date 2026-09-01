@@ -8,6 +8,6 @@ dependencies = [
     "jupyter>=1.1.1",
     "plotnine>=0.15.7",
     "polars>=1.43.1",
-    "pyarrow>=25.0.0",
+    "pyarrow>=25.0.1",
     "pyfonts>=1.4.1",
 ]

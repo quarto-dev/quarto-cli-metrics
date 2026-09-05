@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+14850,2026-09-04t12:36:02z,null,open,enhancement,none,0
+14850,2026-09-04t12:36:02z,null,open,engines-jupyter,none,0
 14846,2026-09-03t09:05:12z,null,open,enhancement,none,0
 14846,2026-09-03t09:05:12z,null,open,crossref,none,0
 14846,2026-09-03t09:05:12z,null,open,tables,none,0
@@ -72,8 +74,9 @@ number,created,closed,state,label,milestone,reactions
 14793,2026-08-21t18:02:54z,null,open,html,none,0
 14793,2026-08-21t18:02:54z,null,open,templates,none,0
 14791,2026-08-20t21:44:46z,2026-08-20t21:51:18z,closed,duplicate,none,0
-14789,2026-08-20t12:35:36z,null,open,bug,none,0
-14789,2026-08-20t12:35:36z,null,open,needs-repro,none,0
+14789,2026-08-20t12:35:36z,2026-09-04t09:00:30z,closed,bug,none,0
+14789,2026-08-20t12:35:36z,2026-09-04t09:00:30z,closed,needs-repro,none,0
+14789,2026-08-20t12:35:36z,2026-09-04t09:00:30z,closed,stale,none,0
 14788,2026-08-20t05:42:40z,null,open,bug,none,0
 14788,2026-08-20t05:42:40z,null,open,pandoc,none,0
 14786,2026-08-18t18:18:26z,null,open,enhancement,none,0

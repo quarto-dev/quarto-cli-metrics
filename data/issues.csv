@@ -1,9 +1,12 @@
 number,created,closed,state,label,milestone,reactions
+14875,2026-09-09t18:17:01z,null,open,bug,none,0
+14872,2026-09-09t11:05:10z,null,open,enhancement,none,0
+14872,2026-09-09t11:05:10z,null,open,engines-knitr,none,0
 14868,2026-09-08t15:54:28z,null,open,bug,none,0
 14868,2026-09-08t15:54:28z,null,open,accessibility,none,0
 14868,2026-09-08t15:54:28z,null,open,themes,none,0
-14865,2026-09-08t13:36:50z,null,open,bug,v1.11,1
-14865,2026-09-08t13:36:50z,null,open,preview,v1.11,1
+14865,2026-09-08t13:36:50z,2026-09-09t09:54:33z,closed,bug,v1.11,1
+14865,2026-09-08t13:36:50z,2026-09-09t09:54:33z,closed,preview,v1.11,1
 14857,2026-09-07t13:48:53z,2026-09-07t15:59:29z,closed,installers,hot-fix,0
 14850,2026-09-04t12:36:02z,null,open,enhancement,none,0
 14850,2026-09-04t12:36:02z,null,open,engines-jupyter,none,0

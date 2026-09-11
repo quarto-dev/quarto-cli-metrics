@@ -1,4 +1,5 @@
 number,created,closed,state,label,milestone,reactions
+14879,2026-09-10t22:17:22z,null,open,documentation,none,0
 14875,2026-09-09t18:17:01z,null,open,bug,none,0
 14872,2026-09-09t11:05:10z,null,open,enhancement,none,0
 14872,2026-09-09t11:05:10z,null,open,engines-knitr,none,0
@@ -665,7 +666,7 @@ number,created,closed,state,label,milestone,reactions
 14202,2026-03-12t18:12:44z,2026-03-13t14:02:49z,closed,windows,v1.10,0
 14202,2026-03-12t18:12:44z,2026-03-13t14:02:49z,closed,typst,v1.10,0
 14202,2026-03-12t18:12:44z,2026-03-13t14:02:49z,closed,lua,v1.10,0
-14201,2026-03-12t17:44:28z,null,open,maintenance,none,1
+14201,2026-03-12t17:44:28z,2026-09-10t09:20:13z,closed,maintenance,none,1
 14198,2026-03-12t14:47:11z,2026-03-12t17:04:25z,closed,enhancement,v1.9,0
 14195,2026-03-11t09:41:54z,2026-03-21t08:34:31z,closed,enhancement,future,1
 14195,2026-03-11t09:41:54z,2026-03-21t08:34:31z,closed,upstream,future,1
@@ -1117,8 +1118,8 @@ number,created,closed,state,label,milestone,reactions
 13704,2025-11-18t12:24:25z,2026-02-13t18:55:12z,closed,linux,v1.9,0
 13698,2025-11-17t15:23:56z,null,open,enhancement,v1.11,0
 13698,2025-11-17t15:23:56z,null,open,typst,v1.11,0
-13696,2025-11-17t09:44:49z,null,open,enhancement,v1.11,0
-13696,2025-11-17t09:44:49z,null,open,lua,v1.11,0
+13696,2025-11-17t09:44:49z,null,open,enhancement,v1.11,1
+13696,2025-11-17t09:44:49z,null,open,lua,v1.11,1
 13694,2025-11-16t16:38:52z,2025-11-19t12:17:43z,closed,bug,v1.9,0
 13694,2025-11-16t16:38:52z,2025-11-19t12:17:43z,closed,regression,v1.9,0
 13694,2025-11-16t16:38:52z,2025-11-19t12:17:43z,closed,html,v1.9,0
@@ -8031,7 +8032,7 @@ number,created,closed,state,label,milestone,reactions
 6012,2023-06-23t09:54:42z,2024-09-05t18:26:36z,closed,enhancement,v1.6,0
 6012,2023-06-23t09:54:42z,2024-09-05t18:26:36z,closed,revealjs,v1.6,0
 6012,2023-06-23t09:54:42z,2024-09-05t18:26:36z,closed,shortcodes,v1.6,0
-6011,2023-06-23t08:29:30z,null,open,enhancement,v1.11,3
+6011,2023-06-23t08:29:30z,null,open,enhancement,v1.11,4
 6008,2023-06-22t13:31:23z,2023-06-27t14:59:04z,closed,bug,v1.4,0
 6008,2023-06-22t13:31:23z,2023-06-27t14:59:04z,closed,third-party,v1.4,0
 6008,2023-06-22t13:31:23z,2023-06-27t14:59:04z,closed,engines-knitr,v1.4,0
@@ -11363,9 +11364,9 @@ number,created,closed,state,label,milestone,reactions
 1301,2022-07-06t17:21:49z,2022-07-20t16:43:29z,closed,none,1.0 chores,0
 1300,2022-07-06t17:21:08z,2022-07-09t12:51:25z,closed,none,v1.0,0
 1299,2022-07-06t17:16:41z,2022-07-09t12:51:32z,closed,bug,v1.0,0
-1328,2022-07-06t15:15:58z,null,open,enhancement,future,19
-1328,2022-07-06t15:15:58z,null,open,revealjs,future,19
-1328,2022-07-06t15:15:58z,null,open,callouts,future,19
+1328,2022-07-06t15:15:58z,null,open,enhancement,future,20
+1328,2022-07-06t15:15:58z,null,open,revealjs,future,20
+1328,2022-07-06t15:15:58z,null,open,callouts,future,20
 1297,2022-07-06t14:58:25z,2022-07-06t17:06:04z,closed,bug,none,0
 1296,2022-07-06t13:47:06z,2023-02-10t09:49:00z,closed,bug,future,0
 1296,2022-07-06t13:47:06z,2023-02-10t09:49:00z,closed,needs-repro,future,0

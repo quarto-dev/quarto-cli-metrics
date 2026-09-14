@@ -2297,9 +2297,9 @@ number,created,closed,state,label,milestone,reactions
 12286,2025-03-13t20:05:08z,2025-04-01t14:54:45z,closed,publishing-github,v1.7,0
 12280,2025-03-13t14:44:35z,2025-03-13t17:01:11z,closed,support,none,0
 12275,2025-03-12t23:33:09z,2025-03-13t07:21:21z,closed,support,none,0
-12274,2025-03-12t21:33:38z,null,open,enhancement,future,0
-12274,2025-03-12t21:33:38z,null,open,revealjs,future,0
-12274,2025-03-12t21:33:38z,null,open,video,future,0
+12274,2025-03-12t21:33:38z,null,open,enhancement,future,1
+12274,2025-03-12t21:33:38z,null,open,revealjs,future,1
+12274,2025-03-12t21:33:38z,null,open,video,future,1
 12270,2025-03-12t10:44:18z,2025-03-14t16:57:34z,closed,bug,v1.7,0
 12270,2025-03-12t10:44:18z,2025-03-14t16:57:34z,closed,engines-julia,v1.7,0
 12270,2025-03-12t10:44:18z,2025-03-14t16:57:34z,closed,triaged-to,v1.7,0

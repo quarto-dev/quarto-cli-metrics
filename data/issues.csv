@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+14891,2026-09-14t16:39:53z,null,open,bug,none,0
+14891,2026-09-14t16:39:53z,null,open,brand,none,0
+14890,2026-09-14t16:12:48z,null,open,bug,none,0
+14887,2026-09-14t12:51:04z,2026-09-14t12:56:25z,closed,support,none,0
 14883,2026-09-11t20:05:52z,null,open,bug,none,0
 14883,2026-09-11t20:05:52z,null,open,typst,none,0
 14883,2026-09-11t20:05:52z,null,open,brand,none,0
@@ -6,9 +10,9 @@ number,created,closed,state,label,milestone,reactions
 14882,2026-09-11t19:43:36z,null,open,revealjs,none,0
 14882,2026-09-11t19:43:36z,null,open,html,none,0
 14882,2026-09-11t19:43:36z,null,open,brand,none,0
-14879,2026-09-10t22:17:22z,null,open,bug,v1.11,0
-14879,2026-09-10t22:17:22z,null,open,websites,v1.11,0
-14879,2026-09-10t22:17:22z,null,open,books,v1.11,0
+14879,2026-09-10t22:17:22z,2026-09-14t13:49:29z,closed,bug,v1.11,0
+14879,2026-09-10t22:17:22z,2026-09-14t13:49:29z,closed,websites,v1.11,0
+14879,2026-09-10t22:17:22z,2026-09-14t13:49:29z,closed,books,v1.11,0
 14875,2026-09-09t18:17:01z,null,open,bug,none,0
 14872,2026-09-09t11:05:10z,null,open,enhancement,none,0
 14872,2026-09-09t11:05:10z,null,open,engines-knitr,none,0
@@ -601,9 +605,9 @@ number,created,closed,state,label,milestone,reactions
 14281,2026-03-29t23:18:43z,2026-03-31t13:46:19z,closed,engines-jupyter,v1.10,1
 14278,2026-03-27t16:08:59z,null,open,bug,v1.11,0
 14278,2026-03-27t16:08:59z,null,open,typst,v1.11,0
-14276,2026-03-27t10:01:02z,null,open,enhancement,v1.11,0
-14276,2026-03-27t10:01:02z,null,open,books,v1.11,0
-14276,2026-03-27t10:01:02z,null,open,llms-txt,v1.11,0
+14276,2026-03-27t10:01:02z,2026-09-14t13:49:30z,closed,enhancement,v1.11,0
+14276,2026-03-27t10:01:02z,2026-09-14t13:49:30z,closed,books,v1.11,0
+14276,2026-03-27t10:01:02z,2026-09-14t13:49:30z,closed,llms-txt,v1.11,0
 14270,2026-03-25t20:28:58z,null,open,enhancement,v1.11,1
 14270,2026-03-25t20:28:58z,null,open,books,v1.11,1
 14270,2026-03-25t20:28:58z,null,open,typst,v1.11,1
@@ -4216,8 +4220,8 @@ number,created,closed,state,label,milestone,reactions
 10118,2024-06-24t19:01:34z,null,open,documentation,future,0
 10118,2024-06-24t19:01:34z,null,open,maintenance,future,0
 10118,2024-06-24t19:01:34z,null,open,typst,future,0
-10114,2024-06-24t16:31:53z,null,open,enhancement,v1.11,9
-10114,2024-06-24t16:31:53z,null,open,books,v1.11,9
+10114,2024-06-24t16:31:53z,2026-09-14t13:49:29z,closed,enhancement,v1.11,9
+10114,2024-06-24t16:31:53z,2026-09-14t13:49:29z,closed,books,v1.11,9
 10112,2024-06-24t14:21:46z,2024-06-24t17:19:33z,closed,bug,v1.5,0
 10112,2024-06-24t14:21:46z,2024-06-24t17:19:33z,closed,tables,v1.5,0
 10112,2024-06-24t14:21:46z,2024-06-24t17:19:33z,closed,latex,v1.5,0

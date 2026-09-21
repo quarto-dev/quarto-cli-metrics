@@ -1762,9 +1762,9 @@ number,created,closed,state,label,milestone,reactions
 12991,2025-06-26t17:55:25z,2025-06-27t17:51:23z,closed,latex,v1.8,0
 12991,2025-06-26t17:55:25z,2025-06-27t17:51:23z,closed,support,v1.8,0
 12990,2025-06-26t17:25:23z,2025-06-27t10:29:54z,closed,bug,future,0
-12988,2025-06-26t14:58:44z,null,open,bug,future,0
-12988,2025-06-26t14:58:44z,null,open,engines-knitr,future,0
-12988,2025-06-26t14:58:44z,null,open,embed,future,0
+12988,2025-06-26t14:58:44z,null,open,bug,future,1
+12988,2025-06-26t14:58:44z,null,open,engines-knitr,future,1
+12988,2025-06-26t14:58:44z,null,open,embed,future,1
 12987,2025-06-26t09:49:28z,null,open,enhancement,future,0
 12987,2025-06-26t09:49:28z,null,open,project-scripts,future,0
 12985,2025-06-25t16:12:27z,null,open,enhancement,v1.11,0

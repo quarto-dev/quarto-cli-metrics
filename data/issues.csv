@@ -1,4 +1,13 @@
 number,created,closed,state,label,milestone,reactions
+14971,2026-09-30t21:58:09z,null,open,documentation,none,0
+14971,2026-09-30t21:58:09z,null,open,accessibility,none,0
+14971,2026-09-30t21:58:09z,null,open,revealjs,none,0
+14970,2026-09-30t21:25:16z,null,open,accessibility,none,0
+14970,2026-09-30t21:25:16z,null,open,revealjs,none,0
+14969,2026-09-30t21:12:26z,null,open,accessibility,none,0
+14969,2026-09-30t21:12:26z,null,open,html,none,0
+14968,2026-09-30t20:59:56z,null,open,accessibility,none,0
+14968,2026-09-30t20:59:56z,null,open,embed,none,0
 14964,2026-09-29t20:38:52z,null,open,accessibility,none,0
 14964,2026-09-29t20:38:52z,null,open,revealjs,none,0
 14963,2026-09-29t20:19:39z,null,open,accessibility,none,0
@@ -10,7 +19,7 @@ number,created,closed,state,label,milestone,reactions
 14961,2026-09-29t16:00:51z,null,open,bug,none,0
 14961,2026-09-29t16:00:51z,null,open,accessibility,none,0
 14961,2026-09-29t16:00:51z,null,open,revealjs,none,0
-14960,2026-09-29t08:04:23z,null,open,enhancement,none,0
+14960,2026-09-29t08:04:23z,null,open,enhancement,v1.11,0
 14959,2026-09-28t21:58:28z,null,open,accessibility,none,0
 14959,2026-09-28t21:58:28z,null,open,revealjs,none,0
 14955,2026-09-28t11:10:35z,2026-09-28t12:04:10z,closed,support,none,0
@@ -11155,8 +11164,8 @@ number,created,closed,state,label,milestone,reactions
 1710,2022-08-06t12:56:33z,null,open,bug,future,1
 1710,2022-08-06t12:56:33z,null,open,third-party,future,1
 1710,2022-08-06t12:56:33z,null,open,tables,future,1
-1708,2022-08-06t05:55:23z,null,open,enhancement,future,9
-1708,2022-08-06t05:55:23z,null,open,math,future,9
+1708,2022-08-06t05:55:23z,null,open,enhancement,future,10
+1708,2022-08-06t05:55:23z,null,open,math,future,10
 1707,2022-08-06t00:18:32z,null,open,bug,future,0
 1707,2022-08-06t00:18:32z,null,open,crossref,future,0
 1706,2022-08-06t00:16:39z,null,open,bug,future,0
@@ -11848,9 +11857,9 @@ number,created,closed,state,label,milestone,reactions
 815,2022-05-06t11:02:19z,null,open,books,future,0
 813,2022-05-06t07:14:33z,2022-05-06t07:21:53z,closed,none,none,0
 812,2022-05-06t05:34:53z,2022-05-06t05:44:38z,closed,none,none,0
-811,2022-05-06t05:27:20z,null,open,enhancement,future,3
-811,2022-05-06t05:27:20z,null,open,crossref,future,3
-811,2022-05-06t05:27:20z,null,open,figures,future,3
+811,2022-05-06t05:27:20z,null,open,enhancement,future,4
+811,2022-05-06t05:27:20z,null,open,crossref,future,4
+811,2022-05-06t05:27:20z,null,open,figures,future,4
 810,2022-05-05t22:32:09z,2022-05-06t00:57:23z,closed,none,none,0
 809,2022-05-05t19:22:17z,2022-05-06t16:45:25z,closed,none,none,0
 808,2022-05-05t19:03:45z,2022-05-05t19:18:29z,closed,none,none,0

@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone,reactions
+14973,2026-10-01t17:32:30z,null,open,enhancement,none,0
+14973,2026-10-01t17:32:30z,null,open,html,none,0
+14972,2026-10-01t15:54:00z,null,open,bug,none,0
+14972,2026-10-01t15:54:00z,null,open,accessibility,none,0
+14972,2026-10-01t15:54:00z,null,open,websites,none,0
+14972,2026-10-01t15:54:00z,null,open,embed,none,0
 14971,2026-09-30t21:58:09z,null,open,documentation,none,0
 14971,2026-09-30t21:58:09z,null,open,accessibility,none,0
 14971,2026-09-30t21:58:09z,null,open,revealjs,none,0
@@ -19,7 +25,7 @@ number,created,closed,state,label,milestone,reactions
 14961,2026-09-29t16:00:51z,null,open,bug,none,0
 14961,2026-09-29t16:00:51z,null,open,accessibility,none,0
 14961,2026-09-29t16:00:51z,null,open,revealjs,none,0
-14960,2026-09-29t08:04:23z,null,open,enhancement,v1.11,0
+14960,2026-09-29t08:04:23z,2026-10-01t13:28:25z,closed,enhancement,v1.11,0
 14959,2026-09-28t21:58:28z,null,open,accessibility,none,0
 14959,2026-09-28t21:58:28z,null,open,revealjs,none,0
 14955,2026-09-28t11:10:35z,2026-09-28t12:04:10z,closed,support,none,0
@@ -3601,7 +3607,6 @@ number,created,closed,state,label,milestone,reactions
 10756,2024-09-09t16:38:02z,null,open,bug,future,0
 10756,2024-09-09t16:38:02z,null,open,websites,future,0
 10756,2024-09-09t16:38:02z,null,open,embed,future,0
-10756,2024-09-09t16:38:02z,null,open,freeze,future,0
 10754,2024-09-09t12:39:42z,null,open,enhancement,future,0
 10754,2024-09-09t12:39:42z,null,open,revealjs,future,0
 10753,2024-09-09t08:23:51z,2024-09-09t15:27:36z,closed,support,none,0
@@ -9440,9 +9445,9 @@ number,created,closed,state,label,milestone,reactions
 4538,2023-02-25t20:55:01z,2023-04-19t15:00:54z,closed,needs-repro,v1.4,0
 4537,2023-02-25t20:21:34z,2023-02-28t17:52:10z,closed,bug,v1.3,0
 4535,2023-02-25t07:16:48z,2023-02-25t17:29:13z,closed,bug,none,0
-4532,2023-02-25t00:42:07z,null,open,enhancement,future,7
-4532,2023-02-25t00:42:07z,null,open,crossref,future,7
-4532,2023-02-25t00:42:07z,null,open,books,future,7
+4532,2023-02-25t00:42:07z,null,open,enhancement,future,8
+4532,2023-02-25t00:42:07z,null,open,crossref,future,8
+4532,2023-02-25t00:42:07z,null,open,books,future,8
 4531,2023-02-25t00:36:44z,2023-12-14t19:42:25z,closed,bug,v1.4,0
 4531,2023-02-25t00:36:44z,2023-12-14t19:42:25z,closed,crossref,v1.4,0
 4531,2023-02-25t00:36:44z,2023-12-14t19:42:25z,closed,triaged-to,v1.4,0
@@ -10483,8 +10488,8 @@ number,created,closed,state,label,milestone,reactions
 2800,2022-10-11t18:57:12z,null,open,file-systems,future,0
 2799,2022-10-11t18:28:22z,null,open,bug,future,0
 2799,2022-10-11t18:28:22z,null,open,preview,future,0
-2795,2022-10-11t12:24:24z,null,open,bug,v1.11,9
-2795,2022-10-11t12:24:24z,null,open,preview,v1.11,9
+2795,2022-10-11t12:24:24z,null,open,bug,v1.11,10
+2795,2022-10-11t12:24:24z,null,open,preview,v1.11,10
 2794,2022-10-11t12:15:49z,2022-11-18t15:29:29z,closed,bug,v1.2,0
 2793,2022-10-11t12:08:29z,2022-10-12t15:09:21z,closed,bug,v1.2,0
 2797,2022-10-11t10:40:40z,2022-10-20t17:33:59z,closed,documentation,none,0
@@ -11539,9 +11544,9 @@ number,created,closed,state,label,milestone,reactions
 1199,2022-06-21t21:19:03z,null,open,latex,future,0
 1197,2022-06-21t17:31:25z,2022-06-22t17:05:15z,closed,bug,v1.0,0
 1197,2022-06-21t17:31:25z,2022-06-22t17:05:15z,closed,verify-fixed,v1.0,0
-1196,2022-06-21t17:28:20z,null,open,enhancement,future,3
-1196,2022-06-21t17:28:20z,null,open,crossref,future,3
-1196,2022-06-21t17:28:20z,null,open,triaged-to,future,3
+1196,2022-06-21t17:28:20z,null,open,enhancement,future,4
+1196,2022-06-21t17:28:20z,null,open,crossref,future,4
+1196,2022-06-21t17:28:20z,null,open,triaged-to,future,4
 1195,2022-06-21t17:24:37z,2022-06-21t19:51:29z,closed,none,v1.0,0
 1194,2022-06-21t16:44:43z,2022-06-30t22:50:20z,closed,bug,future,0
 1194,2022-06-21t16:44:43z,2022-06-30t22:50:20z,closed,yaml-validation,future,0

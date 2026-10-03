@@ -1,4 +1,9 @@
 number,created,closed,state,label,milestone,reactions
+14980,2026-10-02t17:10:13z,2026-10-02t18:33:39z,closed,duplicate,none,0
+14975,2026-10-02t06:23:17z,2026-10-02t14:35:34z,closed,bug,v1.11,1
+14975,2026-10-02t06:23:17z,2026-10-02t14:35:34z,closed,llms-txt,v1.11,1
+14974,2026-10-02t06:20:24z,2026-10-02t15:56:54z,closed,bug,v1.11,0
+14974,2026-10-02t06:20:24z,2026-10-02t15:56:54z,closed,llms-txt,v1.11,0
 14973,2026-10-01t17:32:30z,null,open,enhancement,none,0
 14973,2026-10-01t17:32:30z,null,open,html,none,0
 14972,2026-10-01t15:54:00z,null,open,bug,none,0
@@ -64,6 +69,7 @@ number,created,closed,state,label,milestone,reactions
 14906,2026-09-18t02:15:51z,null,open,enhancement,none,0
 14906,2026-09-18t02:15:51z,null,open,code-blocks,none,0
 14905,2026-09-17t18:04:16z,2026-09-17t18:11:43z,closed,support,none,0
+14892,2026-09-15t04:38:17z,2026-09-15t06:55:38z,closed,invalid,none,0
 14891,2026-09-14t16:39:53z,null,open,bug,none,0
 14891,2026-09-14t16:39:53z,null,open,brand,none,0
 14890,2026-09-14t16:12:48z,null,open,bug,none,0
@@ -7927,8 +7933,8 @@ number,created,closed,state,label,milestone,reactions
 6281,2023-07-20t03:01:25z,null,open,html,future,1
 6275,2023-07-19t15:03:20z,2023-07-19t15:39:24z,closed,duplicate,none,0
 6274,2023-07-19t12:46:53z,2023-07-19t15:01:55z,closed,bug,v1.4,0
-6271,2023-07-18t18:52:53z,null,open,enhancement,future,2
-6271,2023-07-18t18:52:53z,null,open,engines-jupyter,future,2
+6271,2023-07-18t18:52:53z,null,open,enhancement,future,3
+6271,2023-07-18t18:52:53z,null,open,engines-jupyter,future,3
 6269,2023-07-18t17:04:02z,2023-07-18t18:55:36z,closed,yaml-validation,v1.4,0
 6268,2023-07-18t14:17:50z,2023-07-19t12:40:18z,closed,bug,v1.4,0
 6268,2023-07-18t14:17:50z,2023-07-19t12:40:18z,closed,bootstrap,v1.4,0
@@ -10318,9 +10324,10 @@ number,created,closed,state,label,milestone,reactions
 3163,2022-11-04t10:20:08z,2022-11-08t19:30:50z,closed,ojs-engine,v1.2,0
 3160,2022-11-03t18:10:40z,2022-11-03t20:03:23z,closed,none,none,0
 3159,2022-11-03t18:01:51z,2023-01-18t22:14:25z,closed,bug,v1.3,0
-3157,2022-11-03t17:19:57z,null,open,bug,v1.11,6
-3157,2022-11-03t17:19:57z,null,open,projects,v1.11,6
-3157,2022-11-03t17:19:57z,null,open,computations,v1.11,6
+3157,2022-11-03t17:19:57z,null,open,bug,future,6
+3157,2022-11-03t17:19:57z,null,open,projects,future,6
+3157,2022-11-03t17:19:57z,null,open,computations,future,6
+3157,2022-11-03t17:19:57z,null,open,q2,future,6
 3155,2022-11-03t12:51:05z,null,open,enhancement,future,4
 3155,2022-11-03t12:51:05z,null,open,engines-jupyter,future,4
 3152,2022-11-03t08:50:05z,2023-03-25t12:16:55z,closed,bug,v1.3,0

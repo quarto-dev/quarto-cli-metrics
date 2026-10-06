@@ -1,5 +1,6 @@
 number,createdAt,closed,isAnswered,answerChosenAt,category,repliedAt
-14990,2026-10-04T20:07:41Z,false,false,null,Q&A (Q1),2026-10-04T20:25:21Z
+14999,2026-10-05T23:53:18Z,false,false,null,Q&A (Q1),null
+14990,2026-10-04T20:07:41Z,false,true,2026-10-05T05:14:19Z,Q&A (Q1),2026-10-04T20:25:21Z
 14957,2026-09-28T12:13:35Z,false,false,null,Q&A (Q1),2026-09-28T12:24:59Z
 14919,2026-09-21T23:28:59Z,false,false,null,Q&A (Q1),2026-09-22T13:48:03Z
 14935,2026-09-23T11:45:30Z,false,false,null,Q&A (Q1),2026-09-23T12:18:35Z

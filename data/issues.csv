@@ -2,7 +2,9 @@ number,created,closed,state,label,milestone,reactions
 15096,2026-10-16t21:18:17z,null,open,accessibility,none,0
 15096,2026-10-16t21:18:17z,null,open,websites,none,0
 15096,2026-10-16t21:18:17z,null,open,html,none,0
-15092,2026-10-16t16:09:47z,null,open,none,none,0
+15092,2026-10-16t16:09:47z,null,open,enhancement,none,0
+15092,2026-10-16t16:09:47z,null,open,shortcodes,none,0
+15092,2026-10-16t16:09:47z,null,open,math,none,0
 15087,2026-10-16t13:39:42z,null,open,enhancement,none,0
 15087,2026-10-16t13:39:42z,null,open,accessibility,none,0
 15087,2026-10-16t13:39:42z,null,open,latex,none,0

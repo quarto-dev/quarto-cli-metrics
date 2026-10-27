@@ -1,5 +1,10 @@
 number,created,closed,state,label,milestone,reactions
+15201,2026-10-27t00:38:40z,null,open,bug,none,0
+15198,2026-10-26t10:29:16z,null,open,bug,none,0
+15198,2026-10-26t10:29:16z,null,open,needs-repro,none,0
+15198,2026-10-26t10:29:16z,null,open,windows,none,0
 15194,2026-10-24t13:47:04z,null,open,bug,none,0
+15194,2026-10-24t13:47:04z,null,open,html,none,0
 15194,2026-10-24t13:47:04z,null,open,math,none,0
 15191,2026-10-23t19:54:37z,null,open,enhancement,none,0
 15191,2026-10-23t19:54:37z,null,open,accessibility,none,0
@@ -69,9 +74,9 @@ number,created,closed,state,label,milestone,reactions
 15141,2026-10-21t21:33:27z,null,open,enhancement,none,0
 15141,2026-10-21t21:33:27z,null,open,accessibility,none,0
 15141,2026-10-21t21:33:27z,null,open,shortcodes,none,0
-15139,2026-10-21t21:07:17z,null,open,accessibility,none,0
-15139,2026-10-21t21:07:17z,null,open,html,none,0
-15139,2026-10-21t21:07:17z,null,open,themes,none,0
+15139,2026-10-21t21:07:17z,2026-10-26t15:13:23z,closed,accessibility,none,0
+15139,2026-10-21t21:07:17z,2026-10-26t15:13:23z,closed,html,none,0
+15139,2026-10-21t21:07:17z,2026-10-26t15:13:23z,closed,themes,none,0
 15137,2026-10-21t16:41:18z,null,open,bug,v1.11,0
 15137,2026-10-21t16:41:18z,null,open,code-blocks,v1.11,0
 15131,2026-10-20t14:05:40z,2026-10-20t18:42:43z,closed,bug,v1.11,0
@@ -263,6 +268,7 @@ number,created,closed,state,label,milestone,reactions
 14960,2026-09-29t08:04:23z,2026-10-01t13:28:25z,closed,enhancement,v1.11,0
 14959,2026-09-28t21:58:28z,null,open,accessibility,none,0
 14959,2026-09-28t21:58:28z,null,open,revealjs,none,0
+14959,2026-09-28t21:58:28z,null,open,html,none,0
 14955,2026-09-28t11:10:35z,2026-09-28t12:04:10z,closed,support,none,0
 14954,2026-09-28t09:54:08z,null,open,enhancement,none,0
 14954,2026-09-28t09:54:08z,null,open,embed,none,0
@@ -331,7 +337,7 @@ number,created,closed,state,label,milestone,reactions
 14846,2026-09-03t09:05:12z,null,open,crossref,none,1
 14846,2026-09-03t09:05:12z,null,open,tables,none,1
 14846,2026-09-03t09:05:12z,null,open,latex,none,1
-14844,2026-09-02t16:44:39z,null,open,bug,none,1
+14844,2026-09-02t16:44:39z,2026-10-26t15:32:44z,closed,bug,none,1
 14842,2026-09-02t11:55:48z,null,open,bug,none,0
 14842,2026-09-02t11:55:48z,null,open,revealjs,none,0
 14842,2026-09-02t11:55:48z,null,open,lightbox,none,0

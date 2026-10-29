@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+15219,2026-10-28t17:04:58z,null,open,none,none,0
+15216,2026-10-28t11:18:47z,2026-10-28t11:20:47z,closed,duplicate,none,0
 15215,2026-10-27t17:01:36z,null,open,bug,none,0
 15215,2026-10-27t17:01:36z,null,open,code-annotation,none,0
 15211,2026-10-27t14:59:08z,2026-10-27t16:05:37z,closed,bug,v1.11,0
@@ -738,9 +740,9 @@ number,created,closed,state,label,milestone,reactions
 14448,2026-04-27t17:51:20z,2026-04-28t14:14:51z,closed,documentation,v1.10,0
 14455,2026-04-26t23:54:53z,null,open,bug,none,0
 14455,2026-04-26t23:54:53z,null,open,diagrams-mermaid,none,0
-14446,2026-04-26t23:45:38z,null,open,bug,none,0
-14446,2026-04-26t23:45:38z,null,open,windows,none,0
-14446,2026-04-26t23:45:38z,null,open,triaged-to,none,0
+14446,2026-04-26t23:45:38z,null,open,bug,none,1
+14446,2026-04-26t23:45:38z,null,open,windows,none,1
+14446,2026-04-26t23:45:38z,null,open,triaged-to,none,1
 14445,2026-04-26t21:15:59z,2026-04-28t21:02:19z,closed,bug,v1.10,0
 14445,2026-04-26t21:15:59z,2026-04-28t21:02:19z,closed,triaged-to,v1.10,0
 14445,2026-04-26t21:15:59z,2026-04-28t21:02:19z,closed,typst,v1.10,0
@@ -1682,10 +1684,10 @@ number,created,closed,state,label,milestone,reactions
 13449,2025-09-26t19:24:16z,null,open,bug,future,0
 13449,2025-09-26t19:24:16z,null,open,code-blocks,future,0
 13449,2025-09-26t19:24:16z,null,open,code-annotation,future,0
-13448,2025-09-26t19:16:48z,null,open,bug,v1.11,0
-13448,2025-09-26t19:16:48z,null,open,regression,v1.11,0
-13448,2025-09-26t19:16:48z,null,open,code-blocks,v1.11,0
-13448,2025-09-26t19:16:48z,null,open,code-annotation,v1.11,0
+13448,2025-09-26t19:16:48z,2026-10-28t13:19:15z,closed,bug,v1.11,0
+13448,2025-09-26t19:16:48z,2026-10-28t13:19:15z,closed,regression,v1.11,0
+13448,2025-09-26t19:16:48z,2026-10-28t13:19:15z,closed,code-blocks,v1.11,0
+13448,2025-09-26t19:16:48z,2026-10-28t13:19:15z,closed,code-annotation,v1.11,0
 13446,2025-09-26t19:10:04z,2026-10-22t15:57:31z,closed,bug,v1.11,0
 13446,2025-09-26t19:10:04z,2026-10-22t15:57:31z,closed,regression,v1.11,0
 13446,2025-09-26t19:10:04z,2026-10-22t15:57:31z,closed,callouts,v1.11,0

@@ -1,4 +1,10 @@
 number,created,closed,state,label,milestone,reactions
+15237,2026-10-30t22:09:51z,null,open,bug,none,0
+15235,2026-10-30t12:04:44z,null,open,bug,none,0
+15235,2026-10-30t12:04:44z,null,open,accessibility,none,0
+15235,2026-10-30t12:04:44z,null,open,websites,none,0
+15234,2026-10-30t12:01:52z,null,open,bug,v1.12,1
+15234,2026-10-30t12:01:52z,null,open,latex,v1.12,1
 15229,2026-10-29t21:37:53z,null,open,bug,none,0
 15229,2026-10-29t21:37:53z,null,open,accessibility,none,0
 15229,2026-10-29t21:37:53z,null,open,website-navigation,none,0
@@ -78,9 +84,9 @@ number,created,closed,state,label,milestone,reactions
 15170,2026-10-23t08:49:12z,null,open,accessibility,v1.12,0
 15169,2026-10-23t08:44:51z,null,open,bug,v1.12,0
 15169,2026-10-23t08:44:51z,null,open,accessibility,v1.12,0
-15168,2026-10-23t08:40:04z,null,open,bug,none,0
-15168,2026-10-23t08:40:04z,null,open,crossref,none,0
-15168,2026-10-23t08:40:04z,null,open,typst,none,0
+15168,2026-10-23t08:40:04z,null,open,bug,v1.12,0
+15168,2026-10-23t08:40:04z,null,open,crossref,v1.12,0
+15168,2026-10-23t08:40:04z,null,open,typst,v1.12,0
 15167,2026-10-23t08:40:01z,null,open,bug,v1.12,0
 15167,2026-10-23t08:40:01z,null,open,accessibility,v1.12,0
 15166,2026-10-23t08:34:28z,null,open,bug,v1.12,0

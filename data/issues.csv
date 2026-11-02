@@ -1,6 +1,8 @@
 number,created,closed,state,label,milestone,reactions
 15244,2026-10-31t23:59:59z,null,open,bug,none,0
-15237,2026-10-30t22:09:51z,null,open,bug,none,0
+15244,2026-10-31t23:59:59z,null,open,html,none,0
+15244,2026-10-31t23:59:59z,null,open,math,none,0
+15237,2026-10-30t22:09:51z,2026-11-01t19:41:49z,closed,duplicate,none,0
 15235,2026-10-30t12:04:44z,null,open,bug,none,0
 15235,2026-10-30t12:04:44z,null,open,accessibility,none,0
 15235,2026-10-30t12:04:44z,null,open,websites,none,0
@@ -18,7 +20,9 @@ number,created,closed,state,label,milestone,reactions
 15222,2026-10-29t09:52:43z,null,open,themes,v1.12,0
 15221,2026-10-29t06:08:00z,null,open,documentation,none,0
 15221,2026-10-29t06:08:00z,null,open,publishing-github,none,0
-15219,2026-10-28t17:04:58z,null,open,none,none,0
+15219,2026-10-28t17:04:58z,null,open,bug,none,0
+15219,2026-10-28t17:04:58z,null,open,tables,none,0
+15219,2026-10-28t17:04:58z,null,open,html,none,0
 15216,2026-10-28t11:18:47z,2026-10-28t11:20:47z,closed,duplicate,none,0
 15215,2026-10-27t17:01:36z,null,open,bug,none,0
 15215,2026-10-27t17:01:36z,null,open,code-annotation,none,0
@@ -35,6 +39,7 @@ number,created,closed,state,label,milestone,reactions
 15206,2026-10-27t14:26:11z,2026-10-27t16:07:21z,closed,bug,v1.11,0
 15206,2026-10-27t14:26:11z,2026-10-27t16:07:21z,closed,listings,v1.11,0
 15201,2026-10-27t00:38:40z,null,open,bug,none,0
+15201,2026-10-27t00:38:40z,null,open,epub,none,0
 15198,2026-10-26t10:29:16z,2026-10-27t11:24:29z,closed,bug,none,0
 15198,2026-10-26t10:29:16z,2026-10-27t11:24:29z,closed,windows,none,0
 15198,2026-10-26t10:29:16z,2026-10-27t11:24:29z,closed,extensions,none,0
@@ -453,7 +458,9 @@ number,created,closed,state,label,milestone,reactions
 14783,2026-08-18t07:13:26z,null,open,preview,none,0
 14783,2026-08-18t07:13:26z,null,open,brand,none,0
 14782,2026-08-17t12:59:24z,null,open,bug,none,0
-14778,2026-08-15t13:12:04z,null,open,bug,none,0
+14778,2026-08-15t13:12:04z,null,open,bug,v1.12,0
+14778,2026-08-15t13:12:04z,null,open,tables,v1.12,0
+14778,2026-08-15t13:12:04z,null,open,lua,v1.12,0
 14775,2026-08-14t17:38:46z,2026-09-02t15:18:06z,closed,bug,v1.11,0
 14774,2026-08-13t21:24:49z,2026-09-02t10:09:01z,closed,bug,v1.11,0
 14774,2026-08-13t21:24:49z,2026-09-02t10:09:01z,closed,accessibility,v1.11,0

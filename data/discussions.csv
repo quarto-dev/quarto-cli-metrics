@@ -1,4 +1,5 @@
 number,createdAt,closed,isAnswered,answerChosenAt,category,repliedAt
+15283,2026-11-04T06:57:40Z,false,true,2026-11-04T09:41:35Z,Q&A (Q1),2026-11-04T09:10:17Z
 15280,2026-11-03T18:40:27Z,false,null,null,Feature Requests,2026-11-03T23:41:43Z
 15279,2026-11-03T18:40:25Z,false,null,null,Feature Requests,2026-11-03T23:40:08Z
 14888,2026-09-14T12:51:04Z,false,null,null,Feature Requests,2026-09-14T12:56:20Z

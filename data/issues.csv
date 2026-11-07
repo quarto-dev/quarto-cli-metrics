@@ -1,4 +1,7 @@
 number,created,closed,state,label,milestone,reactions
+15311,2026-11-06t12:58:40z,null,open,bug,none,0
+15311,2026-11-06t12:58:40z,null,open,typst,none,0
+15311,2026-11-06t12:58:40z,null,open,brand,none,0
 15310,2026-11-05t18:15:53z,2026-11-05t18:45:03z,closed,support,none,0
 15307,2026-11-05t15:13:14z,null,open,enhancement,none,0
 15307,2026-11-05t15:13:14z,null,open,themes,none,0
@@ -3308,8 +3311,8 @@ number,created,closed,state,label,milestone,reactions
 11589,2024-12-01t15:26:53z,null,open,docx,future,0
 11589,2024-12-01t15:26:53z,null,open,triaged-to,future,0
 11586,2024-12-01t07:13:35z,2024-12-01t11:37:07z,closed,duplicate,none,0
-11585,2024-11-30t18:35:05z,null,open,enhancement,v1.12,2
-11585,2024-11-30t18:35:05z,null,open,revealjs,v1.12,2
+11585,2024-11-30t18:35:05z,2026-11-06t14:01:42z,closed,enhancement,v1.12,2
+11585,2024-11-30t18:35:05z,2026-11-06t14:01:42z,closed,revealjs,v1.12,2
 11583,2024-11-30t12:32:15z,2024-12-02t07:55:17z,closed,support,none,0
 11581,2024-11-30t02:31:46z,2024-12-02t17:33:44z,closed,duplicate,none,0
 11580,2024-11-29t23:58:26z,2024-12-03t18:26:53z,closed,bug,hot-fix,0
@@ -5162,8 +5165,8 @@ number,created,closed,state,label,milestone,reactions
 9610,2024-05-07t19:13:04z,2024-05-07t19:46:17z,closed,editors,none,0
 9607,2024-05-07t15:38:36z,2024-05-07t17:11:11z,closed,deno,none,0
 9607,2024-05-07t15:38:36z,2024-05-07t17:11:11z,closed,support,none,0
-9606,2024-05-07t15:34:12z,null,open,bug,future,2
-9606,2024-05-07t15:34:12z,null,open,html,future,2
+9606,2024-05-07t15:34:12z,2026-11-06t17:04:42z,closed,bug,v1.12,2
+9606,2024-05-07t15:34:12z,2026-11-06t17:04:42z,closed,html,v1.12,2
 9605,2024-05-07t15:33:48z,null,open,enhancement,future,0
 9605,2024-05-07t15:33:48z,null,open,needs-discussion,future,0
 9605,2024-05-07t15:33:48z,null,open,projects,future,0
@@ -7249,8 +7252,8 @@ number,created,closed,state,label,milestone,reactions
 7383,2023-10-27t17:41:45z,null,open,pptx,future,0
 7381,2023-10-27t15:53:50z,2023-10-30t16:26:44z,closed,bug,v1.4,0
 7381,2023-10-27t15:53:50z,2023-10-30t16:26:44z,closed,crossref,v1.4,0
-7378,2023-10-27t12:37:28z,null,open,enhancement,future,6
-7378,2023-10-27t12:37:28z,null,open,revealjs,future,6
+7378,2023-10-27t12:37:28z,2026-11-06t14:01:41z,closed,enhancement,v1.12,6
+7378,2023-10-27t12:37:28z,2026-11-06t14:01:41z,closed,revealjs,v1.12,6
 7375,2023-10-27t08:53:33z,2023-11-29t19:16:08z,closed,bug,v1.4,0
 7375,2023-10-27t08:53:33z,2023-11-29t19:16:08z,closed,extensions,v1.4,0
 7375,2023-10-27t08:53:33z,2023-11-29t19:16:08z,closed,triaged-to,v1.4,0

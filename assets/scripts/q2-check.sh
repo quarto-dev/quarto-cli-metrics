@@ -78,8 +78,15 @@ resolve_release() {
 fetch_q2() {
   local dir="${Q2_CACHE}/${Q2_RESOLVED}"
   local binary="${dir}/bin/q2"
+  local stamp="${dir}/release-name"
 
-  if [ ! -f "${dir}/${Q2_ASSET}" ]; then
+  # A rolling tag such as nightly can be rebuilt under the same asset name.
+  # The stamp records which build is cached, so a new one replaces it.
+  if [ -f "${stamp}" ] && [ "$(cat "${stamp}")" != "${Q2_RELEASE_NAME}" ]; then
+    rm -f "${dir}/${Q2_ASSET}" "${dir}/${Q2_ASSET}.sha256" "${binary}"
+  fi
+
+  if [ ! -f "${dir}/${Q2_ASSET}" ] || [ ! -f "${dir}/${Q2_ASSET}.sha256" ]; then
     mkdir -p "${dir}"
     echo "Downloading ${Q2_ASSET} from ${Q2_REPO} ${Q2_TAG}..." >&2
     gh release download "${Q2_TAG}" --repo "${Q2_REPO}" --dir "${dir}" --clobber \
@@ -88,7 +95,7 @@ fetch_q2() {
   fi
 
   [ -f "${dir}/${Q2_ASSET}.sha256" ] ||
-    die "No checksum file ${Q2_ASSET}.sha256 in release ${Q2_TAG}, so ${Q2_ASSET} cannot be verified."
+    die "No checksum file ${Q2_ASSET}.sha256 in release ${Q2_TAG}, so ${Q2_ASSET} cannot be verified. Delete ${dir} and retry."
   if ! (cd "${dir}" && shasum -a 256 -c "${Q2_ASSET}.sha256" >/dev/null 2>&1); then
     rm -f "${dir}/${Q2_ASSET}"
     die "Checksum mismatch for ${Q2_ASSET}. Delete ${dir} and retry."
@@ -105,6 +112,7 @@ fetch_q2() {
     rm -rf -- "${staging:?}"
   fi
 
+  printf '%s\n' "${Q2_RELEASE_NAME}" >"${stamp}"
   echo "${binary}"
 }
 
@@ -168,12 +176,16 @@ render() {
     rendered="${Q2_WORKDIR}/_q2-out"
   fi
   mkdir -p "${output_dir}"
-  log_header "${input}" "${options[@]}" >"${log}"
+  log_header "${input}" ${options[@]+"${options[@]}"} >"${log}"
 
   local status=0
   (cd "${Q2_WORKDIR}" && unset VIRTUAL_ENV &&
-    uv run --frozen --project "${root}" "${binary}" render "$(basename "${input}")" "${options[@]}") >>"${log}" 2>&1 ||
+    uv run --frozen --project "${root}" "${binary}" render "$(basename "${input}")" ${options[@]+"${options[@]}"}) >>"${log}" 2>&1 ||
     status=$?
+  if [ "${status}" -eq 0 ] && [ ! -d "${rendered}" ]; then
+    echo "q2 exited with 0 but wrote nothing to ${rendered#"${Q2_WORKDIR}"/}." >>"${log}"
+    status=1
+  fi
   # Mirror the new output, so that nothing from an earlier run stays behind,
   # even when this render produced nothing. The dashboard keeps its log and
   # the probe outputs that share _site-q2/.

@@ -44,7 +44,7 @@ detect_platform() {
 
 # Set Q2_TAG, Q2_RELEASE_NAME, Q2_ASSET and Q2_RESOLVED for this platform.
 resolve_release() {
-  local release
+  local release err
   detect_platform
   if [ "${Q2_VERSION}" = 'nightly' ]; then
     Q2_TAG='nightly'
@@ -52,12 +52,18 @@ resolve_release() {
     Q2_TAG="v${Q2_VERSION#v}"
   fi
 
-  if ! release=$(gh release view "${Q2_TAG}" --repo "${Q2_REPO}" --json name,assets 2>&1); then
-    if [ "${release}" = 'release not found' ]; then
+  # stderr is kept apart so that stdout stays pure JSON for jq.
+  err=$(mktemp)
+  if ! release=$(gh release view "${Q2_TAG}" --repo "${Q2_REPO}" --json name,assets 2>"${err}"); then
+    local message
+    message=$(cat "${err}")
+    rm -f "${err}"
+    if [ "${message}" = 'release not found' ]; then
       die "No q2 release for tag ${Q2_TAG}. Check Q2_VERSION."
     fi
-    die "Could not read q2 release ${Q2_TAG} from ${Q2_REPO} with gh: ${release}"
+    die "Could not read q2 release ${Q2_TAG} from ${Q2_REPO} with gh: ${message}"
   fi
+  rm -f "${err}"
 
   Q2_RELEASE_NAME=$(jq -r '.name' <<<"${release}")
   Q2_ASSET=$(jq -r --arg suffix "-${Q2_PLATFORM}.tar.gz" \
@@ -81,6 +87,8 @@ fetch_q2() {
       die "Download of ${Q2_ASSET} failed."
   fi
 
+  [ -f "${dir}/${Q2_ASSET}.sha256" ] ||
+    die "No checksum file ${Q2_ASSET}.sha256 in release ${Q2_TAG}, so ${Q2_ASSET} cannot be verified."
   if ! (cd "${dir}" && shasum -a 256 -c "${Q2_ASSET}.sha256" >/dev/null 2>&1); then
     rm -f "${dir}/${Q2_ASSET}"
     die "Checksum mismatch for ${Q2_ASSET}. Delete ${dir} and retry."
@@ -94,6 +102,7 @@ fetch_q2() {
     tar -xzf "${dir}/${Q2_ASSET}" -C "${staging}"
     [ -x "${staging}/q2" ] || die "No q2 executable at the top of ${Q2_ASSET}."
     mv "${staging}/q2" "${binary}"
+    rm -rf -- "${staging:?}"
   fi
 
   echo "${binary}"
@@ -110,7 +119,7 @@ log_header() {
 }
 
 # Render index.qmd into _site-q2/, or a single document into
-# _site-q2/probes/<name>/, keeping the full q2 output in a log. Arguments
+# _site-q2/probes/<path without .qmd>/, keeping the full q2 output in a log. Arguments
 # after the input go to `q2 render` as they are, for example `-M key:value`.
 render() {
   local input="$1"
@@ -152,24 +161,24 @@ render() {
     # be the repository root.
     [ "$(dirname "${input}")" != '.' ] ||
       die "Probe ${input} is at the repository root. Put probes in their own folder, such as .claude/q2-migration/probes/."
-    local name
-    name=$(basename "${input}" .qmd)
-    output_dir="${root}/_site-q2/probes/${name}"
-    log="${root}/_site-q2/probes/${name}.log"
+    output_dir="${root}/_site-q2/probes/${input%.qmd}"
+    log="${output_dir}.log"
     cp -R "${root}/$(dirname "${input}")/." "${Q2_WORKDIR}/"
     options+=(--output-dir _q2-out)
     rendered="${Q2_WORKDIR}/_q2-out"
   fi
   mkdir -p "${output_dir}"
-  log_header "${input}" "$@" >"${log}"
+  log_header "${input}" "${options[@]}" >"${log}"
 
   local status=0
   (cd "${Q2_WORKDIR}" && unset VIRTUAL_ENV &&
     uv run --frozen --project "${root}" "${binary}" render "$(basename "${input}")" "${options[@]}") >>"${log}" 2>&1 ||
     status=$?
-  if [ -d "${rendered}" ]; then
-    rsync -a "${rendered}/" "${output_dir}/"
-  fi
+  # Mirror the new output, so that nothing from an earlier run stays behind,
+  # even when this render produced nothing. The dashboard keeps its log and
+  # the probe outputs that share _site-q2/.
+  mkdir -p "${rendered}"
+  rsync -a --delete --exclude '/q2-render.log' --exclude '/probes' "${rendered}/" "${output_dir}/"
   echo "exit: ${status}" >>"${log}"
   echo "q2 render of ${input} exited with ${status}. Log: ${log#"${root}"/}"
   return "${status}"

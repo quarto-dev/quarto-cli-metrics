@@ -14,33 +14,38 @@ set -euo pipefail
 Q2_REPO='quarto-dev/q2'
 Q2_VERSION="${Q2_VERSION:-nightly}"
 Q2_CACHE="${HOME}/.cache/q2"
+Q2_WORKDIR=''
 
 die() {
   echo "Error: $*" >&2
   exit 1
 }
 
-platform() {
+cleanup() {
+  if [ -n "${Q2_WORKDIR}" ]; then
+    rm -rf -- "${Q2_WORKDIR:?}"
+  fi
+}
+trap cleanup EXIT
+
+# Set Q2_PLATFORM to <os>_<arch> as used in q2 release asset names.
+detect_platform() {
   local os arch
   os=$(uname -s)
   arch=$(uname -m)
-  case "${os}" in
-  Darwin) os='darwin' ;;
-  Linux) os='linux' ;;
+  case "${os}/${arch}" in
+  Darwin/x86_64) Q2_PLATFORM='darwin_amd64' ;;
+  Darwin/arm64) Q2_PLATFORM='darwin_arm64' ;;
+  Linux/x86_64) Q2_PLATFORM='linux_amd64' ;;
+  Linux/arm64 | Linux/aarch64) Q2_PLATFORM='linux_arm64' ;;
   *) die "Unsupported platform: ${os}/${arch}. q2 releases cover darwin and linux on amd64 and arm64." ;;
   esac
-  case "${arch}" in
-  x86_64) arch='amd64' ;;
-  arm64 | aarch64) arch='arm64' ;;
-  *) die "Unsupported platform: ${os}/${arch}. q2 releases cover darwin and linux on amd64 and arm64." ;;
-  esac
-  echo "${os}_${arch}"
 }
 
 # Set Q2_TAG, Q2_RELEASE_NAME, Q2_ASSET and Q2_RESOLVED for this platform.
 resolve_release() {
-  local plat release
-  plat=$(platform)
+  local release
+  detect_platform
   if [ "${Q2_VERSION}" = 'nightly' ]; then
     Q2_TAG='nightly'
   else
@@ -55,12 +60,12 @@ resolve_release() {
   fi
 
   Q2_RELEASE_NAME=$(jq -r '.name' <<<"${release}")
-  Q2_ASSET=$(jq -r --arg suffix "-${plat}.tar.gz" \
+  Q2_ASSET=$(jq -r --arg suffix "-${Q2_PLATFORM}.tar.gz" \
     '[.assets[].name | select(startswith("q2-") and endswith($suffix))] | first // empty' <<<"${release}")
-  [ -n "${Q2_ASSET}" ] || die "Release ${Q2_TAG} has no q2 asset for ${plat}."
+  [ -n "${Q2_ASSET}" ] || die "Release ${Q2_TAG} has no q2 asset for ${Q2_PLATFORM}."
 
   Q2_RESOLVED="${Q2_ASSET#q2-}"
-  Q2_RESOLVED="${Q2_RESOLVED%-"${plat}".tar.gz}"
+  Q2_RESOLVED="${Q2_RESOLVED%-"${Q2_PLATFORM}".tar.gz}"
 }
 
 # Echo the path of a verified q2 binary, downloading it when not cached.
@@ -81,27 +86,23 @@ fetch_q2() {
     die "Checksum mismatch for ${Q2_ASSET}. Delete ${dir} and retry."
   fi
 
+  # Extract next to bin/ and move q2 in only once it is complete, so an
+  # interrupted extraction never leaves a binary that looks usable.
   if [ ! -x "${binary}" ]; then
-    mkdir -p "${dir}/bin"
-    tar -xzf "${dir}/${Q2_ASSET}" -C "${dir}/bin" --strip-components "$(tar_depth "${dir}/${Q2_ASSET}")"
-    [ -x "${binary}" ] || die "No q2 executable in ${Q2_ASSET}."
+    local staging="${dir}/extract"
+    mkdir -p "${staging}" "${dir}/bin"
+    tar -xzf "${dir}/${Q2_ASSET}" -C "${staging}"
+    [ -x "${staging}/q2" ] || die "No q2 executable at the top of ${Q2_ASSET}."
+    mv "${staging}/q2" "${binary}"
   fi
 
   echo "${binary}"
 }
 
-# The number of leading folders above the q2 executable in the tarball.
-tar_depth() {
-  local entry
-  entry=$(tar -tzf "$1" | grep -E '(^|/)q2$' | head -n 1)
-  [ -n "${entry}" ] || die "No q2 executable in $1."
-  awk -F'/' '{ print NF - 1 }' <<<"${entry}"
-}
-
 log_header() {
   local input="$1"
   echo "q2: ${Q2_RELEASE_NAME}"
-  echo "platform: $(platform)"
+  echo "platform: ${Q2_PLATFORM}"
   echo "date: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
   echo "input: ${input}"
   echo "options: ${*:2}"
@@ -112,38 +113,21 @@ log_header() {
 # _site-q2/probes/<name>/, keeping the full q2 output in a log. Arguments
 # after the input go to `q2 render` as they are, for example `-M key:value`.
 render() {
-  local input="${1:-index.qmd}"
-  shift || true
-  local root output_dir log binary status
-  root=$(git rev-parse --show-toplevel)
+  local input="$1"
+  shift
+  local root abs
+  root=$(cd "$(git rev-parse --show-toplevel)" && pwd -P)
   [ -f "${input}" ] || die "No input file ${input}."
 
   # Use the path from the repository root, so that ./index.qmd is the
-  # dashboard and a probe is never the root folder, which would copy the
-  # whole repository.
-  input="$(cd "$(dirname "${input}")" && pwd -P)/$(basename "${input}")"
-  case "${input}" in
-  "$(cd "${root}" && pwd -P)"/*) input="${input#"$(cd "${root}" && pwd -P)"/}" ;;
-  *) die "Input ${input} is outside the repository ${root}." ;;
-  esac
-  if [ "${input}" != 'index.qmd' ] && [ "$(dirname "${input}")" = '.' ]; then
-    die "Probe ${input} is at the repository root. Put probes in their own folder, such as .claude/q2-migration/probes/."
-  fi
-
-  if [ "${input}" = 'index.qmd' ]; then
-    output_dir="${root}/_site-q2"
-    log="${output_dir}/q2-render.log"
-  else
-    local name
-    name=$(basename "${input}" .qmd)
-    output_dir="${root}/_site-q2/probes/${name}"
-    log="${root}/_site-q2/probes/${name}.log"
-  fi
-  mkdir -p "${output_dir}"
+  # dashboard.
+  abs="$(cd "$(dirname "${input}")" && pwd -P)/$(basename "${input}")"
+  input="${abs#"${root}"/}"
+  [ "${input}" != "${abs}" ] || die "Input ${abs} is outside the repository ${root}."
 
   resolve_release
+  local binary
   binary=$(fetch_q2)
-  log_header "${input}" "$@" >"${log}"
 
   # q2 renders in a scratch folder, never in the repository: its
   # --output-dir does not move the project's allowed output root, so writing
@@ -151,27 +135,40 @@ render() {
   # Sources are copied, not linked, because q2 follows a link to its real
   # path, which falls outside the folder. data/ is only read by Python, so a
   # link is enough there.
-  local workdir rendered
-  workdir=$(mktemp -d)
-  cp -R "${root}/_brand.yml" "${root}/assets" "${workdir}/"
+  Q2_WORKDIR=$(mktemp -d)
+  cp -R "${root}/_brand.yml" "${root}/assets" "${Q2_WORKDIR}/"
+
+  local output_dir log rendered
+  local options=("$@")
   if [ "${input}" = 'index.qmd' ]; then
-    cp "${root}/_quarto.yml" "${root}/index.qmd" "${workdir}/"
-    ln -s "${root}/data" "${workdir}/data"
-    rendered="${workdir}/_site"
+    output_dir="${root}/_site-q2"
+    log="${output_dir}/q2-render.log"
+    cp "${root}/_quarto.yml" "${root}/index.qmd" "${Q2_WORKDIR}/"
+    ln -s "${root}/data" "${Q2_WORKDIR}/data"
+    rendered="${Q2_WORKDIR}/_site"
   else
     # A probe lives under .claude/, which q2 excludes from the project. Its
-    # whole folder is copied so that files it includes come with it.
-    cp -R "${root}/$(dirname "${input}")/." "${workdir}/"
-    rendered="${workdir}"
+    # folder is copied so that files it includes come with it, so it must not
+    # be the repository root.
+    [ "$(dirname "${input}")" != '.' ] ||
+      die "Probe ${input} is at the repository root. Put probes in their own folder, such as .claude/q2-migration/probes/."
+    local name
+    name=$(basename "${input}" .qmd)
+    output_dir="${root}/_site-q2/probes/${name}"
+    log="${root}/_site-q2/probes/${name}.log"
+    cp -R "${root}/$(dirname "${input}")/." "${Q2_WORKDIR}/"
+    options+=(--output-dir _q2-out)
+    rendered="${Q2_WORKDIR}/_q2-out"
   fi
+  mkdir -p "${output_dir}"
+  log_header "${input}" "$@" >"${log}"
 
-  status=0
-  (cd "${workdir}" && unset VIRTUAL_ENV &&
-    uv run --frozen --project "${root}" "${binary}" render "$(basename "${input}")" "$@") >>"${log}" 2>&1 ||
+  local status=0
+  (cd "${Q2_WORKDIR}" && unset VIRTUAL_ENV &&
+    uv run --frozen --project "${root}" "${binary}" render "$(basename "${input}")" "${options[@]}") >>"${log}" 2>&1 ||
     status=$?
   if [ -d "${rendered}" ]; then
-    rsync -a --exclude '/assets' --exclude '/_brand.yml' --exclude '/data' --exclude '/_site' \
-      --exclude '*.qmd' --exclude '/_quarto.yml' "${rendered}/" "${output_dir}/"
+    rsync -a "${rendered}/" "${output_dir}/"
   fi
   echo "exit: ${status}" >>"${log}"
   echo "q2 render of ${input} exited with ${status}. Log: ${log#"${root}"/}"

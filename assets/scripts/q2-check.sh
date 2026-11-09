@@ -6,6 +6,7 @@ set -euo pipefail
 # with it. Production stays on Quarto 1; this only writes to _site-q2/.
 #
 #   assets/scripts/q2-check.sh fetch
+#   assets/scripts/q2-check.sh render [file.qmd]
 #
 # Q2_VERSION selects the release: "nightly" (default) or a version such as
 # 0.42.0, which maps to tag v0.42.0.
@@ -93,9 +94,67 @@ tar_depth() {
   awk -F'/' '{ print NF - 1 }' <<<"${entry}"
 }
 
+log_header() {
+  local input="$1"
+  echo "q2: ${Q2_RELEASE_NAME}"
+  echo "platform: $(platform)"
+  echo "date: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+  echo "input: ${input}"
+  echo
+}
+
+# Render index.qmd into _site-q2/, or a single document into
+# _site-q2/probes/<name>/, keeping the full q2 output in a log.
+render() {
+  local input="${1:-index.qmd}"
+  local root output_dir log binary status
+  root=$(git rev-parse --show-toplevel)
+  [ -f "${root}/${input}" ] || die "No input file ${input} in ${root}."
+
+  if [ "${input}" = 'index.qmd' ]; then
+    output_dir="${root}/_site-q2"
+    log="${output_dir}/q2-render.log"
+  else
+    local name
+    name=$(basename "${input}" .qmd)
+    output_dir="${root}/_site-q2/probes/${name}"
+    log="${root}/_site-q2/probes/${name}.log"
+  fi
+  mkdir -p "${output_dir}"
+
+  resolve_release
+  binary=$(fetch_q2)
+  log_header "${input}" >"${log}"
+
+  status=0
+  if [ "${input}" = 'index.qmd' ]; then
+    (cd "${root}" && unset VIRTUAL_ENV &&
+      uv run "${binary}" render "${input}" --output-dir "${output_dir}") >>"${log}" 2>&1 ||
+      status=$?
+  else
+    # A probe lives under .claude/, which q2 excludes from the project, and q2
+    # only writes under the input's folder. So the probe renders on its own in
+    # a scratch folder that links the brand and assets, then is copied over.
+    local workdir
+    workdir=$(mktemp -d)
+    cp "${root}/${input}" "${workdir}/"
+    ln -s "${root}/_brand.yml" "${root}/assets" "${workdir}/"
+    (cd "${workdir}" && unset VIRTUAL_ENV &&
+      uv run --project "${root}" "${binary}" render "$(basename "${input}")") >>"${log}" 2>&1 ||
+      status=$?
+    rsync -a --exclude '/assets' --exclude '/_brand.yml' "${workdir}/" "${output_dir}/"
+  fi
+  echo "exit: ${status}" >>"${log}"
+  echo "q2 render of ${input} exited with ${status}. Log: ${log#"${root}"/}"
+  return "${status}"
+}
+
 main() {
   local command="${1:-}"
   case "${command}" in
+  render)
+    render "${2:-index.qmd}"
+    ;;
   fetch)
     local binary
     resolve_release
@@ -105,7 +164,7 @@ main() {
     "${binary}" --version
     ;;
   *)
-    die "Usage: $0 fetch"
+    die "Usage: $0 fetch | render [file.qmd]"
     ;;
   esac
 }

@@ -96,9 +96,20 @@ fetch_q2() {
 
   [ -f "${dir}/${Q2_ASSET}.sha256" ] ||
     die "No checksum file ${Q2_ASSET}.sha256 in release ${Q2_TAG}, so ${Q2_ASSET} cannot be verified. Delete ${dir} and retry."
-  if ! (cd "${dir}" && shasum -a 256 -c "${Q2_ASSET}.sha256" >/dev/null 2>&1); then
-    rm -f "${dir}/${Q2_ASSET}"
-    die "Checksum mismatch for ${Q2_ASSET}. Delete ${dir} and retry."
+  local checker check
+  if command -v shasum >/dev/null 2>&1; then
+    checker=(shasum -a 256 -c)
+  elif command -v sha256sum >/dev/null 2>&1; then
+    checker=(sha256sum -c)
+  else
+    die "Neither shasum nor sha256sum is installed, so ${Q2_ASSET} cannot be verified."
+  fi
+  if ! check=$(cd "${dir}" && "${checker[@]}" "${Q2_ASSET}.sha256" 2>&1); then
+    if [[ "${check}" == *"${Q2_ASSET}: FAILED"* ]]; then
+      rm -f "${dir}/${Q2_ASSET}"
+      die "Checksum mismatch for ${Q2_ASSET}. Removed the bad download; run again."
+    fi
+    die "Could not verify ${Q2_ASSET} in ${dir}: ${check}"
   fi
 
   # Extract next to bin/ and move q2 in only once it is complete, so an
@@ -133,7 +144,8 @@ render() {
   local input="$1"
   shift
   local root abs
-  root=$(cd "$(git rev-parse --show-toplevel)" && pwd -P)
+  root=$(git rev-parse --show-toplevel 2>/dev/null) || die "Not in a git repository. Run the script from the dashboard repository."
+  root=$(cd "${root}" && pwd -P)
   [ -f "${input}" ] || die "No input file ${input}."
 
   # Use the path from the repository root, so that ./index.qmd is the
@@ -190,7 +202,10 @@ render() {
   # even when this render produced nothing. The dashboard keeps its log and
   # the probe outputs that share _site-q2/.
   mkdir -p "${rendered}"
-  rsync -a --delete --exclude '/q2-render.log' --exclude '/probes' "${rendered}/" "${output_dir}/"
+  if ! rsync -a --delete --exclude '/q2-render.log' --exclude '/probes' "${rendered}/" "${output_dir}/" 2>>"${log}"; then
+    echo "Could not copy the output into ${output_dir#"${root}"/}." | tee -a "${log}" >&2
+    status=1
+  fi
   echo "exit: ${status}" >>"${log}"
   echo "q2 render of ${input} exited with ${status}. Log: ${log#"${root}"/}"
   return "${status}"

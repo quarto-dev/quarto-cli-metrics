@@ -6,7 +6,7 @@ set -euo pipefail
 # with it. Production stays on Quarto 1; this only writes to _site-q2/.
 #
 #   assets/scripts/q2-check.sh fetch
-#   assets/scripts/q2-check.sh render [file.qmd] [-- q2 render options...]
+#   assets/scripts/q2-check.sh [render [file.qmd] [-- q2 render options...]]
 #
 # Q2_VERSION selects the release: "nightly" (default) or a version such as
 # 0.42.0, which maps to tag v0.42.0.
@@ -47,8 +47,12 @@ resolve_release() {
     Q2_TAG="v${Q2_VERSION#v}"
   fi
 
-  release=$(gh release view "${Q2_TAG}" --repo "${Q2_REPO}" --json name,assets 2>/dev/null) ||
-    die "No q2 release for tag ${Q2_TAG}. Check Q2_VERSION."
+  if ! release=$(gh release view "${Q2_TAG}" --repo "${Q2_REPO}" --json name,assets 2>&1); then
+    if [ "${release}" = 'release not found' ]; then
+      die "No q2 release for tag ${Q2_TAG}. Check Q2_VERSION."
+    fi
+    die "Could not read q2 release ${Q2_TAG} from ${Q2_REPO} with gh: ${release}"
+  fi
 
   Q2_RELEASE_NAME=$(jq -r '.name' <<<"${release}")
   Q2_ASSET=$(jq -r --arg suffix "-${plat}.tar.gz" \
@@ -112,7 +116,19 @@ render() {
   shift || true
   local root output_dir log binary status
   root=$(git rev-parse --show-toplevel)
-  [ -f "${root}/${input}" ] || die "No input file ${input} in ${root}."
+  [ -f "${input}" ] || die "No input file ${input}."
+
+  # Use the path from the repository root, so that ./index.qmd is the
+  # dashboard and a probe is never the root folder, which would copy the
+  # whole repository.
+  input="$(cd "$(dirname "${input}")" && pwd -P)/$(basename "${input}")"
+  case "${input}" in
+  "$(cd "${root}" && pwd -P)"/*) input="${input#"$(cd "${root}" && pwd -P)"/}" ;;
+  *) die "Input ${input} is outside the repository ${root}." ;;
+  esac
+  if [ "${input}" != 'index.qmd' ] && [ "$(dirname "${input}")" = '.' ]; then
+    die "Probe ${input} is at the repository root. Put probes in their own folder, such as .claude/q2-migration/probes/."
+  fi
 
   if [ "${input}" = 'index.qmd' ]; then
     output_dir="${root}/_site-q2"
@@ -151,7 +167,7 @@ render() {
 
   status=0
   (cd "${workdir}" && unset VIRTUAL_ENV &&
-    uv run --project "${root}" "${binary}" render "$(basename "${input}")" "$@") >>"${log}" 2>&1 ||
+    uv run --frozen --project "${root}" "${binary}" render "$(basename "${input}")" "$@") >>"${log}" 2>&1 ||
     status=$?
   if [ -d "${rendered}" ]; then
     rsync -a --exclude '/assets' --exclude '/_brand.yml' --exclude '/data' --exclude '/_site' \
@@ -165,8 +181,8 @@ render() {
 main() {
   local command="${1:-}"
   case "${command}" in
-  render)
-    shift
+  '' | render)
+    shift || true
     local input='index.qmd'
     if [ "$#" -gt 0 ] && [ "$1" != '--' ]; then
       input="$1"

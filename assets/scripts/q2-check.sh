@@ -6,7 +6,7 @@ set -euo pipefail
 # with it. Production stays on Quarto 1; this only writes to _site-q2/.
 #
 #   assets/scripts/q2-check.sh fetch
-#   assets/scripts/q2-check.sh render [file.qmd]
+#   assets/scripts/q2-check.sh render [file.qmd] [-- q2 render options...]
 #
 # Q2_VERSION selects the release: "nightly" (default) or a version such as
 # 0.42.0, which maps to tag v0.42.0.
@@ -100,13 +100,16 @@ log_header() {
   echo "platform: $(platform)"
   echo "date: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
   echo "input: ${input}"
+  echo "options: ${*:2}"
   echo
 }
 
 # Render index.qmd into _site-q2/, or a single document into
-# _site-q2/probes/<name>/, keeping the full q2 output in a log.
+# _site-q2/probes/<name>/, keeping the full q2 output in a log. Arguments
+# after the input go to `q2 render` as they are, for example `-M key:value`.
 render() {
   local input="${1:-index.qmd}"
+  shift || true
   local root output_dir log binary status
   root=$(git rev-parse --show-toplevel)
   [ -f "${root}/${input}" ] || die "No input file ${input} in ${root}."
@@ -124,25 +127,35 @@ render() {
 
   resolve_release
   binary=$(fetch_q2)
-  log_header "${input}" >"${log}"
+  log_header "${input}" "$@" >"${log}"
+
+  # q2 renders in a scratch folder, never in the repository: its
+  # --output-dir does not move the project's allowed output root, so writing
+  # straight to _site-q2/ fails, and the default would overwrite _site/.
+  # Sources are copied, not linked, because q2 follows a link to its real
+  # path, which falls outside the folder. data/ is only read by Python, so a
+  # link is enough there.
+  local workdir rendered
+  workdir=$(mktemp -d)
+  cp -R "${root}/_brand.yml" "${root}/assets" "${workdir}/"
+  if [ "${input}" = 'index.qmd' ]; then
+    cp "${root}/_quarto.yml" "${root}/index.qmd" "${workdir}/"
+    ln -s "${root}/data" "${workdir}/data"
+    rendered="${workdir}/_site"
+  else
+    # A probe lives under .claude/, which q2 excludes from the project. Its
+    # whole folder is copied so that files it includes come with it.
+    cp -R "${root}/$(dirname "${input}")/." "${workdir}/"
+    rendered="${workdir}"
+  fi
 
   status=0
-  if [ "${input}" = 'index.qmd' ]; then
-    (cd "${root}" && unset VIRTUAL_ENV &&
-      uv run "${binary}" render "${input}" --output-dir "${output_dir}") >>"${log}" 2>&1 ||
-      status=$?
-  else
-    # A probe lives under .claude/, which q2 excludes from the project, and q2
-    # only writes under the input's folder. So the probe renders on its own in
-    # a scratch folder that links the brand and assets, then is copied over.
-    local workdir
-    workdir=$(mktemp -d)
-    cp "${root}/${input}" "${workdir}/"
-    ln -s "${root}/_brand.yml" "${root}/assets" "${workdir}/"
-    (cd "${workdir}" && unset VIRTUAL_ENV &&
-      uv run --project "${root}" "${binary}" render "$(basename "${input}")") >>"${log}" 2>&1 ||
-      status=$?
-    rsync -a --exclude '/assets' --exclude '/_brand.yml' "${workdir}/" "${output_dir}/"
+  (cd "${workdir}" && unset VIRTUAL_ENV &&
+    uv run --project "${root}" "${binary}" render "$(basename "${input}")" "$@") >>"${log}" 2>&1 ||
+    status=$?
+  if [ -d "${rendered}" ]; then
+    rsync -a --exclude '/assets' --exclude '/_brand.yml' --exclude '/data' --exclude '/_site' \
+      --exclude '*.qmd' --exclude '/_quarto.yml' "${rendered}/" "${output_dir}/"
   fi
   echo "exit: ${status}" >>"${log}"
   echo "q2 render of ${input} exited with ${status}. Log: ${log#"${root}"/}"
@@ -153,7 +166,14 @@ main() {
   local command="${1:-}"
   case "${command}" in
   render)
-    render "${2:-index.qmd}"
+    shift
+    local input='index.qmd'
+    if [ "$#" -gt 0 ] && [ "$1" != '--' ]; then
+      input="$1"
+      shift
+    fi
+    [ "${1:-}" = '--' ] && shift
+    render "${input}" "$@"
     ;;
   fetch)
     local binary
@@ -164,7 +184,7 @@ main() {
     "${binary}" --version
     ;;
   *)
-    die "Usage: $0 fetch | render [file.qmd]"
+    die "Usage: $0 fetch | render [file.qmd] [-- q2 render options...]"
     ;;
   esac
 }

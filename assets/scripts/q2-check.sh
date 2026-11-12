@@ -2,11 +2,11 @@
 
 set -euo pipefail
 
-# Fetch a q2 release binary and render the dashboard, or a single document,
-# with it. Production stays on Quarto 1; this only writes to _site-q2/.
+# Fetch a q2 release binary and render the dashboard with it into _site-q2/.
+# Production stays on Quarto 1. q2 bugs are left to show as failures.
 #
 #   assets/scripts/q2-check.sh fetch
-#   assets/scripts/q2-check.sh [render [file.qmd] [-- q2 render options...]]
+#   assets/scripts/q2-check.sh [render] [-- q2 render options...]
 #
 # Q2_VERSION selects the release: "nightly" (default) or a version such as
 # 0.42.0, which maps to tag v0.42.0.
@@ -14,19 +14,11 @@ set -euo pipefail
 Q2_REPO='quarto-dev/q2'
 Q2_VERSION="${Q2_VERSION:-nightly}"
 Q2_CACHE="${HOME}/.cache/q2"
-Q2_WORKDIR=''
 
 die() {
   echo "Error: $*" >&2
   exit 1
 }
-
-cleanup() {
-  if [ -n "${Q2_WORKDIR}" ]; then
-    rm -rf -- "${Q2_WORKDIR:?}"
-  fi
-}
-trap cleanup EXIT
 
 # Set Q2_PLATFORM to <os>_<arch> as used in q2 release asset names.
 detect_platform() {
@@ -128,90 +120,31 @@ fetch_q2() {
 }
 
 log_header() {
-  local input="$1"
   echo "q2: ${Q2_RELEASE_NAME}"
   echo "platform: ${Q2_PLATFORM}"
   echo "date: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-  echo "input: ${input}"
-  echo "options: ${*:2}"
+  echo "options: $*"
   echo
 }
 
-# Render index.qmd into _site-q2/, or a single document into
-# _site-q2/probes/<path without .qmd>/, keeping the full q2 output in a log. Arguments
-# after the input go to `q2 render` as they are, for example `-M key:value`.
+# Render index.qmd into _site-q2/ and keep the full q2 output in
+# _site-q2/q2-render.log. Arguments go to `q2 render` as they are.
 render() {
-  local input="$1"
-  shift
-  local root abs
-  root=$(git rev-parse --show-toplevel 2>/dev/null) || die "Not in a git repository. Run the script from the dashboard repository."
-  root=$(cd "${root}" && pwd -P)
-  [ -f "${input}" ] || die "No input file ${input}."
-
-  # Use the path from the repository root, so that ./index.qmd is the
-  # dashboard.
-  abs="$(cd "$(dirname "${input}")" && pwd -P)/$(basename "${input}")"
-  input="${abs#"${root}"/}"
-  [ "${input}" != "${abs}" ] || die "Input ${abs} is outside the repository ${root}."
+  local root binary log status=0
+  root=$(git rev-parse --show-toplevel 2>/dev/null) ||
+    die "Not in a git repository. Run the script from the dashboard repository."
 
   resolve_release
-  local binary
   binary=$(fetch_q2)
 
-  # q2 renders in a scratch folder, never in the repository: its
-  # --output-dir does not move the project's allowed output root, so writing
-  # straight to _site-q2/ fails, and the default would overwrite _site/.
-  # Sources are copied, not linked, because q2 follows a link to its real
-  # path, which falls outside the folder. data/ is only read by Python, so a
-  # link is enough there.
-  Q2_WORKDIR=$(mktemp -d)
-  cp -R "${root}/_brand.yml" "${root}/assets" "${Q2_WORKDIR}/"
-
-  local output_dir log rendered expected
-  local skip=()
-  if [ "${input}" = 'index.qmd' ]; then
-    output_dir="${root}/_site-q2"
-    log="${output_dir}/q2-render.log"
-    cp "${root}/_quarto.yml" "${root}/index.qmd" "${Q2_WORKDIR}/"
-    ln -s "${root}/data" "${Q2_WORKDIR}/data"
-    rendered="${Q2_WORKDIR}/_site"
-    expected="${rendered}"
-    skip=(--exclude '/q2-render.log' --exclude '/probes')
-  else
-    # A probe lives under .claude/, which q2 excludes from the project. Its
-    # folder is copied so that files it includes come with it, so it must not
-    # be the repository root. It renders in place: a single-file render with
-    # --output-dir drops the figures it executes (Q-5-6).
-    [ "$(dirname "${input}")" != '.' ] ||
-      die "Probe ${input} is at the repository root. Put probes in their own folder, such as .claude/q2-migration/probes/."
-    output_dir="${root}/_site-q2/probes/${input%.qmd}"
-    log="${output_dir}.log"
-    cp -R "${root}/$(dirname "${input}")/." "${Q2_WORKDIR}/"
-    rendered="${Q2_WORKDIR}"
-    expected="${rendered}/$(basename "${input}" .qmd).html"
-    skip=(--exclude '*.qmd' --exclude '/assets' --exclude '/_brand.yml')
-  fi
-  mkdir -p "${output_dir}"
-  log_header "${input}" "$@" >"${log}"
-
-  local status=0
-  (cd "${Q2_WORKDIR}" && unset VIRTUAL_ENV &&
-    uv run --frozen --project "${root}" "${binary}" render "$(basename "${input}")" "$@") >>"${log}" 2>&1 ||
+  mkdir -p "${root}/_site-q2"
+  log="${root}/_site-q2/q2-render.log"
+  log_header "$@" >"${log}"
+  (cd "${root}" && unset VIRTUAL_ENV &&
+    uv run --frozen "${binary}" render index.qmd --output-dir _site-q2 "$@") >>"${log}" 2>&1 ||
     status=$?
-  if [ "${status}" -eq 0 ] && [ ! -e "${expected}" ]; then
-    echo "q2 exited with 0 but did not write ${expected#"${Q2_WORKDIR}"/}." >>"${log}"
-    status=1
-  fi
-  # Mirror the new output, so that nothing from an earlier run stays behind,
-  # even when this render produced nothing. The dashboard keeps its log and
-  # the probe outputs that share _site-q2/; a probe leaves its inputs out.
-  mkdir -p "${rendered}"
-  if ! rsync -a --delete "${skip[@]}" "${rendered}/" "${output_dir}/" 2>>"${log}"; then
-    echo "Could not copy the output into ${output_dir#"${root}"/}." | tee -a "${log}" >&2
-    status=1
-  fi
   echo "exit: ${status}" >>"${log}"
-  echo "q2 render of ${input} exited with ${status}. Log: ${log#"${root}"/}"
+  echo "q2 render of index.qmd exited with ${status}. Log: _site-q2/q2-render.log"
   return "${status}"
 }
 
@@ -220,13 +153,8 @@ main() {
   case "${command}" in
   '' | render)
     shift || true
-    local input='index.qmd'
-    if [ "$#" -gt 0 ] && [ "$1" != '--' ]; then
-      input="$1"
-      shift
-    fi
     [ "${1:-}" = '--' ] && shift
-    render "${input}" "$@"
+    render "$@"
     ;;
   fetch)
     local binary
@@ -237,7 +165,7 @@ main() {
     "${binary}" --version
     ;;
   *)
-    die "Usage: $0 fetch | render [file.qmd] [-- q2 render options...]"
+    die "Usage: $0 fetch | [render] [-- q2 render options...]"
     ;;
   esac
 }

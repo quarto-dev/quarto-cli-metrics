@@ -1,6 +1,7 @@
 number,createdAt,closed,isAnswered,answerChosenAt,category,repliedAt
+15343,2026-11-12T03:48:50Z,false,null,null,Show and Tell,2026-11-12T04:06:54Z
 15338,2026-11-11T07:35:57Z,true,null,null,Feature Requests,2026-11-11T07:47:27Z
-15337,2026-11-10T16:57:50Z,false,false,null,Q&A (Q1),2026-11-10T17:20:20Z
+15337,2026-11-10T16:57:50Z,false,true,2026-11-12T10:41:19Z,Q&A (Q1),2026-11-10T17:20:20Z
 15328,2026-11-10T12:25:51Z,false,null,null,Feature Requests,2026-11-10T13:28:31Z
 14888,2026-09-14T12:51:04Z,false,null,null,Feature Requests,2026-09-14T12:56:20Z
 15283,2026-11-04T06:57:40Z,false,true,2026-11-04T09:41:35Z,Q&A (Q1),2026-11-04T09:10:17Z

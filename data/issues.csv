@@ -1,5 +1,8 @@
 number,created,closed,state,label,milestone,reactions
-15341,2026-11-11t21:56:57z,null,open,bug,none,0
+15349,2026-11-12t12:07:25z,null,open,bug,none,0
+15349,2026-11-12t12:07:25z,null,open,extensions,none,0
+15349,2026-11-12t12:07:25z,null,open,localization,none,0
+15341,2026-11-11t21:56:57z,2026-11-12t14:05:03z,closed,bug,v1.12,0
 15340,2026-11-11t17:30:29z,null,open,bug,none,0
 15340,2026-11-11t17:30:29z,null,open,listings,none,0
 15335,2026-11-10t16:53:17z,null,open,bug,future,0

@@ -1775,8 +1775,8 @@ number,created,closed,state,label,milestone,reactions
 13474,2025-09-30t15:45:10z,2025-10-03t20:51:19z,closed,bug,v1.9,0
 13474,2025-09-30t15:45:10z,2025-10-03t20:51:19z,closed,typst,v1.9,0
 13474,2025-09-30t15:45:10z,2025-10-03t20:51:19z,closed,brand,v1.9,0
-13464,2025-09-29t17:52:20z,null,open,bug,future,0
-13464,2025-09-29t17:52:20z,null,open,preview,future,0
+13464,2025-09-29t17:52:20z,null,open,bug,future,1
+13464,2025-09-29t17:52:20z,null,open,preview,future,1
 13463,2025-09-29t16:34:08z,2026-09-02t09:10:09z,closed,bug,v1.11,1
 13463,2025-09-29t16:34:08z,2026-09-02t09:10:09z,closed,accessibility,v1.11,1
 13463,2025-09-29t16:34:08z,2026-09-02t09:10:09z,closed,dark-mode,v1.11,1
@@ -3443,8 +3443,8 @@ number,created,closed,state,label,milestone,reactions
 11460,2024-11-15t22:42:38z,null,open,triaged-to,future,0
 11454,2024-11-15t19:48:00z,2025-05-20t16:34:40z,closed,early-in-release,v1.8,0
 11454,2024-11-15t19:48:00z,2025-05-20t16:34:40z,closed,maintenance,v1.8,0
-11443,2024-11-14t23:19:09z,null,open,bug,v1.12,0
-11443,2024-11-14t23:19:09z,null,open,manuscript,v1.12,0
+11443,2024-11-14t23:19:09z,null,open,bug,v1.12,1
+11443,2024-11-14t23:19:09z,null,open,manuscript,v1.12,1
 11441,2024-11-14t22:52:47z,2024-12-11t14:55:41z,closed,bug,v1.7,0
 11441,2024-11-14t22:52:47z,2024-12-11t14:55:41z,closed,shortcodes,v1.7,0
 11438,2024-11-14t20:19:08z,2025-01-08t14:42:42z,closed,enhancement,v1.7,1

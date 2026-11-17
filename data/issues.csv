@@ -1,4 +1,18 @@
 number,created,closed,state,label,milestone,reactions
+15381,2026-11-16t19:25:19z,null,open,enhancement,none,0
+15381,2026-11-16t19:25:19z,null,open,docx,none,0
+15381,2026-11-16t19:25:19z,null,open,brand,none,0
+15378,2026-11-16t17:44:27z,2026-11-16t19:13:46z,closed,bug,v1.12,0
+15378,2026-11-16t17:44:27z,2026-11-16t19:13:46z,closed,revealjs,v1.12,0
+15378,2026-11-16t17:44:27z,2026-11-16t19:13:46z,closed,beamer,v1.12,0
+15378,2026-11-16t17:44:27z,2026-11-16t19:13:46z,closed,dashboards,v1.12,0
+15378,2026-11-16t17:44:27z,2026-11-16t19:13:46z,closed,layout,v1.12,0
+15376,2026-11-16t16:09:26z,2026-11-16t18:25:52z,closed,bug,none,0
+15376,2026-11-16t16:09:26z,2026-11-16t18:25:52z,closed,windows,none,0
+15376,2026-11-16t16:09:26z,2026-11-16t18:25:52z,closed,latex,none,0
+15376,2026-11-16t16:09:26z,2026-11-16t18:25:52z,closed,bibliography,none,0
+15371,2026-11-16t13:45:33z,2026-11-16t15:58:55z,closed,bug,v1.12,0
+15371,2026-11-16t13:45:33z,2026-11-16t15:58:55z,closed,authors,v1.12,0
 15367,2026-11-13t21:28:32z,null,open,bug,none,0
 15362,2026-11-13t17:07:06z,null,open,bug,none,0
 15361,2026-11-13t17:07:05z,null,open,bug,none,0
@@ -388,6 +402,8 @@ number,created,closed,state,label,milestone,reactions
 14961,2026-09-29t16:00:51z,null,open,accessibility,v1.12,0
 14961,2026-09-29t16:00:51z,null,open,revealjs,v1.12,0
 14960,2026-09-29t08:04:23z,2026-10-01t13:28:25z,closed,enhancement,v1.11,0
+15374,2026-09-28t22:55:54z,null,open,bug,none,1
+15374,2026-09-28t22:55:54z,null,open,docx,none,1
 14959,2026-09-28t21:58:28z,null,open,accessibility,v1.12,0
 14959,2026-09-28t21:58:28z,null,open,revealjs,v1.12,0
 14959,2026-09-28t21:58:28z,null,open,html,v1.12,0

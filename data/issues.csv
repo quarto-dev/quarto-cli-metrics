@@ -1,4 +1,12 @@
 number,created,closed,state,label,milestone,reactions
+15389,2026-11-17t14:14:08z,null,open,bug,none,0
+15389,2026-11-17t14:14:08z,null,open,accessibility,none,0
+15389,2026-11-17t14:14:08z,null,open,html,none,0
+15383,2026-11-17t09:23:14z,null,open,enhancement,none,0
+15383,2026-11-17t09:23:14z,null,open,brand,none,0
+15382,2026-11-17t09:08:29z,null,open,bug,none,0
+15382,2026-11-17t09:08:29z,null,open,callouts,none,0
+15382,2026-11-17t09:08:29z,null,open,html,none,0
 15381,2026-11-16t19:25:19z,null,open,enhancement,none,0
 15381,2026-11-16t19:25:19z,null,open,docx,none,0
 15381,2026-11-16t19:25:19z,null,open,brand,none,0
@@ -5837,9 +5845,9 @@ number,created,closed,state,label,milestone,reactions
 8943,2024-03-01t10:33:55z,2024-06-27t20:49:35z,closed,documentation,v1.5,0
 8940,2024-02-29t19:55:13z,null,open,bug,future,0
 8940,2024-02-29t19:55:13z,null,open,listings,future,0
-8938,2024-02-29t19:05:55z,null,open,bug,v1.12,1
-8938,2024-02-29t19:05:55z,null,open,crossref,v1.12,1
-8938,2024-02-29t19:05:55z,null,open,revealjs,v1.12,1
+8938,2024-02-29t19:05:55z,2026-11-17t14:21:57z,closed,bug,v1.12,1
+8938,2024-02-29t19:05:55z,2026-11-17t14:21:57z,closed,crossref,v1.12,1
+8938,2024-02-29t19:05:55z,2026-11-17t14:21:57z,closed,revealjs,v1.12,1
 8932,2024-02-29t13:41:09z,2024-10-17t20:08:39z,closed,bug,v1.6,0
 8932,2024-02-29t13:41:09z,2024-10-17t20:08:39z,closed,websites,v1.6,0
 8930,2024-02-29t12:28:04z,2024-06-05t18:04:40z,closed,duplicate,none,0

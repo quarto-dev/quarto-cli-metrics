@@ -1,4 +1,16 @@
 number,created,closed,state,label,milestone,reactions
+15403,2026-11-19t15:28:32z,null,open,bug,none,0
+15403,2026-11-19t15:28:32z,null,open,docx,none,0
+15402,2026-11-19t15:14:34z,null,open,bug,none,0
+15402,2026-11-19t15:14:34z,null,open,accessibility,none,0
+15402,2026-11-19t15:14:34z,null,open,revealjs,none,0
+15401,2026-11-19t15:14:31z,null,open,bug,none,1
+15401,2026-11-19t15:14:31z,null,open,accessibility,none,1
+15400,2026-11-19t15:14:16z,null,open,bug,none,0
+15400,2026-11-19t15:14:16z,null,open,typst,none,0
+15399,2026-11-19t15:13:42z,null,open,enhancement,none,1
+15399,2026-11-19t15:13:42z,null,open,docx,none,1
+15399,2026-11-19t15:13:42z,null,open,templates,none,1
 15396,2026-11-18t17:10:33z,null,open,bug,none,0
 15396,2026-11-18t17:10:33z,null,open,docusaurus,none,0
 15396,2026-11-18t17:10:33z,null,open,math,none,0

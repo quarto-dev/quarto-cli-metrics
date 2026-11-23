@@ -1,4 +1,11 @@
 number,created,closed,state,label,milestone,reactions
+15416,2026-11-22t23:12:15z,null,open,bug,none,0
+15414,2026-11-22t21:38:05z,null,open,enhancement,none,0
+15414,2026-11-22t21:38:05z,null,open,callouts,none,0
+15414,2026-11-22t21:38:05z,null,open,typst,none,0
+15413,2026-11-22t18:15:12z,null,open,bug,none,1
+15413,2026-11-22t18:15:12z,null,open,listings,none,1
+15413,2026-11-22t18:15:12z,null,open,metadata,none,1
 15409,2026-11-21t01:01:36z,null,open,none,none,0
 15408,2026-11-20t20:35:45z,null,open,none,none,0
 15407,2026-11-20t20:05:56z,null,open,enhancement,none,1

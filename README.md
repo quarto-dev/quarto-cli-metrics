@@ -24,7 +24,7 @@ They store it as CSV files in [`data/`](data/), and the `Deploy` workflow then r
 
 ## Local rendering
 
-The project uses [uv](https://docs.astral.sh/uv/) for Python and needs a recent [Quarto](https://quarto.org/) release.
+The project uses [uv](https://docs.astral.sh/uv/) for Python and needs a [Quarto pre-release](https://quarto.org/docs/download/prerelease.html), the same version as the `Deploy` workflow.
 
 ```bash
 uv sync

@@ -639,7 +639,6 @@ for mode in ["light", "dark"]:
 
 ### Column {width=50%}
 
-
 ```{python}
 labels_to_exclude = [
     "bug", "enhancement", "duplicate",
@@ -692,7 +691,7 @@ def top_labels_df(sort_by):
             (pl.col("label") + " (" + pl.col("count_label").cast(pl.String) + ")")
                 .str.to_uppercase().cast(pl.datatypes.Categorical)
         ) \
-        .filter(pl.col("label").is_in(pl.col("label").cat.get_categories().tail(25))) \
+        .filter(pl.col("label").is_in(pl.col("label").unique(maintain_order=True).tail(25).implode())) \
         .with_columns(
             pl.when(pl.col("type").is_in(["bug"]))
                 .then((pl.col("count")) * -1)

@@ -1,13 +1,13 @@
 [project]
-name = "quarto-internal-metrics"
+name = "quarto-cli-metrics"
 version = "0.2.0"
 requires-python = "==3.14.*"
 dependencies = [
-    "great-tables>=0.23.0",
-    "ipython>=9.15.0",
+    "great-tables>=1.2.0",
+    "ipython>=9.19.1",
     "jupyter>=1.1.1",
-    "plotnine>=0.15.7",
-    "polars>=1.43.1",
-    "pyarrow>=25.0.0",
-    "pyfonts>=1.4.1",
+    "plotnine>=0.15.9",
+    "polars>=2.2.0",
+    "pyarrow>=26.0.1",
+    "pyfonts>=1.4.2",
 ]

@@ -15,7 +15,7 @@ The dashboard has three parts:
 
 - Issues and discussions over the last week, month, year and all time, with a summary.
 - Downloads of Quarto releases, by version and by month.
-- Milestones, with bug and enhancement issues per milestone, and the top 25 labels on open issues by issue count and by reactions.
+- Milestones, with bug and enhancement issues per milestone, and the top 25 labels on open issues with no milestone or the `future` milestone, by issue count and by reactions.
 
 ## Data
 

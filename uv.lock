@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.14.*"
 resolution-markers = [
     "sys_platform == 'emscripten'",
@@ -1543,7 +1543,7 @@ wheels = [
 ]
 
 [[package]]
-name = "quarto-internal-metrics"
+name = "quarto-cli-metrics"
 version = "0.2.0"
 source = { virtual = "." }
 dependencies = [

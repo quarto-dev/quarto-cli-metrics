@@ -1,3 +1,5 @@
 project:
   type: default
   output-dir: _site
+
+brand: _brand.yml

@@ -3,6 +3,7 @@ title: "Quarto CLI - Metrics"
 format:
   dashboard:
     logo: assets/images/quarto-icon.svg
+    logo-alt: "Quarto CLI Metrics"
     nav-buttons: [github]
     theme:
       - cosmo

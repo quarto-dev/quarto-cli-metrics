@@ -1,4 +1,12 @@
 number,created,closed,state,label,milestone,reactions
+15456,2026-12-02t19:44:52z,null,open,bug,none,0
+15456,2026-12-02t19:44:52z,null,open,upstream,none,0
+15456,2026-12-02t19:44:52z,null,open,windows,none,0
+15456,2026-12-02t19:44:52z,null,open,latex,none,0
+15456,2026-12-02t19:44:52z,null,open,citations,none,0
+15451,2026-12-02t09:39:37z,null,open,bug,none,0
+15451,2026-12-02t09:39:37z,null,open,extensions,none,0
+15451,2026-12-02t09:39:37z,null,open,revealjs,none,0
 15447,2026-12-01t16:10:06z,null,open,bug,none,0
 15447,2026-12-01t16:10:06z,null,open,accessibility,none,0
 15447,2026-12-01t16:10:06z,null,open,dashboards,none,0
@@ -12822,7 +12830,7 @@ number,created,closed,state,label,milestone,reactions
 99,2021-09-01t08:49:13z,2021-09-02t21:46:29z,closed,none,none,0
 98,2021-08-30t18:21:41z,2021-08-30t18:50:56z,closed,none,none,0
 97,2021-08-30t15:58:06z,2021-09-12t10:39:48z,closed,none,none,0
-95,2021-08-20t06:59:50z,2022-03-15t02:00:33z,closed,none,none,1
+95,2021-08-20t06:59:50z,2022-03-15t02:00:33z,closed,none,none,2
 94,2021-08-19t21:01:29z,2021-09-02t21:46:59z,closed,none,none,0
 93,2021-08-18t14:04:16z,2021-08-18t18:17:34z,closed,none,none,0
 92,2021-08-17t13:51:20z,2022-01-09t13:39:45z,closed,none,none,0

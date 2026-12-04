@@ -45,7 +45,10 @@ fi
 echo "Fetching releases..."
 RESPONSES=$(gh_rest_paginate "${SCRIPT}" "repos/${OWNER}/${REPO}/releases?per_page=100") || exit 1
 
-fetched_count=$(echo "${RESPONSES}" | jq '[.[][]] | length')
+# The list uses offset pagination, so a release published during the fetch
+# shifts later pages and returns one release twice.
+RELEASES=$(echo "${RESPONSES}" | jq '[.[][]] | unique_by(.tag_name)')
+fetched_count=$(echo "${RELEASES}" | jq 'length')
 
 if [ "${fetched_count}" -lt "${total_count}" ]; then
   echo "::error file=assets/scripts/${SCRIPT},title=Incomplete Fetch::Fetched ${fetched_count} releases but the API reports ${total_count}. Refusing to write truncated data."
@@ -57,7 +60,7 @@ echo "Fetched ${fetched_count} releases (API reports ${total_count})."
 # Pre-1.0 releases are left out, because neither tidy_downloads.py nor
 # index.qmd analyses them. The field names are those of the GraphQL payload
 # that earlier snapshots and tidy_downloads.py use.
-RESULTS=$(echo "${RESPONSES}" | jq '[.[][] | select(.tag_name | startswith("v0.") | not) | {
+RESULTS=$(echo "${RELEASES}" | jq '[.[] | select(.tag_name | startswith("v0.") | not) | {
   tagName: .tag_name,
   createdAt: .created_at,
   isPrerelease: .prerelease,

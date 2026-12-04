@@ -29,11 +29,12 @@ snapshots_df = pl.concat([
 # spike of several hundred thousand downloads against real traffic of a few
 # thousand a month.
 #
-# Snapshots up to 2026-12-03 hold the newest 1000 releases (the GraphQL cap)
-# and later ones hold every release, so the release count cannot tell a
-# complete snapshot from a partial one. Because truncation removes a block of
-# the oldest releases, a snapshot that still holds the oldest release analysed
-# here holds every release analysed here. The newest snapshot sets that
+# Snapshots written before the fetch moved to the REST list endpoint hold the
+# newest 1000 releases (the GraphQL cap) and later ones hold every release,
+# so the release count cannot tell a complete snapshot from a partial one.
+# Because truncation removes a block of the oldest releases, a snapshot that
+# still holds the oldest release analysed here holds every release analysed
+# here. The newest snapshot sets that
 # release, so a release deleted upstream does not mark every later snapshot
 # as partial.
 oldest_tag = snapshots_df \

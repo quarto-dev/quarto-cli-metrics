@@ -33,8 +33,11 @@ snapshots_df = pl.concat([
 # and later ones hold every release, so the release count cannot tell a
 # complete snapshot from a partial one. Because truncation removes a block of
 # the oldest releases, a snapshot that still holds the oldest release analysed
-# here holds every release analysed here.
+# here holds every release analysed here. The newest snapshot sets that
+# release, so a release deleted upstream does not mark every later snapshot
+# as partial.
 oldest_tag = snapshots_df \
+    .filter(pl.col("filename") == pl.col("filename").max()) \
     .select(pl.col("tagName").get(pl.col("createdAt").arg_min())) \
     .item()
 

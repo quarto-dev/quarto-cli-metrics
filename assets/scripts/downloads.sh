@@ -30,6 +30,7 @@ query ($owner: String!, $repo: String!) {
 }
 '
 
+rate_limit_status graphql
 rate_limit_status core
 
 echo "Counting releases..."

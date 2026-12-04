@@ -11,13 +11,15 @@ Finally, it writes the tidied data to 'data/downloads-tidy.csv'.
 """
 
 import glob
+
 import polars as pl
 
 snapshots_df = pl.concat([
     pl.read_json(source=file).with_columns(pl.lit(file).alias("filename"))
     for file in glob.glob("data/downloads/json/*.json")
 ]) \
-    .unique(subset=["filename", "tagName"], keep="first", maintain_order=True)
+    .unique(subset=["filename", "tagName"], keep="first", maintain_order=True) \
+    .filter(pl.col("tagName").str.starts_with("v0.").not_())
 
 # A third of the snapshots written before the fetch script used `gh api
 # --paginate` are truncated: the hand-rolled cursor loop could stop early and
@@ -27,17 +29,18 @@ snapshots_df = pl.concat([
 # spike of several hundred thousand downloads against real traffic of a few
 # thousand a month.
 #
-# The API caps this connection at 1000 releases, so a complete snapshot has
-# exactly as many as the fullest one ever seen and anything short is a partial
-# read. Every month retains at least one complete snapshot, so discarding the
-# rest costs no coverage. Comparing against the observed maximum rather than a
-# hardcoded 1000 keeps this correct if the cap ever moves.
-snapshot_sizes = snapshots_df \
-    .group_by("filename") \
-    .agg(pl.col("tagName").n_unique().alias("release_count"))
+# Snapshots up to 2026-12-03 hold the newest 1000 releases (the GraphQL cap)
+# and later ones hold every release, so the release count cannot tell a
+# complete snapshot from a partial one. Because truncation removes a block of
+# the oldest releases, a snapshot that still holds the oldest release analysed
+# here holds every release analysed here.
+oldest_tag = snapshots_df \
+    .sort("createdAt") \
+    .get_column("tagName") \
+    .first()
 
-complete_snapshots = snapshot_sizes \
-    .filter(pl.col("release_count") >= snapshot_sizes["release_count"].max()) \
+complete_snapshots = snapshots_df \
+    .filter(pl.col("tagName") == oldest_tag) \
     .select("filename")
 
 downloads_df = snapshots_df \
@@ -57,8 +60,7 @@ downloads_df = snapshots_df \
     }) \
     .filter(
         pl.col("assets") != "changelog.md",
-        pl.col("assets").str.contains("checksums.txt").not_(),
-        pl.col("version").str.contains("v0.9").not_()
+        pl.col("assets").str.contains("checksums.txt").not_()
     ) \
     .with_columns(
         pl.col("date").str.to_date("%Y-%m-%d"),

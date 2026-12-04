@@ -14,51 +14,42 @@ RELEASES_FILE="data/releases.csv"
 
 mkdir -p data
 
-# Page size stays at 50: GitHub caps the nodes a single query may request, and
-# 100 releases x 20 assets exceeds it with "Resource limits for this query
-# exceeded". Pagination is cheap now that it is not artificially delayed.
-# shellcheck disable=SC2016  # $owner, $repo and $endCursor are GraphQL variables, not shell ones.
-QUERY='
-query ($owner: String!, $repo: String!, $endCursor: String) {
+# The GraphQL releases connection stops paginating after 1000 nodes
+# (hasNextPage turns false), so it cannot reach the oldest releases.
+# The REST list endpoint has no such limit.
+# GraphQL is still the source of totalCount, read before the list so that a
+# release published in between cannot fail the check below.
+# shellcheck disable=SC2016  # $owner and $repo are GraphQL variables, not shell ones.
+COUNT_QUERY='
+query ($owner: String!, $repo: String!) {
   repository(name: $repo, owner: $owner) {
-    releases(first: 50, after: $endCursor) {
+    releases {
       totalCount
-      nodes {
-        tagName
-        createdAt
-        isPrerelease
-        releaseAssets(first: 20) {
-          nodes {
-            name
-            downloadCount
-          }
-        }
-      }
-      pageInfo {
-        hasNextPage
-        endCursor
-      }
     }
   }
 }
 '
 
-rate_limit_status graphql
+rate_limit_status core
+
+echo "Counting releases..."
+total_count=$(gh api graphql -f query="${COUNT_QUERY}" -f owner="${OWNER}" -f repo="${REPO}" --jq '.data.repository.releases.totalCount')
 
 echo "Fetching releases..."
-RESPONSES=$(gh_graphql_paginate "${SCRIPT}" "${QUERY}" -f owner="${OWNER}" -f repo="${REPO}") || exit 1
+RESPONSES=$(gh_rest_paginate "${SCRIPT}" "repos/${OWNER}/${REPO}/releases?per_page=100") || exit 1
 
-RESULTS=$(echo "${RESPONSES}" | jq '[.[].data.repository.releases.nodes[]]')
+# Keep the field names of the GraphQL payload that earlier snapshots and
+# tidy_downloads.py use.
+RESULTS=$(echo "${RESPONSES}" | jq '[.[][] | {
+  tagName: .tag_name,
+  createdAt: .created_at,
+  isPrerelease: .prerelease,
+  releaseAssets: {nodes: [.assets[] | {name, downloadCount: .download_count}]}
+}]')
 
-# A third of the snapshots committed before this script used `gh api
-# --paginate` are truncated at a page boundary: the hand-rolled cursor loop
-# could stop early and still write a partial file, because the only check was
-# that the result was non-empty. Compare against the connection's own
-# totalCount so a short read fails loudly instead of entering the dataset.
 fetched_count=$(echo "${RESULTS}" | jq 'length')
-total_count=$(echo "${RESPONSES}" | jq '.[0].data.repository.releases.totalCount')
 
-if [ "${fetched_count}" -ne "${total_count}" ]; then
+if [ "${fetched_count}" -lt "${total_count}" ]; then
   echo "::error file=assets/scripts/${SCRIPT},title=Incomplete Fetch::Fetched ${fetched_count} releases but the API reports ${total_count}. Refusing to write truncated data."
   exit 1
 fi

@@ -37,18 +37,17 @@ _is_retryable() {
   return 1
 }
 
-# Run a paginated GraphQL query and emit a JSON array of page responses.
+# Run a paginated `gh api` call and emit a JSON array of page responses.
 #
-#   gh_graphql_paginate <script-name> <query> [gh api arguments...]
+#   _gh_paginate <script-name> <jq-check> <gh api arguments...>
 #
-# The query must accept an $endCursor: String variable and select
-# pageInfo { hasNextPage endCursor }, which is what --paginate drives.
+# <jq-check> is a jq filter that must hold for the slurped pages.
 # Retries the whole pagination with exponential backoff on rate limits; any
 # other failure, including a partial or malformed response, fails immediately
 # rather than handing bad data to the caller.
-gh_graphql_paginate() {
+_gh_paginate() {
   local script="$1"
-  local query="$2"
+  local check="$2"
   shift 2
 
   local max_retries=5
@@ -63,12 +62,12 @@ gh_graphql_paginate() {
   while [ "${retry}" -lt "${max_retries}" ]; do
     # stderr is captured separately: gh writes progress and error text there,
     # and merging it into stdout would corrupt the JSON the caller parses.
-    response=$(gh api graphql --paginate --slurp -f query="${query}" "$@" 2>"${stderr_file}")
+    response=$(gh api --paginate --slurp "$@" 2>"${stderr_file}")
     gh_status=$?
     diagnostics=$(cat "${stderr_file}")
 
     if [ "${gh_status}" -eq 0 ] && [ -z "${diagnostics}" ] &&
-      echo "${response}" | jq -e 'all(.[]; has("errors") | not)' >/dev/null 2>&1; then
+      echo "${response}" | jq -e "${check}" >/dev/null 2>&1; then
       echo "${response}"
       return 0
     fi
@@ -95,6 +94,30 @@ gh_graphql_paginate() {
 
   echo "::error file=assets/scripts/${script},title=Max Retries::Exceeded maximum retries (${max_retries}) due to rate limiting." >&2
   return 1
+}
+
+# Run a paginated GraphQL query and emit a JSON array of page responses.
+#
+#   gh_graphql_paginate <script-name> <query> [gh api arguments...]
+#
+# The query must accept an $endCursor: String variable and select
+# pageInfo { hasNextPage endCursor }, which is what --paginate drives.
+gh_graphql_paginate() {
+  local script="$1"
+  local query="$2"
+  shift 2
+
+  _gh_paginate "${script}" 'all(.[]; has("errors") | not)' graphql -f query="${query}" "$@"
+}
+
+# Run a paginated REST list request and emit a JSON array of pages.
+#
+#   gh_rest_paginate <script-name> <endpoint> [gh api arguments...]
+gh_rest_paginate() {
+  local script="$1"
+  shift
+
+  _gh_paginate "${script}" 'all(.[]; type == "array")' "$@"
 }
 
 # Fail if a CSV holds nothing beyond its header.

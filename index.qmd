@@ -231,7 +231,7 @@ releases_df = pl \
     ) \
     .filter(pl.col("assets") != "checksums.txt") \
     .with_columns(pl.col("version").str.extract("([0-9]+.[0-9]+)").alias("major_minor")) \
-    .filter(pl.col("major_minor").str.contains("0.9").not_()) \
+    .filter(pl.col("major_minor").str.starts_with("0.").not_()) \
     .with_columns(
         pl.when(pl.col("is_prerelease"))
             .then(pl.lit("pre-release"))

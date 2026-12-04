@@ -9,6 +9,8 @@ format:
       - cosmo
       - brand
       - assets/stylesheets/style.scss
+execute:
+  fig-format: retina
 ---
 
 ```{python}

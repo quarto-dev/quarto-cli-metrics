@@ -45,16 +45,7 @@ fi
 echo "Fetching releases..."
 RESPONSES=$(gh_rest_paginate "${SCRIPT}" "repos/${OWNER}/${REPO}/releases?per_page=100") || exit 1
 
-# Keep the field names of the GraphQL payload that earlier snapshots and
-# tidy_downloads.py use.
-RESULTS=$(echo "${RESPONSES}" | jq '[.[][] | {
-  tagName: .tag_name,
-  createdAt: .created_at,
-  isPrerelease: .prerelease,
-  releaseAssets: {nodes: [.assets[] | {name, downloadCount: .download_count}]}
-}]')
-
-fetched_count=$(echo "${RESULTS}" | jq 'length')
+fetched_count=$(echo "${RESPONSES}" | jq '[.[][]] | length')
 
 if [ "${fetched_count}" -lt "${total_count}" ]; then
   echo "::error file=assets/scripts/${SCRIPT},title=Incomplete Fetch::Fetched ${fetched_count} releases but the API reports ${total_count}. Refusing to write truncated data."
@@ -62,6 +53,16 @@ if [ "${fetched_count}" -lt "${total_count}" ]; then
 fi
 
 echo "Fetched ${fetched_count} releases (API reports ${total_count})."
+
+# Pre-1.0 releases are left out, because neither tidy_downloads.py nor
+# index.qmd analyses them. The field names are those of the GraphQL payload
+# that earlier snapshots and tidy_downloads.py use.
+RESULTS=$(echo "${RESPONSES}" | jq '[.[][] | select(.tag_name | startswith("v0.") | not) | {
+  tagName: .tag_name,
+  createdAt: .created_at,
+  isPrerelease: .prerelease,
+  releaseAssets: {nodes: [.assets[] | {name, downloadCount: .download_count}]}
+}]')
 
 # data/releases.csv is a snapshot of the current download counts, so it is
 # rewritten on every run from the same payload as the daily JSON below.
@@ -100,4 +101,4 @@ fi
 
 echo "Writing JSON to ${OUTPUT_JSON}"
 echo "${RESULTS}" >"${OUTPUT_JSON}"
-echo "Successfully wrote ${fetched_count} releases to ${OUTPUT_JSON}"
+echo "Successfully wrote $(echo "${RESULTS}" | jq 'length') releases to ${OUTPUT_JSON}"

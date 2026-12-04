@@ -35,9 +35,8 @@ snapshots_df = pl.concat([
 # the oldest releases, a snapshot that still holds the oldest release analysed
 # here holds every release analysed here.
 oldest_tag = snapshots_df \
-    .sort("createdAt") \
-    .get_column("tagName") \
-    .first()
+    .select(pl.col("tagName").get(pl.col("createdAt").arg_min())) \
+    .item()
 
 complete_snapshots = snapshots_df \
     .filter(pl.col("tagName") == oldest_tag) \

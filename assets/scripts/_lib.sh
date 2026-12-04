@@ -100,8 +100,9 @@ _gh_paginate() {
 #
 #   gh_graphql_paginate <script-name> <query> [gh api arguments...]
 #
-# The query must accept an $endCursor: String variable and select
-# pageInfo { hasNextPage endCursor }, which is what --paginate drives.
+# To get more than one page, the query must accept an $endCursor: String
+# variable and select pageInfo { hasNextPage endCursor }, which is what
+# --paginate drives.
 gh_graphql_paginate() {
   local script="$1"
   local query="$2"

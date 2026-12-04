@@ -33,7 +33,13 @@ query ($owner: String!, $repo: String!) {
 rate_limit_status core
 
 echo "Counting releases..."
-total_count=$(gh api graphql -f query="${COUNT_QUERY}" -f owner="${OWNER}" -f repo="${REPO}" --jq '.data.repository.releases.totalCount')
+COUNT_RESPONSE=$(gh_graphql_paginate "${SCRIPT}" "${COUNT_QUERY}" -f owner="${OWNER}" -f repo="${REPO}") || exit 1
+total_count=$(echo "${COUNT_RESPONSE}" | jq '.[0].data.repository.releases.totalCount')
+
+if ! [[ "${total_count}" =~ ^[0-9]+$ ]]; then
+  echo "::error file=assets/scripts/${SCRIPT},title=Invalid Count::Expected an integer release count, got '${total_count}'."
+  exit 1
+fi
 
 echo "Fetching releases..."
 RESPONSES=$(gh_rest_paginate "${SCRIPT}" "repos/${OWNER}/${REPO}/releases?per_page=100") || exit 1

@@ -28,6 +28,7 @@ jobs:
     if: ${{ github.event.workflow_run.conclusion == 'success' || github.event_name == 'release' || github.event_name == 'workflow_dispatch' }}
     permissions:
       contents: read
+      pages: read
     env:
       GH_TOKEN: ${{ secrets.github_token }}
       ENGINE: ${{ inputs.engine || 'q2' }}

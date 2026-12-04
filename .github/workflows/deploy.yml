@@ -23,16 +23,11 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
     if: ${{ github.event.workflow_run.conclusion == 'success' || github.event_name == 'release' || github.event_name == 'workflow_dispatch' }}
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     env:
       GH_TOKEN: ${{ secrets.github_token }}
       ENGINE: ${{ inputs.engine || 'q2' }}
@@ -87,6 +82,52 @@ jobs:
         with:
           path: "_site"
 
+  # The upload and the deploy are in separate jobs, so that "Re-run failed jobs" does not upload a second
+  # "github-pages" artifact, which makes deploy-pages fail with "Multiple artifacts named github-pages".
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment-retry-1.outputs.page_url || steps.deployment-retry-2.outputs.page_url || steps.deployment-retry-3.outputs.page_url }}
+    steps:
+      # deploy-pages looks up the artifact only once, and the artifact list can lag behind the upload by
+      # up to about a minute (https://github.com/actions/deploy-pages/issues/451).
+      # Retry the deploy, never the upload. Remove the retries when deploy-pages retries the lookup itself
+      # (https://github.com/actions/deploy-pages/pull/455).
       - name: Deploy to GitHub Pages
         id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Wait before deploy retry 1
+        if: ${{ steps.deployment.outcome == 'failure' }}
+        run: sleep 10
+
+      - name: Deploy to GitHub Pages (retry 1)
+        id: deployment-retry-1
+        if: ${{ steps.deployment.outcome == 'failure' }}
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Wait before deploy retry 2
+        if: ${{ steps.deployment-retry-1.outcome == 'failure' }}
+        run: sleep 30
+
+      - name: Deploy to GitHub Pages (retry 2)
+        id: deployment-retry-2
+        if: ${{ steps.deployment-retry-1.outcome == 'failure' }}
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Wait before deploy retry 3
+        if: ${{ steps.deployment-retry-2.outcome == 'failure' }}
+        run: sleep 60
+
+      - name: Deploy to GitHub Pages (retry 3)
+        id: deployment-retry-3
+        if: ${{ steps.deployment-retry-2.outcome == 'failure' }}
         uses: actions/deploy-pages@v5

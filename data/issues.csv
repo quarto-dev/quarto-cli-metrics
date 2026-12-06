@@ -1,4 +1,6 @@
 number,created,closed,state,label,milestone,reactions
+15473,2026-12-05t18:44:07z,null,open,bug,none,0
+15473,2026-12-05t18:44:07z,null,open,books,none,0
 15469,2026-12-04t12:19:46z,null,open,bug,none,0
 15469,2026-12-04t12:19:46z,null,open,docx,none,0
 15462,2026-12-03t18:08:05z,null,open,enhancement,none,1
@@ -10314,10 +10316,10 @@ number,created,closed,state,label,milestone,reactions
 4010,2023-01-18t19:01:20z,2023-01-18t22:01:01z,closed,support,none,0
 4007,2023-01-18t16:03:22z,2023-01-18t16:21:41z,closed,support,none,0
 4006,2023-01-18t15:40:10z,2023-01-18t16:59:46z,closed,needs-repro,none,0
-4004,2023-01-18t15:09:58z,null,open,enhancement,future,4
-4004,2023-01-18t15:09:58z,null,open,crossref,future,4
-4004,2023-01-18t15:09:58z,null,open,tables,future,4
-4004,2023-01-18t15:09:58z,null,open,docx,future,4
+4004,2023-01-18t15:09:58z,null,open,enhancement,future,5
+4004,2023-01-18t15:09:58z,null,open,crossref,future,5
+4004,2023-01-18t15:09:58z,null,open,tables,future,5
+4004,2023-01-18t15:09:58z,null,open,docx,future,5
 4003,2023-01-18t13:14:22z,null,open,enhancement,future,3
 3998,2023-01-17t22:51:36z,2023-02-20t19:13:58z,closed,bug,v1.3,0
 3997,2023-01-17t21:14:21z,2024-08-29t15:01:23z,closed,bug,v1.6,0

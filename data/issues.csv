@@ -1,4 +1,7 @@
 number,created,closed,state,label,milestone,reactions
+15483,2026-12-07t16:10:17z,null,open,enhancement,v1.12,0
+15483,2026-12-07t16:10:17z,null,open,callouts,v1.12,0
+15483,2026-12-07t16:10:17z,null,open,typst,v1.12,0
 15475,2026-12-06t06:34:23z,null,open,bug,none,0
 15475,2026-12-06t06:34:23z,null,open,books,none,0
 15475,2026-12-06t06:34:23z,null,open,authors,none,0

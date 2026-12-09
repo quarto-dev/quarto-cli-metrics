@@ -45,10 +45,17 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          tag=$(gh release list --repo quarto-dev/q2 --exclude-drafts --json tagName,isPrerelease \
-            --jq 'map(select(.isPrerelease)) | first | .tagName')
-          asset=$(gh release view "${tag}" --repo quarto-dev/q2 --json assets \
-            --jq '[.assets[].name | select(startswith("q2-") and endswith("-linux_amd64.tar.gz"))] | first')
+          release=$(gh api 'repos/quarto-dev/q2/releases?per_page=100' --jq '
+            [.[] | select(.prerelease and (.draft | not))
+              | {tag: .tag_name, asset: ([.assets[].name | select(startswith("q2-") and endswith("-linux_amd64.tar.gz"))] | first)}
+              | select(.asset != null)]
+            | first // empty | "\(.tag) \(.asset)"')
+          if [[ -z "${release}" ]]; then
+            echo "::error::No q2 pre-release with a linux_amd64 binary in the last 100 releases of quarto-dev/q2."
+            exit 1
+          fi
+          tag="${release%% *}"
+          asset="${release#* }"
           dir="${RUNNER_TEMP}/q2-download"
           mkdir -p "${dir}" "${HOME}/.local/bin"
           gh release download "${tag}" --repo quarto-dev/q2 --dir "${dir}" \

@@ -1,11 +1,14 @@
 number,created,closed,state,label,milestone,reactions
+15511,2026-12-11t21:49:08z,null,open,publishing-quartopub,none,0
+15511,2026-12-11t21:49:08z,null,open,support,none,0
+15510,2026-12-11t18:28:54z,null,open,bug,none,0
 15500,2026-12-10t23:13:36z,null,open,enhancement,none,0
 15500,2026-12-10t23:13:36z,null,open,listings,none,0
 15488,2026-12-09t00:19:59z,null,open,bug,none,0
 15488,2026-12-09t00:19:59z,null,open,projects,none,0
-15486,2026-12-08t19:17:16z,null,open,enhancement,hot-fix,0
-15486,2026-12-08t19:17:16z,null,open,upstream,hot-fix,0
-15486,2026-12-08t19:17:16z,null,open,installers,hot-fix,0
+15486,2026-12-08t19:17:16z,2026-12-11t12:46:08z,closed,enhancement,hot-fix,0
+15486,2026-12-08t19:17:16z,2026-12-11t12:46:08z,closed,upstream,hot-fix,0
+15486,2026-12-08t19:17:16z,2026-12-11t12:46:08z,closed,installers,hot-fix,0
 15484,2026-12-08t15:13:02z,null,open,enhancement,future,0
 15484,2026-12-08t15:13:02z,null,open,latex,future,0
 15484,2026-12-08t15:13:02z,null,open,callouts,future,0
@@ -557,7 +560,7 @@ number,created,closed,state,label,milestone,reactions
 14892,2026-09-15t04:38:17z,2026-09-15t06:55:38z,closed,invalid,none,0
 14891,2026-09-14t16:39:53z,2026-10-20t14:00:45z,closed,bug,none,0
 14891,2026-09-14t16:39:53z,2026-10-20t14:00:45z,closed,brand,none,0
-14890,2026-09-14t16:12:48z,null,open,bug,hot-fix,0
+14890,2026-09-14t16:12:48z,2026-12-11t12:46:09z,closed,bug,hot-fix,0
 14887,2026-09-14t12:51:04z,2026-09-14t12:56:25z,closed,support,v1.11,0
 14883,2026-09-11t20:05:52z,null,open,bug,none,0
 14883,2026-09-11t20:05:52z,null,open,typst,none,0

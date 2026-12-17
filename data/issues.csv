@@ -1,7 +1,12 @@
 number,created,closed,state,label,milestone,reactions
-15517,2026-12-15t11:28:34z,null,open,bug,v1.12,0
-15517,2026-12-15t11:28:34z,null,open,accessibility,v1.12,0
-15517,2026-12-15t11:28:34z,null,open,html,v1.12,0
+15525,2026-12-16t12:54:35z,null,open,bug,none,0
+15525,2026-12-16t12:54:35z,null,open,accessibility,none,0
+15525,2026-12-16t12:54:35z,null,open,website-navigation,none,0
+15524,2026-12-16t12:54:29z,null,open,bug,none,0
+15524,2026-12-16t12:54:29z,null,open,website-navigation,none,0
+15517,2026-12-15t11:28:34z,2026-12-16t13:28:52z,closed,bug,v1.12,0
+15517,2026-12-15t11:28:34z,2026-12-16t13:28:52z,closed,accessibility,v1.12,0
+15517,2026-12-15t11:28:34z,2026-12-16t13:28:52z,closed,html,v1.12,0
 15514,2026-12-13t17:24:56z,null,open,enhancement,none,0
 15511,2026-12-11t21:49:08z,2026-12-15t16:18:36z,closed,publishing-quartopub,v1.12,0
 15511,2026-12-11t21:49:08z,2026-12-15t16:18:36z,closed,support,v1.12,0
@@ -506,8 +511,8 @@ number,created,closed,state,label,milestone,reactions
 14971,2026-09-30t21:58:09z,null,open,revealjs,v1.12,0
 14970,2026-09-30t21:25:16z,2026-10-23t09:29:12z,closed,accessibility,v1.11,0
 14970,2026-09-30t21:25:16z,2026-10-23t09:29:12z,closed,revealjs,v1.11,0
-14969,2026-09-30t21:12:26z,null,open,accessibility,v1.12,0
-14969,2026-09-30t21:12:26z,null,open,html,v1.12,0
+14969,2026-09-30t21:12:26z,2026-12-16t13:28:52z,closed,accessibility,v1.12,0
+14969,2026-09-30t21:12:26z,2026-12-16t13:28:52z,closed,html,v1.12,0
 14968,2026-09-30t20:59:56z,2026-10-12t15:40:07z,closed,accessibility,v1.11,0
 14968,2026-09-30t20:59:56z,2026-10-12t15:40:07z,closed,embed,v1.11,0
 14964,2026-09-29t20:38:52z,null,open,accessibility,v1.12,0
@@ -2665,8 +2670,8 @@ number,created,closed,state,label,milestone,reactions
 12558,2025-04-16t08:42:26z,2026-04-16t05:33:50z,closed,publishing-confluence,v1.9,1
 12556,2025-04-15t22:23:23z,2026-06-09t16:05:43z,closed,enhancement,v1.10,0
 12556,2025-04-15t22:23:23z,2026-06-09t16:05:43z,closed,typst,v1.10,0
-12553,2025-04-15t21:45:56z,null,open,enhancement,v1.12,1
-12553,2025-04-15t21:45:56z,null,open,bibliography,v1.12,1
+12553,2025-04-15t21:45:56z,null,open,enhancement,v1.12,2
+12553,2025-04-15t21:45:56z,null,open,bibliography,v1.12,2
 12550,2025-04-15t17:18:28z,2025-07-25t17:44:17z,closed,enhancement,v1.8,0
 12550,2025-04-15t17:18:28z,2025-07-25t17:44:17z,closed,revealjs,v1.8,0
 12550,2025-04-15t17:18:28z,2025-07-25t17:44:17z,closed,brand,v1.8,0

@@ -1,4 +1,8 @@
 number,created,closed,state,label,milestone,reactions
+15532,2026-12-17t14:00:45z,null,open,bug,none,0
+15532,2026-12-17t14:00:45z,null,open,extensions,none,0
+15532,2026-12-17t14:00:45z,null,open,engine-extensions,none,0
+15527,2026-12-17t08:52:17z,2026-12-17t09:20:34z,closed,duplicate,none,0
 15525,2026-12-16t12:54:35z,null,open,bug,none,0
 15525,2026-12-16t12:54:35z,null,open,accessibility,none,0
 15525,2026-12-16t12:54:35z,null,open,website-navigation,none,0

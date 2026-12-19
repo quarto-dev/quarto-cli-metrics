@@ -1,4 +1,5 @@
 number,createdAt,closed,isAnswered,answerChosenAt,category,repliedAt
+15472,2026-12-05T16:39:20Z,false,false,null,Q&A (Q1),2026-12-05T16:55:57Z
 14877,2026-09-10T04:14:45Z,false,false,null,Q&A (Q1),2026-09-10T13:40:14Z
 15530,2026-12-17T12:22:41Z,false,true,2026-12-17T14:11:11Z,Q&A (Q1),2026-12-17T12:41:01Z
 405,2022-03-11T14:29:33Z,false,null,null,Feature Requests,2022-03-11T14:47:17Z
@@ -12,7 +13,6 @@ number,createdAt,closed,isAnswered,answerChosenAt,category,repliedAt
 15487,2026-12-08T21:33:24Z,false,null,null,Feature Requests,null
 1680,2022-08-04T14:00:55Z,false,null,null,Feature Requests,2022-08-07T13:36:10Z
 14858,2026-09-07T13:55:46Z,false,null,null,Show and Tell,2026-12-06T22:13:19Z
-15472,2026-12-05T16:39:20Z,false,false,null,Q&A (Q1),2026-12-05T16:55:57Z
 15464,2026-12-03T18:42:40Z,false,null,null,Feature Requests,2026-12-03T19:47:28Z
 15457,2026-12-03T00:31:14Z,false,null,null,Show and Tell,null
 15450,2026-12-02T04:58:13Z,false,null,null,Feature Requests,2026-12-02T11:21:03Z

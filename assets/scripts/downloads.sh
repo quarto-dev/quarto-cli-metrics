@@ -79,15 +79,13 @@ require_nonempty_csv "${SCRIPT}" "${RELEASES_FILE}"
 
 mkdir -p "${OUTPUT_DIR}/json"
 
-# Each run writes the snapshot of yesterday (UTC), unless the newest snapshot
-# is already that recent. A repository with no snapshot yet
-# starts with yesterday's.
-# ISO dates compare as strings, and jq dates the same on Linux and macOS.
+# Write yesterday's snapshot (UTC), unless the newest one is already that
+# recent. ISO dates compare as strings, and jq dates alike on Linux and macOS.
 current_date=$(jq -rn 'now - 86400 | strftime("%Y-%m-%d")')
 last_json_file=$(find "${OUTPUT_DIR}/json" -name "*.json" -type f | sort -r | head -n 1)
-last_date=$(basename "${last_json_file:-none}" .json)
+last_date=$(basename "${last_json_file}" .json)
 
-if [ -n "${last_json_file}" ] && [[ ! "${last_date}" < "${current_date}" ]]; then
+if [[ ! "${last_date}" < "${current_date}" ]]; then
   echo "Today's data already exists."
   exit 0
 fi

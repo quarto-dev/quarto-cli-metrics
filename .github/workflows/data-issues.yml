@@ -15,8 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    # One leg per repository. fail-fast is off, so a failed q2 fetch never
-    # stops the quarto-cli data, and each leg commits its own data/<repo>/.
+    # A failed leg must not stop the other repository's data.
     strategy:
       fail-fast: false
       matrix:

@@ -15,6 +15,8 @@ from pathlib import Path
 
 import polars as pl
 
+REPOS = ("quarto-cli", "q2")
+
 OUTPUT_SCHEMA = {
     "date": pl.Date,
     "major_minor": pl.String,
@@ -119,7 +121,13 @@ def tidy(snapshots: pl.DataFrame, repo: str) -> pl.DataFrame:
     snapshots = snapshots.filter(_release_filter(repo))
     snapshots = snapshots.join(
         _complete_snapshots(snapshots), on="filename", how="semi"
+    ).with_columns(
+        pl.col("filename")
+        .str.extract(r"(\d{4}-\d{2}-\d{2})\.json$")
+        .str.to_date("%Y-%m-%d")
+        .alias("date")
     )
+    first_month = snapshots["date"].min().strftime("%Y-%m")
 
     cumulative = (
         snapshots.unnest("releaseAssets")
@@ -127,10 +135,6 @@ def tidy(snapshots: pl.DataFrame, repo: str) -> pl.DataFrame:
         .with_columns(
             pl.col("nodes").struct.field("name").alias("assets"),
             pl.col("nodes").struct.field("downloadCount").alias("download_count"),
-            pl.col("filename")
-            .str.extract(r"(\d{4}-\d{2}-\d{2})\.json$")
-            .str.to_date("%Y-%m-%d")
-            .alias("date"),
         )
         .filter(_asset_filter(repo))
         .with_columns(
@@ -143,10 +147,6 @@ def tidy(snapshots: pl.DataFrame, repo: str) -> pl.DataFrame:
         .group_by(["date", "major_minor", "type"])
         .agg(pl.col("download_count").sum())
     )
-
-    first_month = snapshots.select(
-        pl.col("filename").str.extract(r"(\d{4}-\d{2})-\d{2}\.json$").min()
-    ).item()
 
     monthly = (
         cumulative.with_columns(pl.col("date").dt.strftime("%Y-%m").alias("month"))
@@ -172,7 +172,7 @@ def tidy(snapshots: pl.DataFrame, repo: str) -> pl.DataFrame:
 
 def main(repo: str) -> None:
     """Write data/<repo>/downloads-tidy.csv from the snapshots of `repo`."""
-    if repo not in ("quarto-cli", "q2"):
+    if repo not in REPOS:
         sys.exit(f"Expected 'quarto-cli' or 'q2' as the first argument, got '{repo}'.")
     root = Path("data") / repo
     tidy(load_snapshots(root / "downloads" / "json"), repo).write_csv(

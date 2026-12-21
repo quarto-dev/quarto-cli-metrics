@@ -6,12 +6,12 @@ set -euo pipefail
 . "$(dirname "${BASH_SOURCE[0]}")/_lib.sh"
 
 OWNER='quarto-dev'
-REPO='quarto-cli'
 
 SCRIPT='discussions.sh'
-OUTPUT_FILE="data/discussions.csv"
+REPO=$(require_repo "${SCRIPT}" "${1:-}")
+OUTPUT_FILE="data/${REPO}/discussions.csv"
 
-mkdir -p data
+mkdir -p "data/${REPO}"
 
 # shellcheck disable=SC2016  # $owner, $repo and $endCursor are GraphQL variables, not shell ones.
 QUERY='

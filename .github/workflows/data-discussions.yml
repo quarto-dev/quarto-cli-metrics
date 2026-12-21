@@ -15,11 +15,17 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    # A failed leg must not stop the other repository's data.
+    strategy:
+      fail-fast: false
+      matrix:
+        repo: [quarto-cli, q2]
     permissions:
       contents: write
     env:
       GH_TOKEN: ${{ secrets.github_token }}
-      COMMIT: "ci: automatic discussions data update"
+      COMMIT: "ci: automatic discussions data update (${{ matrix.repo }})"
+      REPO: ${{ matrix.repo }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -28,12 +34,12 @@ jobs:
 
       - name: Update data
         env:
-          GH_TOKEN: ${{ secrets.QUARTO_CLI_TOKEN }}
+          # q2 is public, so the workflow token can read it.
+          GH_TOKEN: ${{ matrix.repo == 'q2' && secrets.github_token || secrets.QUARTO_CLI_TOKEN }}
         shell: bash
         run: |
-          mkdir -p ./data
-          echo "Retrieving data for discussions ..."
-          ./assets/scripts/discussions.sh
+          echo "Retrieving data for discussions of ${REPO} ..."
+          ./assets/scripts/discussions.sh "${REPO}"
 
       - name: Commit / Push
         shell: bash

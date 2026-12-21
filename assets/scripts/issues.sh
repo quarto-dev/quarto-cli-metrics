@@ -6,13 +6,13 @@ set -euo pipefail
 . "$(dirname "${BASH_SOURCE[0]}")/_lib.sh"
 
 OWNER='quarto-dev'
-REPO='quarto-cli'
 LIMIT=50000
 
 SCRIPT='issues.sh'
-OUTPUT_FILE="data/issues.csv"
+REPO=$(require_repo "${SCRIPT}" "${1:-}")
+OUTPUT_FILE="data/${REPO}/issues.csv"
 
-mkdir -p data
+mkdir -p "data/${REPO}"
 
 # gh issue list already paginates internally at 100 per page, so there is no
 # pagination to hand-roll here; only the rate limit retry is ours.
@@ -34,7 +34,7 @@ make_api_call() {
       return 0
     fi
 
-    if echo "${response}" | grep -qi "rate.*limit\|abuse\|secondary\|resource.*limit.*exceeded"; then
+    if grep -qi "rate.*limit\|abuse\|secondary\|resource.*limit.*exceeded" <<<"${response}"; then
       retry=$((retry + 1))
       echo "::notice::Rate limited. Retry ${retry}/${max_retries} after ${delay}s..." >&2
       sleep "${delay}"

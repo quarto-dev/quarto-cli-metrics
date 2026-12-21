@@ -135,3 +135,23 @@ require_nonempty_csv() {
 
   echo "Successfully wrote ${line_count} lines to ${file}"
 }
+
+# Check the repository argument of a fetch script and print it.
+#
+#   REPO=$(require_repo <script-name> "${1:-}")
+#
+# Each repository has its data under data/<repo>/.
+require_repo() {
+  local script="$1"
+  local repo="$2"
+
+  case "${repo}" in
+  quarto-cli | q2)
+    echo "${repo}"
+    ;;
+  *)
+    echo "::error file=assets/scripts/${script},title=Invalid Repository::Expected 'quarto-cli' or 'q2' as the first argument, got '${repo}'." >&2
+    return 1
+    ;;
+  esac
+}

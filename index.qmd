@@ -209,7 +209,7 @@ issues_df = issues_wide_df \
 
 discussions_df = pl \
     .read_csv(source="data/quarto-cli/discussions.csv") \
-    .filter(pl.col("category") == "Q&A") \
+    .filter(pl.col("category") == "Q&A (Q1)") \
     .with_columns(
         pl.col("createdAt").str.to_datetime("%Y-%m-%dT%H:%M:%SZ"),
         pl.col("answerChosenAt").str.to_datetime("%Y-%m-%dT%H:%M:%SZ", strict=False),
@@ -353,7 +353,6 @@ yearly_overview = issues_df \
     .with_columns(pl.lit("Issues").alias("state")) \
     .vstack(
         discussions_df \
-            .filter(pl.col("category") == "Q&A") \
             .with_columns(pl.col("createdAt").dt.year().alias("year")) \
             .group_by("year") \
             .agg(

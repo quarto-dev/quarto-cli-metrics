@@ -54,3 +54,23 @@ $navbar-fg: $brand-paper;
     transition-duration: 0.01ms !important;
   }
 }
+
+// Product and period menus that assets/html/selector.html adds to the
+// toolbar of each Issues & Discussions and Downloads page.
+.metrics-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+.metrics-selector-item {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0;
+
+  .form-select {
+    width: auto;
+  }
+}

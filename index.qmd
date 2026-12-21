@@ -5,6 +5,7 @@ format:
     logo: assets/images/quarto-icon.svg
     logo-alt: "Quarto CLI Metrics"
     nav-buttons: [github]
+    include-after-body: assets/html/selector.html
     theme:
       - cosmo
       - brand

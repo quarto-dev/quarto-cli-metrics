@@ -29,20 +29,41 @@
   const pageLinks = links.filter((link) => parse(target(link)));
   if (pageLinks.length === 0) return;
 
-  const show = (id) => {
-    const link = pageLinks.find((l) => target(l) === id);
+  const isPage = (id) => !!document.getElementById(id)?.classList.contains("dashboard-page");
+
+  const show = (id, { record = true } = {}) => {
+    const link = links.find((l) => target(l) === id);
     if (!link) return;
     // Bootstrap takes any .active tab next to the target as the one to hide,
     // so the group tabs must not carry it while it switches.
     Object.values(groupTabs).forEach((tab) => tab.classList.remove("active"));
     bootstrap.Tab.getOrCreateInstance(link).show();
-    if (location.hash !== "#" + id) history.pushState(null, "", "#" + id);
+    if (record && location.hash !== "#" + id) history.pushState(null, "", "#" + id);
+    // Bootstrap does nothing when the page is already shown, so no mutation
+    // calls sync for it.
+    sync();
+  };
+
+  // Storage can be blocked, for example in private browsing: the menus then
+  // start on the defaults and remember nothing.
+  const stored = (kind) => {
+    let value = null;
+    try {
+      value = localStorage.getItem(STORAGE[kind]);
+    } catch {}
+    return Object.hasOwn(OPTIONS[kind].values, value) ? value : DEFAULTS[kind];
+  };
+  const store = (page) => {
+    try {
+      localStorage.setItem(STORAGE.product, page.product);
+      if (page.period) localStorage.setItem(STORAGE.period, page.period);
+    } catch {}
   };
 
   const remembered = (group) => ({
     group,
-    product: localStorage.getItem(STORAGE.product) || DEFAULTS.product,
-    period: group === "id" ? localStorage.getItem(STORAGE.period) || DEFAULTS.period : undefined,
+    product: stored("product"),
+    period: group === "id" ? stored("period") : undefined,
   });
 
   // One tab per group, before the group's first page tab, which it replaces.
@@ -53,7 +74,7 @@
     if (!groupTabs[group]) {
       const clone = item.cloneNode(true);
       const tab = clone.matches("a") ? clone : clone.querySelector("a");
-      for (const name of ["id", "data-bs-toggle", "data-bs-target", "aria-controls", "aria-selected"]) {
+      for (const name of ["id", "data-bs-toggle", "data-bs-target", "aria-controls"]) {
         tab.removeAttribute(name);
       }
       tab.classList.remove("active");
@@ -93,8 +114,12 @@
     const select = event.target.closest("select[data-selector]");
     if (!select) return;
     const page = parse(select.closest(".dashboard-page").id);
-    page[select.dataset.selector] = select.value;
-    show(pageId(page));
+    const kind = select.dataset.selector;
+    page[kind] = select.value;
+    const id = pageId(page);
+    show(id);
+    // The select that had focus is now on a hidden page.
+    document.querySelector(`#${id} select[data-selector="${kind}"]`)?.focus();
   });
 
   // A real tab click is handled by Bootstrap: clear the group tabs first.
@@ -112,6 +137,7 @@
   links.forEach((link) =>
     link.addEventListener("shown.bs.tab", () => {
       const id = target(link);
+      if (!isPage(id)) return;
       document.querySelectorAll(".dashboard-page.active").forEach((page) => {
         if (page.id !== id) page.classList.remove("active", "show");
       });
@@ -126,29 +152,38 @@
 
   // Follow the page that is shown, whatever switched it: a menu, a tab, the
   // renderer's own hash handling, or the browser history.
-  const sync = () => {
+  const sync = ({ remember = true } = {}) => {
     const shown = document.querySelector(".dashboard-page.active")?.id;
     const page = parse(shown);
     for (const [group, tab] of Object.entries(groupTabs)) {
-      tab.classList.toggle("active", !!page && page.group === group);
+      const active = !!page && page.group === group;
+      tab.classList.toggle("active", active);
+      tab.setAttribute("aria-selected", String(active));
     }
     if (!page) return;
     document.querySelectorAll(`#${shown} select[data-selector]`).forEach((select) => {
       select.value = page[select.dataset.selector];
     });
-    localStorage.setItem(STORAGE.product, page.product);
-    if (page.period) localStorage.setItem(STORAGE.period, page.period);
+    if (remember) store(page);
     for (const [group, tab] of Object.entries(groupTabs)) {
       tab.setAttribute("href", "#" + pageId(remembered(group)));
     }
   };
-  const observer = new MutationObserver(sync);
+  const observer = new MutationObserver(() => sync());
   document.querySelectorAll(".dashboard-page").forEach((page) =>
     observer.observe(page, { attributes: true, attributeFilter: ["class"] }),
   );
   window.addEventListener("popstate", () => {
-    if (parse(location.hash.slice(1))) show(location.hash.slice(1));
+    const id = location.hash.slice(1) || target(links[0]);
+    if (isPage(id)) show(id, { record: false });
   });
-  sync();
+  // Without a hash, open the remembered product and period, not the first page.
+  const first = parse(document.querySelector(".dashboard-page.active")?.id);
+  if (!location.hash && first) {
+    const id = pageId(remembered(first.group));
+    show(id, { record: false });
+    history.replaceState(null, "", "#" + id);
+  }
+  sync({ remember: false });
 })();
 </script>

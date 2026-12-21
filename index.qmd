@@ -32,6 +32,13 @@ from brand import (
     gt_brand,
     theme_brand,
 )
+from metrics import (
+    issue_events,
+    load_discussions,
+    load_downloads,
+    load_issues,
+    load_releases,
+)
 
 # Every colour and font below comes from _brand.yml by way of these helpers,
 # and each figure is drawn twice, once per mode, so it follows the dashboard's
@@ -182,65 +189,10 @@ def get_discussions_counts(df):
 ```{python}
 now = datetime.datetime.now()
 
-issues_wide_df = pl \
-    .read_csv(source="data/quarto-cli/issues.csv") \
-    .with_columns(
-        pl.col("created").str.to_datetime("%Y-%m-%dt%H:%M:%Sz"),
-        pl.col("closed").str.to_datetime("%Y-%m-%dt%H:%M:%Sz", strict=False)
-    ) \
-    .with_columns(
-        (pl.col("closed") - pl.col("created")).alias("date_diff")
-    )
-
-issues_df = issues_wide_df \
-    .unpivot(
-        index=[col for col in issues_wide_df.columns if col not in ["created", "closed"]],
-        on=["created", "closed"],
-        variable_name="type",
-        value_name="date"
-    ) \
-    .filter(pl.col("date").is_null().not_()) \
-    .with_columns(
-        pl.when(pl.col("type") == "created")
-            .then(pl.lit("opened"))
-            .otherwise(pl.lit("closed"))
-            .alias("state")
-    )
-
-discussions_df = pl \
-    .read_csv(source="data/quarto-cli/discussions.csv") \
-    .filter(pl.col("category") == "Q&A (Q1)") \
-    .with_columns(
-        pl.col("createdAt").str.to_datetime("%Y-%m-%dT%H:%M:%SZ"),
-        pl.col("answerChosenAt").str.to_datetime("%Y-%m-%dT%H:%M:%SZ", strict=False),
-        pl.col("repliedAt").str.to_datetime("%Y-%m-%dT%H:%M:%SZ", strict=False),
-        (pl.col("isAnswered") == "true").alias("isAnswered")
-    ) \
-    .with_columns(
-        pl.when(pl.col("isAnswered")) \
-            .then(pl.lit("answered")) \
-            .otherwise(pl.lit("unanswered")) \
-            .alias("state")
-    )
-
-releases_df = pl \
-    .read_csv(source="data/quarto-cli/releases.csv") \
-    .filter(pl.col("name") != "changelog.md") \
-    .with_columns(
-        pl.col("created").str.to_datetime("%Y-%m-%dT%H:%M:%SZ"),
-        pl.col("name").str.extract("quarto-([0-9]+.[0-9]+.[0-9]+).*").alias("version"),
-        pl.col("name").str.extract("quarto-[0-9]+.[0-9]+.[0-9]+[-.]*(.*)").alias("assets")
-    ) \
-    .filter(pl.col("assets") != "checksums.txt") \
-    .with_columns(pl.col("version").str.extract("([0-9]+.[0-9]+)").alias("major_minor")) \
-    .filter(pl.col("major_minor").str.starts_with("0.").not_()) \
-    .with_columns(
-        pl.when(pl.col("is_prerelease"))
-            .then(pl.lit("pre-release"))
-            .otherwise(pl.lit("release"))
-            .str.to_uppercase()
-            .alias("type")
-    )
+issues_wide_df = load_issues("quarto-cli")
+issues_df = issue_events(issues_wide_df)
+discussions_df = load_discussions("quarto-cli")
+releases_df = load_releases("quarto-cli")
 
 releases_dates_df = releases_df \
     .filter(pl.col("type") == "RELEASE") \
@@ -467,20 +419,15 @@ Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
 ```{python}
 #| renderings: [light, dark]
 #| fig-alt: "Stacked area chart of monthly Quarto CLI downloads by minor version, with dashed vertical lines marking each stable release."
-# major_minor must be read as text: left to inference it becomes a float,
-# which silently merges 1.10 into 1.1.
-downloads_raw = pl.read_csv(
-    source="data/quarto-cli/downloads-tidy.csv",
-    schema_overrides={"major_minor": pl.Utf8}
-)
+downloads_raw = load_downloads("quarto-cli")
 
 # The snapshot the newest month was measured on, so its band can stop there
 # rather than running to a month end that has not happened yet.
-downloads_period_end = downloads_raw["date"].str.to_date("%Y-%m-%d").max()
+downloads_period_end = downloads_raw["date"].max()
 
 downloads_df = downloads_raw \
     .with_columns(
-        pl.col("date").str.replace("-[0-9]{2}$", "-01").str.strptime(pl.Date, "%Y-%m-%d"),
+        pl.col("date").dt.truncate("1mo"),
         pl.col("type").cast(pl.Enum(["RELEASE", "PRE-RELEASE"]))
     ) \
     .sort("date") \

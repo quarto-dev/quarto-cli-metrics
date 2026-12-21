@@ -33,11 +33,13 @@ from brand import (
     theme_brand,
 )
 from metrics import (
+    REPOS,
     issue_events,
     load_discussions,
     load_downloads,
     load_issues,
     load_releases,
+    period_counts,
 )
 
 # Every colour and font below comes from _brand.yml by way of these helpers,
@@ -124,173 +126,168 @@ def count_days(date):
         return "1 month"
     else:
         return "3 months"
-
-def get_issues_counts(df):
-    df_counts = df \
-        .group_by("state") \
-        .agg(pl.col("number").n_unique().alias("unique_count"))
-
-    # Issues Opened
-    io_counts = df_counts.filter(pl.col("state").is_in(["opened"])).select(["unique_count"])
-    if io_counts.shape[0] == 0:
-        io_counts = 0
-    else:
-        io_counts = io_counts.item()
-
-    # Issues Closed
-    ic_counts = df_counts.filter(pl.col("state").is_in(["closed"])).select(["unique_count"])
-    ic_df = df.filter(pl.col("state").is_in(["closed"]))
-    ic_counts_df = ic_df \
-        .group_by("state") \
-        .agg(
-            pl.col("number").n_unique().alias("unique_count"),
-            pl.col("date_diff").mean().alias("mean")
-        )
-    if ic_counts.shape[0] == 0:
-        ic_counts = 0
-        # An inline expression that evaluates to an empty string is left as its
-        # own source text by Quarto, so say NA rather than nothing.
-        time_closed = "Average time to close (days): NA"
-    else:
-        ic_counts = ic_counts.item()
-        time_closed = "Average time to close (days): " \
-            + str(round(ic_counts_df.select(["mean"]).item().total_seconds() / 86400, 2))
-
-    return io_counts, ic_counts, time_closed
-
-def get_discussions_counts(df):
-    discussions_df_counts = df \
-        .group_by("state") \
-        .agg(pl.col("number").n_unique().alias("unique_count"))
-
-    # Discussions Opened
-    do_df = df.with_columns((pl.col("repliedAt") - pl.col("createdAt")).alias("date_diff"))
-
-    do_counts_df = do_df \
-        .group_by("category") \
-        .agg(
-            pl.col("number").n_unique().alias("unique_count"),
-            pl.col("date_diff").mean().alias("mean")
-        )
-
-    do_counts = do_counts_df.select(["unique_count"])
-
-    if do_counts.shape[0] == 0:
-        do_counts = 0
-        time_replied = "Average time to reply (days): NA"
-    else:
-        do_counts = do_counts.item()
-        time_replied = "Average time to reply (days): " \
-            + str(round(do_counts_df.select(["mean"]).item().total_seconds() / 86400, 2))
-
-    return do_counts, time_replied
 ```
 
 ```{python}
 now = datetime.datetime.now()
 
+issue_events_by_product = {pid: issue_events(load_issues(repo)) for pid, repo in REPOS.items()}
+discussions_by_product = {pid: load_discussions(repo) for pid, repo in REPOS.items()}
+
 issues_wide_df = load_issues("quarto-cli")
-issues_df = issue_events(issues_wide_df)
-discussions_df = load_discussions("quarto-cli")
+issues_df = issue_events_by_product["q1"]
+discussions_df = discussions_by_product["q1"]
 releases_df = load_releases("quarto-cli")
 
 releases_dates_df = releases_df \
     .filter(pl.col("type") == "RELEASE") \
     .group_by("major_minor") \
     .agg(pl.col("created").min())
+
+# q2 releases every few days, so release markers would bury its charts.
+release_dates_by_product = {"q1": releases_dates_df, "q2": releases_dates_df.clear()}
+
+PERIOD_OFFSETS = {
+    "week": relativedelta(weeks=1),
+    "month": relativedelta(months=1),
+    "year": relativedelta(years=1),
+}
+
+def period_frames(product, period):
+    """Frames of one I&D page: this period, the period before, and whether
+    the charts bin by month. "all" has no period before, so it returns the
+    same frames twice, which _dashboard.qmd reads as "no comparison"."""
+    issues = issue_events_by_product[product]
+    discussions = discussions_by_product[product]
+    release_dates = release_dates_by_product[product]
+    if period == "all":
+        return issues, discussions, release_dates, issues, discussions, True
+    offset = PERIOD_OFFSETS[period]
+    start = now - offset
+    prev_start = start - offset
+    return (
+        issues.filter(pl.col("date") >= start),
+        discussions.filter(pl.col("createdAt") >= start),
+        release_dates.filter(pl.col("created") >= start),
+        issues.filter(pl.col("date") >= prev_start, pl.col("date") < start),
+        discussions.filter(pl.col("createdAt") >= prev_start, pl.col("createdAt") < start),
+        period == "year",
+    )
 ```
 
-# I&D: Last Week
+# I&D: Quarto 1, last week {#id-q1-week}
 
 ```{python}
 #| include: false
-is_year = False
-period_offset = relativedelta(weeks=1)
-period_start = now - period_offset
-prev_start = period_start - period_offset
-
-issues_df_period = issues_df.filter(pl.col("date") >= period_start)
-discussions_df_period = discussions_df.filter(pl.col("createdAt") >= period_start)
-releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= period_start)
-
-issues_df_period_prev = issues_df.filter(
-    pl.col("date") >= prev_start,
-    pl.col("date") < period_start
-)
-discussions_df_period_prev = discussions_df.filter(
-    pl.col("createdAt") >= prev_start,
-    pl.col("createdAt") < period_start
-)
+(
+    issues_df_period, discussions_df_period, releases_dates_df_period,
+    issues_df_period_prev, discussions_df_period_prev, is_year
+) = period_frames("q1", "week")
 ```
+
+{{< include assets/quarto/_toolbar.qmd >}}
 
 {{< include assets/quarto/_dashboard.qmd >}}
 
-# I&D: Last Month
+# I&D: Quarto 1, last month {#id-q1-month}
 
 ```{python}
 #| include: false
-is_year = False
-period_offset = relativedelta(months=1)
-period_start = now - period_offset
-prev_start = period_start - period_offset
-
-issues_df_period = issues_df.filter(pl.col("date") >= period_start)
-discussions_df_period = discussions_df.filter(pl.col("createdAt") >= period_start)
-releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= period_start)
-
-issues_df_period_prev = issues_df.filter(
-    pl.col("date") >= prev_start,
-    pl.col("date") < period_start
-)
-discussions_df_period_prev = discussions_df.filter(
-    pl.col("createdAt") >= prev_start,
-    pl.col("createdAt") < period_start
-)
+(
+    issues_df_period, discussions_df_period, releases_dates_df_period,
+    issues_df_period_prev, discussions_df_period_prev, is_year
+) = period_frames("q1", "month")
 ```
+
+{{< include assets/quarto/_toolbar.qmd >}}
 
 {{< include assets/quarto/_dashboard.qmd >}}
 
-# I&D: Last Year
+# I&D: Quarto 1, last year {#id-q1-year}
 
 ```{python}
 #| include: false
-is_year = True
-period_offset = relativedelta(years=1)
-period_start = now - period_offset
-prev_start = period_start - period_offset
-
-issues_df_period = issues_df.filter(pl.col("date") >= period_start)
-discussions_df_period = discussions_df.filter(pl.col("createdAt") >= period_start)
-releases_dates_df_period = releases_dates_df.filter(pl.col("created") >= period_start)
-
-issues_df_period_prev = issues_df.filter(
-    pl.col("date") >= prev_start,
-    pl.col("date") < period_start
-)
-discussions_df_period_prev = discussions_df.filter(
-    pl.col("createdAt") >= prev_start,
-    pl.col("createdAt") < period_start
-)
+(
+    issues_df_period, discussions_df_period, releases_dates_df_period,
+    issues_df_period_prev, discussions_df_period_prev, is_year
+) = period_frames("q1", "year")
 ```
+
+{{< include assets/quarto/_toolbar.qmd >}}
 
 {{< include assets/quarto/_dashboard.qmd >}}
 
-# I&D: All
+# I&D: Quarto 1, all time {#id-q1-all}
 
 ```{python}
 #| include: false
-is_year = True
-issues_df_period = issues_df
-discussions_df_period = discussions_df
-releases_dates_df_period = releases_dates_df
-
-issues_df_period_prev = issues_df
-discussions_df_period_prev = discussions_df_period
+(
+    issues_df_period, discussions_df_period, releases_dates_df_period,
+    issues_df_period_prev, discussions_df_period_prev, is_year
+) = period_frames("q1", "all")
 ```
+
+{{< include assets/quarto/_toolbar.qmd >}}
 
 {{< include assets/quarto/_dashboard.qmd >}}
 
-# I&D: Summary
+# I&D: Quarto 2, last week {#id-q2-week}
+
+```{python}
+#| include: false
+(
+    issues_df_period, discussions_df_period, releases_dates_df_period,
+    issues_df_period_prev, discussions_df_period_prev, is_year
+) = period_frames("q2", "week")
+```
+
+{{< include assets/quarto/_toolbar.qmd >}}
+
+{{< include assets/quarto/_dashboard.qmd >}}
+
+# I&D: Quarto 2, last month {#id-q2-month}
+
+```{python}
+#| include: false
+(
+    issues_df_period, discussions_df_period, releases_dates_df_period,
+    issues_df_period_prev, discussions_df_period_prev, is_year
+) = period_frames("q2", "month")
+```
+
+{{< include assets/quarto/_toolbar.qmd >}}
+
+{{< include assets/quarto/_dashboard.qmd >}}
+
+# I&D: Quarto 2, last year {#id-q2-year}
+
+```{python}
+#| include: false
+(
+    issues_df_period, discussions_df_period, releases_dates_df_period,
+    issues_df_period_prev, discussions_df_period_prev, is_year
+) = period_frames("q2", "year")
+```
+
+{{< include assets/quarto/_toolbar.qmd >}}
+
+{{< include assets/quarto/_dashboard.qmd >}}
+
+# I&D: Quarto 2, all time {#id-q2-all}
+
+```{python}
+#| include: false
+(
+    issues_df_period, discussions_df_period, releases_dates_df_period,
+    issues_df_period_prev, discussions_df_period_prev, is_year
+) = period_frames("q2", "all")
+```
+
+{{< include assets/quarto/_toolbar.qmd >}}
+
+{{< include assets/quarto/_dashboard.qmd >}}
+
+# Summary {#summary}
 
 ```{python}
 #| renderings: [light, dark]
@@ -527,7 +524,7 @@ for mode in ["light", "dark"]:
     ).show()
 ```
 
-# Milestones
+# Milestones {#milestones}
 
 ## Row
 

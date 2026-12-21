@@ -301,3 +301,32 @@ def tracking_note(downloads: pl.DataFrame, first_snapshot: datetime.date) -> str
         day=1
     )
     return f"Tracking starts {first_full:%B %Y}."
+
+
+def _mean_days(durations: pl.Series) -> str:
+    """Mean of durations in days, rounded to 2 decimals, or `NA` when empty."""
+    mean = durations.drop_nulls().mean()
+    return "NA" if mean is None else str(round(mean.total_seconds() / 86400, 2))
+
+
+def period_counts(issues: pl.DataFrame, discussions: pl.DataFrame) -> dict:
+    """Value box figures of one issues and discussions period.
+
+    Args:
+        issues: `issue_events` rows of the period.
+        discussions: `load_discussions` rows of the period.
+
+    Returns:
+        `opened` and `closed` (unique issues), `time_closed`, `discussions`
+        (unique Q&A discussions) and `time_replied`. The two times are labels,
+        with `NA` when the period has no closed issue or no reply.
+    """
+    closed = issues.filter(pl.col("state") == "closed")
+    replied = discussions["repliedAt"] - discussions["createdAt"]
+    return {
+        "opened": issues.filter(pl.col("state") == "opened")["number"].n_unique(),
+        "closed": closed["number"].n_unique(),
+        "time_closed": f"Average time to close (days): {_mean_days(closed['date_diff'])}",
+        "discussions": discussions["number"].n_unique(),
+        "time_replied": f"Average time to reply (days): {_mean_days(replied)}",
+    }

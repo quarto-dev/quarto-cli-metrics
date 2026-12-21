@@ -19,8 +19,11 @@ The dashboard has three parts:
 
 ## Data
 
-Scheduled GitHub Actions workflows fetch the data from the GitHub API every night.
-They store it as CSV files in [`data/`](data/), and the `Deploy` workflow then renders and publishes the dashboard.
+Scheduled GitHub Actions workflows fetch the data from the GitHub API every night, for [Quarto CLI](https://github.com/quarto-dev/quarto-cli) and for [Quarto 2](https://github.com/quarto-dev/q2).
+They store it as CSV and JSON files in one folder per repository, [`data/quarto-cli/`](data/quarto-cli/) and [`data/q2/`](data/q2/).
+The `Deploy` workflow then renders and publishes the dashboard.
+
+Each fetch script takes the repository as its argument, for example `./assets/scripts/downloads.sh q2`.
 
 ## Local rendering
 

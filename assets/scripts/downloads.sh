@@ -6,13 +6,13 @@ set -euo pipefail
 . "$(dirname "${BASH_SOURCE[0]}")/_lib.sh"
 
 OWNER='quarto-dev'
-REPO='quarto-cli'
 
 SCRIPT='downloads.sh'
-OUTPUT_DIR="data/downloads"
-RELEASES_FILE="data/releases.csv"
+REPO=$(require_repo "${SCRIPT}" "${1:-}")
+OUTPUT_DIR="data/${REPO}/downloads"
+RELEASES_FILE="data/${REPO}/releases.csv"
 
-mkdir -p data
+mkdir -p "data/${REPO}"
 
 # The GraphQL releases connection stops paginating after 1000 nodes
 # (hasNextPage turns false), so it cannot reach the oldest releases.
@@ -57,10 +57,11 @@ fi
 
 echo "Fetched ${fetched_count} releases (API reports ${total_count})."
 
-# Pre-1.0 releases are left out, because neither tidy_downloads.py nor
-# index.qmd analyses them. The field names are those of the GraphQL payload
+# Pre-1.0 quarto-cli releases are left out, because neither tidy_downloads.py
+# nor index.qmd analyses them. q2 keeps its v0.* releases, which are the
+# early part of its 2.0 line. The field names are those of the GraphQL payload
 # that earlier snapshots and tidy_downloads.py use.
-RESULTS=$(echo "${RELEASES}" | jq '[.[] | select(.tag_name | startswith("v0.") | not) | {
+RESULTS=$(echo "${RELEASES}" | jq --arg repo "${REPO}" '[.[] | select($repo != "quarto-cli" or (.tag_name | startswith("v0.") | not)) | {
   tagName: .tag_name,
   createdAt: .created_at,
   isPrerelease: .prerelease,
@@ -78,29 +79,20 @@ require_nonempty_csv "${SCRIPT}" "${RELEASES_FILE}"
 
 mkdir -p "${OUTPUT_DIR}/json"
 
-sorted_json_files=$(find "${OUTPUT_DIR}/json" -name "*.json" -type f | sort -r)
-last_json_file=$(head -n 1 <<<"${sorted_json_files}")
-last_date=$(basename "${last_json_file}" .json)
-next_date=$(date -d "${last_date} +1 day" "+%Y-%m-%d")
-current_date=$(date "+%Y-%m-%d" -d "-1 day")
+# Each run writes the snapshot of yesterday (UTC), unless the newest snapshot
+# is already that recent. A repository with no snapshot yet
+# starts with yesterday's.
+# ISO dates compare as strings, and jq dates the same on Linux and macOS.
+current_date=$(jq -rn 'now - 86400 | strftime("%Y-%m-%d")')
+last_json_file=$(find "${OUTPUT_DIR}/json" -name "*.json" -type f | sort -r | head -n 1)
+last_date=$(basename "${last_json_file:-none}" .json)
 
-if [ "$(date -d "${current_date}" "+%s")" -gt "$(date -d "${next_date}" "+%s")" ]; then
-  next_date="${current_date}"
-fi
-
-next_date_epoch=$(date -d "${next_date}" "+%s")
-current_date_epoch=$(date -d "${current_date}" "+%s")
-
-if [ "${next_date_epoch}" -gt "${current_date_epoch}" ]; then
+if [ -n "${last_json_file}" ] && [[ ! "${last_date}" < "${current_date}" ]]; then
   echo "Today's data already exists."
   exit 0
 fi
 
-OUTPUT_JSON="${OUTPUT_DIR}/json/${next_date}.json"
-if [ -f "${OUTPUT_JSON}" ]; then
-  echo "JSON already exists."
-  exit 0
-fi
+OUTPUT_JSON="${OUTPUT_DIR}/json/${current_date}.json"
 
 echo "Writing JSON to ${OUTPUT_JSON}"
 echo "${RESULTS}" >"${OUTPUT_JSON}"

@@ -16,7 +16,7 @@ import polars as pl
 
 snapshots_df = pl.concat([
     pl.read_json(source=file).with_columns(pl.lit(file).alias("filename"))
-    for file in glob.glob("data/downloads/json/*.json")
+    for file in glob.glob("data/quarto-cli/downloads/json/*.json")
 ]) \
     .unique(subset=["filename", "tagName"], keep="first", maintain_order=True) \
     .filter(pl.col("tagName").str.starts_with("v0.").not_())
@@ -105,4 +105,4 @@ downloads_df = snapshots_df \
         "type",
         "monthly_count"
     ]) \
-    .write_csv("data/downloads-tidy.csv")
+    .write_csv("data/quarto-cli/downloads-tidy.csv")

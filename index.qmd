@@ -183,7 +183,7 @@ def get_discussions_counts(df):
 now = datetime.datetime.now()
 
 issues_wide_df = pl \
-    .read_csv(source="data/issues.csv") \
+    .read_csv(source="data/quarto-cli/issues.csv") \
     .with_columns(
         pl.col("created").str.to_datetime("%Y-%m-%dt%H:%M:%Sz"),
         pl.col("closed").str.to_datetime("%Y-%m-%dt%H:%M:%Sz", strict=False)
@@ -208,7 +208,7 @@ issues_df = issues_wide_df \
     )
 
 discussions_df = pl \
-    .read_csv(source="data/discussions.csv") \
+    .read_csv(source="data/quarto-cli/discussions.csv") \
     .filter(pl.col("category") == "Q&A") \
     .with_columns(
         pl.col("createdAt").str.to_datetime("%Y-%m-%dT%H:%M:%SZ"),
@@ -224,7 +224,7 @@ discussions_df = pl \
     )
 
 releases_df = pl \
-    .read_csv(source="data/releases.csv") \
+    .read_csv(source="data/quarto-cli/releases.csv") \
     .filter(pl.col("name") != "changelog.md") \
     .with_columns(
         pl.col("created").str.to_datetime("%Y-%m-%dT%H:%M:%SZ"),
@@ -471,7 +471,7 @@ Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
 # major_minor must be read as text: left to inference it becomes a float,
 # which silently merges 1.10 into 1.1.
 downloads_raw = pl.read_csv(
-    source="data/downloads-tidy.csv",
+    source="data/quarto-cli/downloads-tidy.csv",
     schema_overrides={"major_minor": pl.Utf8}
 )
 

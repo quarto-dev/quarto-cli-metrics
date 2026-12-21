@@ -36,6 +36,12 @@ uv run quarto render index.qmd
 
 The output goes to `_site/`.
 
+The data rules have tests:
+
+```bash
+uv run pytest tests
+```
+
 ## Licence
 
 The code is under the [MIT License](LICENSE).

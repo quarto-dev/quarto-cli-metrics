@@ -15,11 +15,18 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    # One leg per repository. fail-fast is off, so a failed q2 fetch never
+    # stops the quarto-cli data, and each leg commits its own data/<repo>/.
+    strategy:
+      fail-fast: false
+      matrix:
+        repo: [quarto-cli, q2]
     permissions:
       contents: write
     env:
       GH_TOKEN: ${{ secrets.github_token }}
-      COMMIT: "ci: automatic downloads data update"
+      COMMIT: "ci: automatic downloads data update (${{ matrix.repo }})"
+      REPO: ${{ matrix.repo }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -41,21 +48,21 @@ jobs:
         shell: bash
         run: uv sync
 
-      # Also writes data/releases.csv, from the same payload as the daily
+      # Also writes data/<repo>/releases.csv, from the same payload as the daily
       # snapshot, so the two can never disagree.
       - name: Get downloads and releases data
         env:
-          GH_TOKEN: ${{ secrets.QUARTO_CLI_TOKEN }}
+          # q2 is public, so the workflow token can read it.
+          GH_TOKEN: ${{ matrix.repo == 'q2' && secrets.github_token || secrets.QUARTO_CLI_TOKEN }}
         shell: bash
         run: |
-          mkdir -p ./data
-          echo "Retrieving data for downloads ..."
-          ./assets/scripts/downloads.sh
+          echo "Retrieving data for downloads of ${REPO} ..."
+          ./assets/scripts/downloads.sh "${REPO}"
 
       - name: Tidy downloads data
         shell: bash
         run: |
-          uv run ./assets/scripts/tidy_downloads.py
+          uv run ./assets/scripts/tidy_downloads.py "${REPO}"
 
       - name: Commit / Push
         shell: bash

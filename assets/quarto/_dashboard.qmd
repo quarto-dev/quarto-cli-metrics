@@ -47,7 +47,7 @@ if not is_prev:
 
 Opened Issues
 
-`{python} Markdown(io_value_box)`
+`{python} Markdown("[" + io_value_box + "]{}")`
 
 :::
 
@@ -55,7 +55,7 @@ Opened Issues
 
 Closed Issues
 
-`{python} Markdown(ic_value_box)`
+`{python} Markdown("[" + ic_value_box + "]{}")`
 
 :::: {style="font-size: 0.8em;"}
 `{python} time_closed`
@@ -65,7 +65,7 @@ Closed Issues
 ::: {.valuebox icon="chat-text" color="info"}
 Opened Discussions (Q&A)
 
-`{python} Markdown(do_value_box)`
+`{python} Markdown("[" + do_value_box + "]{}")`
 
 :::: {style="font-size: 0.8em;"}
 `{python} time_replied`

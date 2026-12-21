@@ -87,6 +87,22 @@ def as_monthly_steps(data, last_date, date_col="date"):
     )
     return pl.concat([data, ends]).sort(date_col)
 
+def note_plot(text, mode):
+    """A blank chart that only shows `text`, for a period or product with no data."""
+    return (
+        ggplot() +
+        annotate("text", x=0, y=0, label=text, size=14, colour=brand_colour("foreground", mode)) +
+        theme_brand(brand_mode=mode) +
+        theme(
+            axis_line=element_blank(),
+            axis_ticks=element_blank(),
+            axis_text=element_blank(),
+            axis_title=element_blank(),
+            panel_grid=element_blank(),
+            figure_size=(10, 5)
+        )
+    )
+
 def version_parts(version):
     """("v1.10") -> (1, 10). Used to order versions numerically."""
     return tuple(int(part) for part in version.lstrip("v").split("."))

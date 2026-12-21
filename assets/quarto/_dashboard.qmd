@@ -47,7 +47,7 @@ if not is_prev:
 
 Opened Issues
 
-`{python} Markdown("[" + io_value_box + "]{}")`
+`{python} Markdown(io_value_box)`
 
 :::
 
@@ -55,7 +55,7 @@ Opened Issues
 
 Closed Issues
 
-`{python} Markdown("[" + ic_value_box + "]{}")`
+`{python} Markdown(ic_value_box)`
 
 :::: {style="font-size: 0.8em;"}
 `{python} time_closed`
@@ -65,7 +65,7 @@ Closed Issues
 ::: {.valuebox icon="chat-text" color="info"}
 Opened Discussions (Q&A)
 
-`{python} Markdown("[" + do_value_box + "]{}")`
+`{python} Markdown(do_value_box)`
 
 :::: {style="font-size: 0.8em;"}
 `{python} time_replied`
@@ -146,6 +146,9 @@ if is_year:
     counts_plot_data = as_monthly_steps(counts_plot_data, counts_period_end)
 
 for mode in ["light", "dark"]:
+    if counts_plot_data.is_empty():
+        note_plot("No issues or discussions in this period.", mode).show()
+        continue
     state_colours = [
         brand_colour("success", mode),
         brand_colour("warning", mode),

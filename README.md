@@ -11,11 +11,15 @@ The dashboard is live at <https://quarto-dev.github.io/quarto-cli-metrics/>.
 
 ## Dashboard
 
-The dashboard has three parts:
+The dashboard covers Quarto 1 ([Quarto CLI](https://github.com/quarto-dev/quarto-cli)) and Quarto 2 ([q2](https://github.com/quarto-dev/q2)).
+It has four parts:
 
-- Issues and discussions over the last week, month, year and all time, with a summary.
-- Downloads of Quarto releases, by version and by month.
+- Issues and Q&A discussions, with a Product menu (Quarto 1 or Quarto 2) and a Period menu (last week, month, year or all time).
+- A summary of issues and discussions per year, for Quarto 1.
+- Downloads of each product, by version and by month, and a comparison of both: monthly downloads of stable releases on one axis, and the Quarto 2 share of them.
 - Milestones, with bug and enhancement issues per milestone, and the top 25 labels on open issues with no milestone or the `future` milestone, by issue count and by reactions.
+
+Quarto 2 monthly downloads start with the first full month of daily snapshots.
 
 ## Data
 

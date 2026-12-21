@@ -1,8 +1,11 @@
 ```{python}
 # | include: false
-(io_counts, ic_counts, time_closed) = get_issues_counts(issues_df_period)
-
-(do_counts, time_replied) = get_discussions_counts(discussions_df_period)
+counts = period_counts(issues_df_period, discussions_df_period)
+io_counts = counts["opened"]
+ic_counts = counts["closed"]
+time_closed = counts["time_closed"]
+do_counts = counts["discussions"]
+time_replied = counts["time_replied"]
 
 is_prev = (issues_df_period_prev is issues_df_period) & (
     discussions_df_period_prev is discussions_df_period
@@ -13,12 +16,9 @@ ic_value_box = number(ic_counts)
 do_value_box = number(do_counts)
 
 if not is_prev:
-    (io_counts_prev, ic_counts_prev, time_closed_prev) = get_issues_counts(
-        issues_df_period_prev
-    )
-    (do_counts_prev, time_replied_prev) = get_discussions_counts(
-        discussions_df_period_prev
-    )
+    counts_prev = period_counts(issues_df_period_prev, discussions_df_period_prev)
+    io_counts_prev = counts_prev["opened"]
+    do_counts_prev = counts_prev["discussions"]
     if io_counts_prev != 0:
         issues_open_evolution = round(io_counts / io_counts_prev * 100 - 100)
         issues_open_evolution = (
@@ -47,7 +47,7 @@ if not is_prev:
 
 Opened Issues
 
-`{python} Markdown("[" + io_value_box + "]{}")`
+`{python} Markdown("[" + io_value_box + "]{.metric-value}")`
 
 :::
 
@@ -55,7 +55,7 @@ Opened Issues
 
 Closed Issues
 
-`{python} Markdown("[" + ic_value_box + "]{}")`
+`{python} Markdown("[" + ic_value_box + "]{.metric-value}")`
 
 :::: {style="font-size: 0.8em;"}
 `{python} time_closed`
@@ -65,7 +65,7 @@ Closed Issues
 ::: {.valuebox icon="chat-text" color="info"}
 Opened Discussions (Q&A)
 
-`{python} Markdown("[" + do_value_box + "]{}")`
+`{python} Markdown("[" + do_value_box + "]{.metric-value}")`
 
 :::: {style="font-size: 0.8em;"}
 `{python} time_replied`
@@ -146,6 +146,9 @@ if is_year:
     counts_plot_data = as_monthly_steps(counts_plot_data, counts_period_end)
 
 for mode in ["light", "dark"]:
+    if counts_plot_data.is_empty():
+        note_plot("No issues or discussions in this period.", mode).show()
+        continue
     state_colours = [
         brand_colour("success", mode),
         brand_colour("warning", mode),

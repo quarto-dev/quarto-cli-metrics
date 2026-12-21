@@ -1,0 +1,189 @@
+<script>
+// Product and period selectors for the dashboard pages.
+//
+// Each product and period has its own dashboard page, with an id such as
+// id-q2-month (Issues & Discussions) or dl-q1 (Downloads). This script hides
+// the tabs of those pages, adds one tab per group in their place, and fills
+// the .metrics-selector placeholder of each page with <select> menus that
+// switch between them. Without this script, every page keeps its own tab.
+(() => {
+  const GROUPS = { id: "Issues & Discussions", dl: "Downloads" };
+  const OPTIONS = {
+    product: { label: "Product", values: { q1: "Quarto 1", q2: "Quarto 2" } },
+    period: {
+      label: "Period",
+      values: { week: "Last week", month: "Last month", year: "Last year", all: "All" },
+    },
+  };
+  const DEFAULTS = { product: "q1", period: "week" };
+  const STORAGE = { product: "metrics-product", period: "metrics-period" };
+
+  const parse = (id) => {
+    const match = /^(id|dl)-(q1|q2)(?:-(week|month|year|all))?$/.exec(id || "");
+    return match ? { group: match[1], product: match[2], period: match[3] } : null;
+  };
+  const pageId = (p) => [p.group, p.product, p.period].filter(Boolean).join("-");
+  const target = (link) => link.getAttribute("href").slice(1);
+
+  const links = [...document.querySelectorAll('a[data-bs-toggle="tab"][href^="#"]')];
+  const pageLinks = links.filter((link) => parse(target(link)));
+  if (pageLinks.length === 0) return;
+
+  const isPage = (id) => !!document.getElementById(id)?.classList.contains("dashboard-page");
+
+  const show = (id, { record = true } = {}) => {
+    const link = links.find((l) => target(l) === id);
+    if (!link) return;
+    // Bootstrap takes any .active tab next to the target as the one to hide,
+    // so the group tabs must not carry it while it switches.
+    Object.values(groupTabs).forEach((tab) => tab.classList.remove("active"));
+    bootstrap.Tab.getOrCreateInstance(link).show();
+    if (record && location.hash !== "#" + id) history.pushState(null, "", "#" + id);
+    // Bootstrap does nothing when the page is already shown, so no mutation
+    // calls sync for it.
+    sync();
+  };
+
+  // Storage can be blocked, for example in private browsing: the menus then
+  // start on the defaults and remember nothing.
+  const stored = (kind) => {
+    let value = null;
+    try {
+      value = localStorage.getItem(STORAGE[kind]);
+    } catch {}
+    return Object.hasOwn(OPTIONS[kind].values, value) ? value : DEFAULTS[kind];
+  };
+  const store = (page) => {
+    try {
+      localStorage.setItem(STORAGE.product, page.product);
+      if (page.period) localStorage.setItem(STORAGE.period, page.period);
+    } catch {}
+  };
+
+  const remembered = (group) => ({
+    group,
+    product: stored("product"),
+    period: group === "id" ? stored("period") : undefined,
+  });
+
+  // One tab per group, before the group's first page tab, which it replaces.
+  const groupTabs = {};
+  for (const link of pageLinks) {
+    const { group } = parse(target(link));
+    const item = link.closest("li") || link;
+    if (!groupTabs[group]) {
+      const clone = item.cloneNode(true);
+      const tab = clone.matches("a") ? clone : clone.querySelector("a");
+      for (const name of ["id", "data-bs-toggle", "data-bs-target", "aria-controls"]) {
+        tab.removeAttribute(name);
+      }
+      tab.classList.remove("active");
+      tab.setAttribute("href", "#" + pageId(remembered(group)));
+      (tab.querySelector(".menu-text") || tab).textContent = GROUPS[group];
+      tab.addEventListener("click", (event) => {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        show(pageId(remembered(group)));
+      });
+      item.before(clone);
+      groupTabs[group] = tab;
+    }
+    item.style.display = "none";
+  }
+
+  // The menus of each page start on that page's own product and period.
+  for (const placeholder of document.querySelectorAll(".metrics-selector")) {
+    const page = parse(placeholder.closest(".dashboard-page")?.id);
+    if (!page) continue;
+    for (const [kind, { label, values }] of Object.entries(OPTIONS)) {
+      if (!page[kind]) continue;
+      const wrapper = document.createElement("label");
+      wrapper.className = "metrics-selector-item";
+      const select = document.createElement("select");
+      select.className = "form-select form-select-sm";
+      select.dataset.selector = kind;
+      for (const [value, text] of Object.entries(values)) {
+        select.add(new Option(text, value, false, value === page[kind]));
+      }
+      wrapper.append(label + " ", select);
+      placeholder.append(wrapper);
+    }
+  }
+
+  document.addEventListener("change", (event) => {
+    const select = event.target.closest("select[data-selector]");
+    if (!select) return;
+    const page = parse(select.closest(".dashboard-page").id);
+    const kind = select.dataset.selector;
+    page[kind] = select.value;
+    const id = pageId(page);
+    show(id);
+    // The select that had focus is now on a hidden page.
+    document.querySelector(`#${id} select[data-selector="${kind}"]`)?.focus();
+  });
+
+  // A real tab click is handled by Bootstrap: clear the group tabs first.
+  document.addEventListener(
+    "click",
+    (event) => {
+      if (event.target.closest('a[data-bs-toggle="tab"]')) {
+        Object.values(groupTabs).forEach((tab) => tab.classList.remove("active"));
+      }
+    },
+    true,
+  );
+
+  // A hidden tab can leave its page marked active, so keep exactly one.
+  links.forEach((link) =>
+    link.addEventListener("shown.bs.tab", () => {
+      const id = target(link);
+      if (!isPage(id)) return;
+      document.querySelectorAll(".dashboard-page.active").forEach((page) => {
+        if (page.id !== id) page.classList.remove("active", "show");
+      });
+      links.forEach((other) => {
+        if (other !== link) {
+          other.classList.remove("active");
+          other.setAttribute("aria-selected", "false");
+        }
+      });
+    }),
+  );
+
+  // Follow the page that is shown, whatever switched it: a menu, a tab, the
+  // renderer's own hash handling, or the browser history.
+  const sync = () => {
+    const shown = document.querySelector(".dashboard-page.active")?.id;
+    const page = parse(shown);
+    for (const [group, tab] of Object.entries(groupTabs)) {
+      const active = !!page && page.group === group;
+      tab.classList.toggle("active", active);
+      tab.setAttribute("aria-selected", String(active));
+    }
+    if (!page) return;
+    document.querySelectorAll(`#${shown} select[data-selector]`).forEach((select) => {
+      select.value = page[select.dataset.selector];
+    });
+    store(page);
+    for (const [group, tab] of Object.entries(groupTabs)) {
+      tab.setAttribute("href", "#" + pageId(remembered(group)));
+    }
+  };
+  const observer = new MutationObserver(sync);
+  document.querySelectorAll(".dashboard-page").forEach((page) =>
+    observer.observe(page, { attributes: true, attributeFilter: ["class"] }),
+  );
+  window.addEventListener("popstate", () => {
+    const id = location.hash.slice(1) || target(links[0]);
+    if (isPage(id)) show(id, { record: false });
+  });
+  // Without a hash, open the remembered product and period, not the first page.
+  const first = parse(document.querySelector(".dashboard-page.active")?.id);
+  if (!location.hash && first) {
+    const id = pageId(remembered(first.group));
+    show(id, { record: false });
+    history.replaceState(null, "", "#" + id);
+  }
+  sync();
+})();
+</script>

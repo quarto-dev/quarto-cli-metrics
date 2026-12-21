@@ -35,12 +35,17 @@ from brand import (
 )
 from metrics import (
     REPOS,
+    comparison_by_month,
+    first_snapshot,
+    last_full_month,
+    latest_release,
     issue_events,
     load_discussions,
     load_downloads,
     load_issues,
     load_releases,
     period_counts,
+    tracking_note,
 )
 
 # Every colour and font below comes from _brand.yml by way of these helpers,
@@ -100,7 +105,7 @@ def note_plot(text, mode):
             axis_text=element_blank(),
             axis_title=element_blank(),
             panel_grid=element_blank(),
-            figure_size=(10, 5)
+            figure_size=(6, 3)
         )
     )
 
@@ -370,10 +375,44 @@ for mode in ["light", "dark"]:
     ).show()
 ```
 
-# Downloads
+# Downloads: Quarto 1 {#dl-q1}
 
 ```{python}
 #| include: false
+downloads_by_product = {pid: load_downloads(repo) for pid, repo in REPOS.items()}
+q2_tracking_note = tracking_note(downloads_by_product["q2"], first_snapshot("q2"))
+comparison_df = comparison_by_month(downloads_by_product["q1"], downloads_by_product["q2"])
+
+def comparison_plot(kind, mode):
+    """Comparison chart of both products: "count" (monthly stable-release
+    downloads on one axis) or "share" (Quarto 2 share of them)."""
+    if comparison_df.is_empty():
+        return note_plot(q2_tracking_note, mode)
+    colours = [brand_colour("info", mode), brand_colour("success", mode)]
+    if kind == "count":
+        return (
+            ggplot(data=comparison_df) +
+            aes(x="date", y="monthly_count", fill="product") +
+            geom_col(position="dodge") +
+            scale_x_date(date_breaks="1 month", date_labels="%b\n%Y") +
+            scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
+            scale_fill_manual(values=colours, breaks=["Quarto 1", "Quarto 2"]) +
+            labs(x="", y="Downloads (stable releases)", fill="") +
+            theme_brand(brand_mode=mode) +
+            theme(panel_grid_minor_y=element_blank())
+        )
+    share_df = comparison_df.filter(pl.col("product") == "Quarto 2")
+    return (
+        ggplot(data=share_df) +
+        aes(x="date", y="share") +
+        geom_line(colour=colours[1]) +
+        geom_point(colour=colours[1], size=3) +
+        scale_x_date(date_breaks="1 month", date_labels="%b\n%Y") +
+        scale_y_continuous(labels=lambda values: [f"{v:.0%}" for v in values], limits=(0, 1)) +
+        labs(x="", y="Quarto 2 share of downloads") +
+        theme_brand(brand_mode=mode) +
+        theme(panel_grid_minor_y=element_blank())
+    )
 minor_releases_df = releases_df \
     .group_by(["major_minor", "created", "type"]) \
     .agg(pl.col("download_count").sum().alias("download_count")) \
@@ -400,7 +439,9 @@ assets_releases_df = releases_df \
     .with_columns(pl.col("type").cast(pl.Enum(["RELEASE", "PRE-RELEASE"])))
 ```
 
-## Row {height=25%}
+{{< include assets/quarto/_toolbar.qmd >}}
+
+## Row {height=20%}
 
 ::: {.valuebox icon="arrow-return-left" color="info"}
 
@@ -426,7 +467,7 @@ Pre-Release (`{python} prerelease_counts["major_minor"][0]`)
 
 :::
 
-## Row {height=75%}
+## Row {height=45%}
 
 ### Column {width=50%}
 
@@ -540,6 +581,115 @@ for mode in ["light", "dark"]:
         facet_grid(rows="type")
     ).show()
 ```
+
+{{< include assets/quarto/_downloads_comparison.qmd >}}
+
+# Downloads: Quarto 2 {#dl-q2}
+
+```{python}
+#| include: false
+q2_releases_df = load_releases("q2")
+q2_downloads_df = downloads_by_product["q2"]
+q2_last_month = last_full_month(q2_downloads_df, now.date())
+q2_latest_tag, q2_latest_count = latest_release(q2_releases_df) or ("none", 0)
+
+PRE_2_0 = "0.x (pre-2.0)"
+q2_patch_df = q2_releases_df \
+    .with_columns(
+        pl.when(pl.col("version").str.starts_with("0."))
+            .then(pl.lit(PRE_2_0))
+            .otherwise(pl.col("version"))
+            .alias("release")
+    ) \
+    .group_by(["release", "platform"]) \
+    .agg(pl.col("download_count").sum())
+q2_releases_order = [PRE_2_0] + sorted(
+    {r for r in q2_patch_df["release"].to_list() if r != PRE_2_0}, key=version_parts
+)
+q2_patch_df = q2_patch_df.with_columns(pl.col("release").cast(pl.Enum(q2_releases_order)))
+```
+
+{{< include assets/quarto/_toolbar.qmd >}}
+
+## Row {height=20%}
+
+::: {.valuebox icon="download" color="info"}
+
+Total Downloads
+
+`{python} number(q2_releases_df["download_count"].sum())`
+
+:::
+
+::: {.valuebox icon="calendar3" color="success"}
+
+Last Full Month
+
+`{python} number(q2_last_month) if q2_last_month is not None else "NA"`
+
+:::
+
+::: {.valuebox icon="tag" color="warning"}
+
+Latest Release (`{python} q2_latest_tag`)
+
+`{python} number(q2_latest_count)`
+
+:::
+
+## Row {height=45%}
+
+### Column {width=50%}
+
+```{python}
+#| renderings: [light, dark]
+#| fig-alt: "Bar chart of the monthly downloads of Quarto 2 stable releases."
+q2_monthly_df = q2_downloads_df \
+    .with_columns(pl.col("date").dt.truncate("1mo")) \
+    .group_by("date") \
+    .agg(pl.col("monthly_count").sum())
+
+for mode in ["light", "dark"]:
+    if q2_monthly_df.is_empty():
+        note_plot(q2_tracking_note, mode).show()
+        continue
+    (
+        ggplot(data=q2_monthly_df) +
+        aes(x="date", y="monthly_count") +
+        geom_col(fill=brand_colour("success", mode)) +
+        scale_x_date(date_breaks="1 month", date_labels="%b\n%Y") +
+        scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
+        labs(x="", y="Downloads") +
+        theme_brand(brand_mode=mode) +
+        theme(panel_grid_minor_y=element_blank())
+    ).show()
+```
+
+### Column {width=50%}
+
+```{python}
+#| renderings: [light, dark]
+#| fig-alt: "Stacked bar chart of the total downloads of each Quarto 2 release, coloured by platform, with every release before 2.0.49 in one bar."
+n_platforms = q2_patch_df["platform"].n_unique()
+
+for mode in ["light", "dark"]:
+    (
+        ggplot(data=q2_patch_df) +
+        aes(x="release", y="download_count", fill="platform") +
+        geom_col(position="stack") +
+        scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
+        scale_fill_manual(values=brand_ramp(n_platforms, mode)) +
+        labs(x="Release", y="Downloads", fill="Platform") +
+        theme_brand(brand_mode=mode) +
+        theme(
+            legend_position="right",
+            panel_grid_minor_y=element_blank(),
+            axis_text_x=element_text(angle=45, ha="right")
+        )
+    ).show()
+```
+
+{{< include assets/quarto/_downloads_comparison.qmd >}}
 
 # Milestones {#milestones}
 

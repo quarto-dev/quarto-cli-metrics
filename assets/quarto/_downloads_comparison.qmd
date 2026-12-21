@@ -1,0 +1,27 @@
+## Row {height=35%}
+
+### Column {width=50%}
+
+::: {.card title="Monthly Downloads, Quarto 1 and Quarto 2"}
+
+```{python}
+#| renderings: [light, dark]
+#| fig-alt: "Grouped bar chart of the stable-release downloads of Quarto 1 and Quarto 2 each month, on one shared axis."
+for mode in ["light", "dark"]:
+    comparison_plot("count", mode).show()
+```
+
+:::
+
+### Column {width=50%}
+
+::: {.card title="Quarto 2 Share of Downloads"}
+
+```{python}
+#| renderings: [light, dark]
+#| fig-alt: "Line chart of the share of Quarto 2 in the stable-release downloads of both products each month, from 0 to 100 percent."
+for mode in ["light", "dark"]:
+    comparison_plot("share", mode).show()
+```
+
+:::

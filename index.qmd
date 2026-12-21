@@ -597,20 +597,11 @@ q2_downloads_df = downloads_by_product["q2"].filter(pl.col("type") == "RELEASE")
 q2_last_month = last_full_month(q2_downloads_df, now.date())
 q2_latest_tag, q2_latest_count = latest_release(q2_releases_df) or ("none", 0)
 
-PRE_2_0 = "0.x (pre-2.0)"
-q2_patch_df = q2_releases_df \
-    .with_columns(
-        pl.when(pl.col("version").str.starts_with("0."))
-            .then(pl.lit(PRE_2_0))
-            .otherwise(pl.col("version"))
-            .alias("release")
-    ) \
-    .group_by(["release", "platform"]) \
+q2_minor_df = q2_releases_df \
+    .group_by(["major_minor", "platform"]) \
     .agg(pl.col("download_count").sum())
-q2_releases_order = [PRE_2_0] + sorted(
-    {r for r in q2_patch_df["release"].to_list() if r != PRE_2_0}, key=version_parts
-)
-q2_patch_df = q2_patch_df.with_columns(pl.col("release").cast(pl.Enum(q2_releases_order)))
+q2_minor_order = sorted(set(q2_minor_df["major_minor"].to_list()), key=version_parts)
+q2_minor_df = q2_minor_df.with_columns(pl.col("major_minor").cast(pl.Enum(q2_minor_order)))
 ```
 
 {{< include assets/quarto/_toolbar.qmd >}}
@@ -673,23 +664,19 @@ for mode in ["light", "dark"]:
 
 ```{python}
 #| renderings: [light, dark]
-#| fig-alt: "Stacked bar chart of the total downloads of each Quarto 2 release, coloured by platform, with every 0.x release in one bar."
-n_platforms = q2_patch_df["platform"].n_unique()
+#| fig-alt: "Stacked bar chart of the total downloads of each Quarto 2 minor version, coloured by platform, with every 0.x release counted as 2.0."
+n_platforms = q2_minor_df["platform"].n_unique()
 
 for mode in ["light", "dark"]:
     (
-        ggplot(data=q2_patch_df) +
-        aes(x="release", y="download_count", fill="platform") +
+        ggplot(data=q2_minor_df) +
+        aes(x="major_minor", y="download_count", fill="platform") +
         geom_col(position="stack") +
         scale_y_continuous(labels=number_formatter, expand=(0, 0, 0.05, 0)) +
         scale_fill_manual(values=brand_ramp(n_platforms, mode)) +
-        labs(x="Release", y="Downloads", fill="Platform") +
+        labs(x="Version", y="Downloads", fill="Platform") +
         theme_brand(brand_mode=mode) +
-        theme(
-            legend_position="right",
-            panel_grid_minor_y=element_blank(),
-            axis_text_x=element_text(angle=45, ha="right")
-        )
+        theme(legend_position="right", panel_grid_minor_y=element_blank())
     ).show()
 ```
 

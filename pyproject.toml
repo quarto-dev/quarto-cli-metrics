@@ -11,3 +11,8 @@ dependencies = [
     "pyarrow>=26.0.1",
     "pyfonts>=1.4.2",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

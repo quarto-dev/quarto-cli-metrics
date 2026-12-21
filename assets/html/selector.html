@@ -152,7 +152,7 @@
 
   // Follow the page that is shown, whatever switched it: a menu, a tab, the
   // renderer's own hash handling, or the browser history.
-  const sync = ({ remember = true } = {}) => {
+  const sync = () => {
     const shown = document.querySelector(".dashboard-page.active")?.id;
     const page = parse(shown);
     for (const [group, tab] of Object.entries(groupTabs)) {
@@ -164,12 +164,12 @@
     document.querySelectorAll(`#${shown} select[data-selector]`).forEach((select) => {
       select.value = page[select.dataset.selector];
     });
-    if (remember) store(page);
+    store(page);
     for (const [group, tab] of Object.entries(groupTabs)) {
       tab.setAttribute("href", "#" + pageId(remembered(group)));
     }
   };
-  const observer = new MutationObserver(() => sync());
+  const observer = new MutationObserver(sync);
   document.querySelectorAll(".dashboard-page").forEach((page) =>
     observer.observe(page, { attributes: true, attributeFilter: ["class"] }),
   );
@@ -184,6 +184,6 @@
     show(id, { record: false });
     history.replaceState(null, "", "#" + id);
   }
-  sync({ remember: false });
+  sync();
 })();
 </script>

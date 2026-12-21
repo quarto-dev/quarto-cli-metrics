@@ -380,7 +380,11 @@ for mode in ["light", "dark"]:
 ```{python}
 #| include: false
 downloads_by_product = {pid: load_downloads(repo) for pid, repo in REPOS.items()}
-q2_tracking_note = tracking_note(downloads_by_product["q2"], first_snapshot("q2"))
+q2_tracking_note = (
+    tracking_note(downloads_by_product["q2"], first_snapshot("q2"))
+    if downloads_by_product["q2"].is_empty()
+    else "No stable Quarto 2 release yet."
+)
 comparison_df = comparison_by_month(downloads_by_product["q1"], downloads_by_product["q2"])
 
 def comparison_plot(kind, mode):
@@ -589,7 +593,7 @@ for mode in ["light", "dark"]:
 ```{python}
 #| include: false
 q2_releases_df = load_releases("q2")
-q2_downloads_df = downloads_by_product["q2"]
+q2_downloads_df = downloads_by_product["q2"].filter(pl.col("type") == "RELEASE")
 q2_last_month = last_full_month(q2_downloads_df, now.date())
 q2_latest_tag, q2_latest_count = latest_release(q2_releases_df) or ("none", 0)
 
@@ -669,7 +673,7 @@ for mode in ["light", "dark"]:
 
 ```{python}
 #| renderings: [light, dark]
-#| fig-alt: "Stacked bar chart of the total downloads of each Quarto 2 release, coloured by platform, with every release before 2.0.49 in one bar."
+#| fig-alt: "Stacked bar chart of the total downloads of each Quarto 2 release, coloured by platform, with every 0.x release in one bar."
 n_platforms = q2_patch_df["platform"].n_unique()
 
 for mode in ["light", "dark"]:

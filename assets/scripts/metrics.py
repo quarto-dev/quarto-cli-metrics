@@ -232,6 +232,8 @@ def comparison_by_month(q1: pl.DataFrame, q2: pl.DataFrame) -> pl.DataFrame:
         .agg(pl.col("monthly_count").sum())
     )
     start = monthly.filter(pl.col("product") == "Quarto 2")["date"].min()
+    if start is None:
+        return pl.DataFrame(schema=COMPARISON_SCHEMA)
     return (
         monthly.filter(pl.col("date") >= start)
         .with_columns(

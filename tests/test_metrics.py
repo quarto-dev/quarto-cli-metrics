@@ -4,6 +4,7 @@ import datetime
 from pathlib import Path
 
 import polars as pl
+import pytest
 from metrics import (
     comparison_by_month,
     last_full_month,
@@ -57,6 +58,15 @@ def test_comparison_starts_at_first_q2_month() -> None:
 def test_comparison_empty_q2() -> None:
     q1 = downloads([("2027-01-31", "1.8", "RELEASE", 900)])
     out = comparison_by_month(q1, downloads([]))
+    assert out.is_empty()
+    assert out.columns == ["date", "product", "monthly_count", "share"]
+
+
+@pytest.mark.filterwarnings("error")
+def test_comparison_q2_without_stable_release() -> None:
+    q1 = downloads([("2027-01-31", "1.8", "RELEASE", 900)])
+    q2 = downloads([("2027-01-31", "2.0", "PRE-RELEASE", 100)])
+    out = comparison_by_month(q1, q2)
     assert out.is_empty()
     assert out.columns == ["date", "product", "monthly_count", "share"]
 

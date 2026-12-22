@@ -2,7 +2,7 @@ number,created,closed,state,label,milestone,reactions
 1674,2026-12-21t11:14:42z,null,open,none,none,0
 1665,2026-12-20t08:18:37z,2026-12-21t10:07:09z,closed,none,none,0
 1664,2026-12-20t08:13:52z,null,open,none,none,0
-1663,2026-12-20t07:57:25z,null,open,none,none,0
+1663,2026-12-20t07:57:25z,2026-12-21t21:41:01z,closed,wontfix,none,0
 1662,2026-12-20t07:49:46z,2026-12-21t07:36:16z,closed,none,none,0
 1660,2026-12-19t07:07:02z,null,open,none,none,0
 1656,2026-12-18t10:58:04z,null,open,from-quarto-1,none,0
@@ -12,7 +12,7 @@ number,created,closed,state,label,milestone,reactions
 1652,2026-12-18t10:57:55z,null,open,from-quarto-1,none,0
 1650,2026-12-18t10:29:31z,null,open,none,none,0
 1649,2026-12-18t10:29:29z,null,open,none,none,0
-1648,2026-12-18t09:58:27z,null,open,none,none,0
+1648,2026-12-18t09:58:27z,2026-12-21t22:09:49z,closed,wontfix,none,0
 1647,2026-12-18t09:44:16z,null,open,none,none,0
 1638,2026-12-17t13:47:23z,null,open,bug,none,0
 1638,2026-12-17t13:47:23z,null,open,windows,none,0
@@ -88,7 +88,7 @@ number,created,closed,state,label,milestone,reactions
 1448,2026-12-01t17:11:17z,null,open,none,none,0
 1447,2026-12-01t17:11:15z,null,open,none,none,0
 1446,2026-12-01t17:11:12z,2026-12-02t18:02:41z,closed,none,none,0
-1444,2026-12-01t16:17:39z,null,open,none,none,0
+1444,2026-12-01t16:17:39z,2026-12-21t20:41:27z,closed,none,none,0
 1439,2026-12-01t14:43:59z,null,open,none,none,0
 1438,2026-12-01t14:08:15z,2026-12-01t15:52:18z,closed,none,none,0
 1436,2026-11-30t22:43:33z,2026-12-01t17:13:47z,closed,none,none,0

@@ -1,0 +1,5028 @@
+[
+  {
+    "tagName": "ge-demo-1dca4b67a",
+    "createdAt": "2026-12-08T19:52:01Z",
+    "isPrerelease": true,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "ge-demo-1dca4b67a-darwin-arm64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "ge-demo-1dca4b67a-darwin-arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "ge-demo-1dca4b67a-linux-arm64.image.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "ge-demo-1dca4b67a-linux-arm64.image.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "ge-demo-1dca4b67a-linux-x64.image.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "ge-demo-1dca4b67a-linux-x64.image.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "nightly",
+    "createdAt": "2026-12-21T09:27:45Z",
+    "isPrerelease": true,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 115
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-darwin_amd64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-darwin_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-linux_amd64.tar.gz",
+          "downloadCount": 138
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-linux_amd64.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-linux_amd64.tar.gz.sha256",
+          "downloadCount": 24
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-linux_arm64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-windows_amd64.zip",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-windows_amd64.zip.sha256",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-windows_arm64.zip",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-2.0.55-nightly.20261221-windows_arm64.zip.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.55-nightly.20261221.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.55-nightly.20261221.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.55-nightly.20261221.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.55-nightly.20261221.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.55-nightly.20261221.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.55-nightly.20261221.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.1.0",
+    "createdAt": "2026-06-13T01:02:13Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.1.0-darwin_amd64.tar.gz",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.1.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.1.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.1.0-darwin_arm64.tar.gz",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.1.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.1.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.1.0-linux_amd64.tar.gz",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.1.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.1.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.1.0-linux_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.1.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.1.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.1.0-windows_amd64.zip",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.1.0-windows_amd64.zip.sha256",
+          "downloadCount": 5
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.1.1",
+    "createdAt": "2026-06-13T17:45:11Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.1.1-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.1.1-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.1.1-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.1.1-darwin_arm64.tar.gz",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-0.1.1-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.1.1-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.1.1-linux_amd64.tar.gz",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.1.1-linux_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.1.1-linux_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.1.1-linux_arm64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.1.1-linux_arm64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.1.1-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.1.1-windows_amd64.zip",
+          "downloadCount": 14
+        },
+        {
+          "name": "q2-0.1.1-windows_amd64.zip.sha256",
+          "downloadCount": 5
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.10.0",
+    "createdAt": "2026-07-20T18:41:05Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.10.0-darwin_amd64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.10.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.10.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.10.0-darwin_arm64.tar.gz",
+          "downloadCount": 19
+        },
+        {
+          "name": "q2-0.10.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-0.10.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 11
+        },
+        {
+          "name": "q2-0.10.0-linux_amd64.tar.gz",
+          "downloadCount": 45
+        },
+        {
+          "name": "q2-0.10.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 11
+        },
+        {
+          "name": "q2-0.10.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-0.10.0-linux_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.10.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.10.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.10.0-windows_amd64.zip",
+          "downloadCount": 54
+        },
+        {
+          "name": "q2-0.10.0-windows_amd64.zip.sha256",
+          "downloadCount": 7
+        },
+        {
+          "name": "quarto-hub-mcp-0.10.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.10.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.10.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.11.0",
+    "createdAt": "2026-08-05T21:15:32Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.11.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.11.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.11.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.11.0-darwin_arm64.tar.gz",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.11.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.11.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.11.0-linux_amd64.tar.gz",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.11.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.11.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.11.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.11.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.11.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.11.0-windows_amd64.zip",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.11.0-windows_amd64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.11.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.11.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.11.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.12.0",
+    "createdAt": "2026-08-07T18:09:23Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.12.0-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.12.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.12.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.12.0-darwin_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.12.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.12.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.12.0-linux_amd64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.12.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.12.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.12.0-linux_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.12.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.12.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.12.0-windows_amd64.zip",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.12.0-windows_amd64.zip.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.12.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.12.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.12.0.tar.gz.sha256",
+          "downloadCount": 2
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.13.0",
+    "createdAt": "2026-08-08T00:55:41Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.13.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.13.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.13.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.13.0-darwin_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.13.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.13.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.13.0-linux_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.13.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.13.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.13.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.13.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.13.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.13.0-windows_amd64.zip",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.13.0-windows_amd64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.13.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.13.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.13.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.14.0",
+    "createdAt": "2026-08-08T22:11:46Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.14.0-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.14.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.14.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.14.0-darwin_arm64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.14.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.14.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.14.0-linux_amd64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.14.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.14.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.14.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.14.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.14.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.14.0-windows_amd64.zip",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.14.0-windows_amd64.zip.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.14.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.14.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.14.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.15.0",
+    "createdAt": "2026-08-09T22:53:36Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.15.0-darwin_amd64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.15.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.15.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.15.0-darwin_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.15.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.15.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.15.0-linux_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.15.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.15.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.15.0-linux_arm64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.15.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.15.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.15.0-windows_amd64.zip",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.15.0-windows_amd64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.15.0.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.15.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.15.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.16.0",
+    "createdAt": "2026-08-10T19:09:35Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.16.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.16.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.16.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.16.0-darwin_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.16.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.16.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.16.0-linux_amd64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.16.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.16.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.16.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.16.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.16.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.16.0-windows_amd64.zip",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-0.16.0-windows_amd64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.16.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.16.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.16.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.17.0",
+    "createdAt": "2026-08-11T14:07:52Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.17.0-darwin_amd64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.17.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.17.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.17.0-darwin_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.17.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.17.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.17.0-linux_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.17.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.17.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.17.0-linux_arm64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.17.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.17.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.17.0-windows_amd64.zip",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.17.0-windows_amd64.zip.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "quarto-hub-mcp-0.17.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.17.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.17.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.18.0",
+    "createdAt": "2026-08-11T21:46:16Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.18.0-darwin_amd64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.18.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.18.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.18.0-darwin_arm64.tar.gz",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.18.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.18.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.18.0-linux_amd64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.18.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.18.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.18.0-linux_arm64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.18.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.18.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.18.0-windows_amd64.zip",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.18.0-windows_amd64.zip.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "quarto-hub-mcp-0.18.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.18.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.18.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.19.0",
+    "createdAt": "2026-08-12T14:19:40Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.19.0-darwin_amd64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.19.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.19.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.19.0-darwin_arm64.tar.gz",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.19.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.19.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.19.0-linux_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.19.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.19.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.19.0-linux_arm64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.19.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.19.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.19.0-windows_amd64.zip",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.19.0-windows_amd64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.19.0.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.19.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.19.0.tar.gz.sha256",
+          "downloadCount": 3
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.2.0",
+    "createdAt": "2026-06-16T13:49:17Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.2.0-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.2.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.2.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.2.0-darwin_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.2.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.2.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.2.0-linux_amd64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.2.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.2.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.2.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.2.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.2.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.2.0-windows_amd64.zip",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.2.0-windows_amd64.zip.sha256",
+          "downloadCount": 2
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.20.0",
+    "createdAt": "2026-08-12T22:18:19Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.20.0-darwin_amd64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.20.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.20.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.20.0-darwin_arm64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.20.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.20.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.20.0-linux_amd64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.20.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.20.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.20.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.20.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.20.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.20.0-windows_amd64.zip",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.20.0-windows_amd64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.20.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.20.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.20.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.21.0",
+    "createdAt": "2026-08-13T22:40:15Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.21.0-darwin_amd64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.21.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.21.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.21.0-darwin_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.21.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.21.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.21.0-linux_amd64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.21.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.21.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.21.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.21.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.21.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.21.0-windows_amd64.zip",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.21.0-windows_amd64.zip.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "quarto-hub-mcp-0.21.0.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.21.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.21.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.22.0",
+    "createdAt": "2026-08-14T21:47:03Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.22.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.22.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.22.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.22.0-darwin_arm64.tar.gz",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.22.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.22.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.22.0-linux_amd64.tar.gz",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.22.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.22.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.22.0-linux_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.22.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.22.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.22.0-windows_amd64.zip",
+          "downloadCount": 22
+        },
+        {
+          "name": "q2-0.22.0-windows_amd64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.22.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.22.0.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.22.0.tar.gz.sha256",
+          "downloadCount": 2
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.23.0",
+    "createdAt": "2026-08-17T23:25:16Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.23.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.23.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.23.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.23.0-darwin_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.23.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.23.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.23.0-linux_amd64.tar.gz",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.23.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.23.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.23.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.23.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.23.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.23.0-windows_amd64.zip",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.23.0-windows_amd64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.23.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.23.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.23.0.tar.gz.sha256",
+          "downloadCount": 2
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.24.0",
+    "createdAt": "2026-08-18T23:35:41Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.24.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.24.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.24.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.24.0-darwin_arm64.tar.gz",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.24.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.24.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.24.0-linux_amd64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.24.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.24.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.24.0-linux_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.24.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.24.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.24.0-windows_amd64.zip",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.24.0-windows_amd64.zip.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.24.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.24.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.24.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.25.0",
+    "createdAt": "2026-08-19T23:17:38Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.25.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.25.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.25.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.25.0-darwin_arm64.tar.gz",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-0.25.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.25.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.25.0-linux_amd64.tar.gz",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.25.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.25.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.25.0-linux_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.25.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.25.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.25.0-windows_amd64.zip",
+          "downloadCount": 20
+        },
+        {
+          "name": "q2-0.25.0-windows_amd64.zip.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "quarto-hub-mcp-0.25.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.25.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.25.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.26.0",
+    "createdAt": "2026-08-21T20:00:59Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.26.0-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.26.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.26.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.26.0-darwin_arm64.tar.gz",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.26.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.26.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.26.0-linux_amd64.tar.gz",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.26.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.26.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.26.0-linux_arm64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.26.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.26.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.26.0-windows_amd64.zip",
+          "downloadCount": 26
+        },
+        {
+          "name": "q2-0.26.0-windows_amd64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.26.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.26.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.26.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.27.0",
+    "createdAt": "2026-08-25T06:00:10Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.27.0-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.27.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.27.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.27.0-darwin_arm64.tar.gz",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.27.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.27.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.27.0-linux_amd64.tar.gz",
+          "downloadCount": 11
+        },
+        {
+          "name": "q2-0.27.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.27.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.27.0-linux_arm64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.27.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.27.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.27.0-windows_amd64.zip",
+          "downloadCount": 18
+        },
+        {
+          "name": "q2-0.27.0-windows_amd64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.27.0.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "quarto-hub-mcp-0.27.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.27.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.28.0",
+    "createdAt": "2026-08-26T22:48:57Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.28.0-darwin_amd64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.28.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.28.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.28.0-darwin_arm64.tar.gz",
+          "downloadCount": 12
+        },
+        {
+          "name": "q2-0.28.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.28.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-0.28.0-linux_amd64.tar.gz",
+          "downloadCount": 18
+        },
+        {
+          "name": "q2-0.28.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.28.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.28.0-linux_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.28.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.28.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.28.0-windows_amd64.zip",
+          "downloadCount": 23
+        },
+        {
+          "name": "q2-0.28.0-windows_amd64.zip.sha256",
+          "downloadCount": 6
+        },
+        {
+          "name": "quarto-hub-mcp-0.28.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.28.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.28.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.29.0",
+    "createdAt": "2026-09-03T18:57:51Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.29.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.29.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.29.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.29.0-darwin_arm64.tar.gz",
+          "downloadCount": 12
+        },
+        {
+          "name": "q2-0.29.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-0.29.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 12
+        },
+        {
+          "name": "q2-0.29.0-linux_amd64.tar.gz",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.29.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.29.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.29.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.29.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.29.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.29.0-windows_amd64.zip",
+          "downloadCount": 21
+        },
+        {
+          "name": "q2-0.29.0-windows_amd64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.29.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.29.0.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.29.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.3.0",
+    "createdAt": "2026-06-17T00:07:21Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.3.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.3.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.3.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.3.0-darwin_arm64.tar.gz",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.3.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.3.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.3.0-linux_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.3.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.3.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.3.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.3.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.3.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.3.0-windows_amd64.zip",
+          "downloadCount": 12
+        },
+        {
+          "name": "q2-0.3.0-windows_amd64.zip.sha256",
+          "downloadCount": 2
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.30.0",
+    "createdAt": "2026-09-08T22:04:34Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.30.0-darwin_amd64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.30.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.30.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.30.0-darwin_arm64.tar.gz",
+          "downloadCount": 16
+        },
+        {
+          "name": "q2-0.30.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 15
+        },
+        {
+          "name": "q2-0.30.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 17
+        },
+        {
+          "name": "q2-0.30.0-linux_amd64.tar.gz",
+          "downloadCount": 22
+        },
+        {
+          "name": "q2-0.30.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 12
+        },
+        {
+          "name": "q2-0.30.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-0.30.0-linux_arm64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.30.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.30.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.30.0-windows_amd64.zip",
+          "downloadCount": 28
+        },
+        {
+          "name": "q2-0.30.0-windows_amd64.zip.sha256",
+          "downloadCount": 9
+        },
+        {
+          "name": "quarto-hub-mcp-0.30.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.30.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.30.0.tar.gz.sha256",
+          "downloadCount": 2
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.31.0",
+    "createdAt": "2026-09-17T16:57:38Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.31.0-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.31.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.31.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.31.0-darwin_arm64.tar.gz",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.31.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.31.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.31.0-linux_amd64.tar.gz",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.31.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.31.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.31.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.31.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.31.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.31.0-windows_amd64.zip",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.31.0-windows_amd64.zip.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.31.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.31.0.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.31.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.32.0",
+    "createdAt": "2026-09-18T21:37:23Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.32.0-darwin_amd64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.32.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.32.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.32.0-darwin_arm64.tar.gz",
+          "downloadCount": 30
+        },
+        {
+          "name": "q2-0.32.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 25
+        },
+        {
+          "name": "q2-0.32.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 25
+        },
+        {
+          "name": "q2-0.32.0-linux_amd64.tar.gz",
+          "downloadCount": 35
+        },
+        {
+          "name": "q2-0.32.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-0.32.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-0.32.0-linux_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.32.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.32.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.32.0-windows_amd64.zip",
+          "downloadCount": 90
+        },
+        {
+          "name": "q2-0.32.0-windows_amd64.zip.sha256",
+          "downloadCount": 23
+        },
+        {
+          "name": "quarto-hub-mcp-0.32.0.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "quarto-hub-mcp-0.32.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.32.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.33.0",
+    "createdAt": "2026-10-14T23:40:20Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.33.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.33.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.33.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.33.0-darwin_arm64.tar.gz",
+          "downloadCount": 11
+        },
+        {
+          "name": "q2-0.33.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.33.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.33.0-linux_amd64.tar.gz",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.33.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.33.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.33.0-linux_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.33.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.33.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.33.0-windows_amd64.zip",
+          "downloadCount": 15
+        },
+        {
+          "name": "q2-0.33.0-windows_amd64.zip.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.33.0-windows_arm64.zip",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.33.0-windows_arm64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.33.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.33.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.33.0.tar.gz.sha256",
+          "downloadCount": 2
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.34.0",
+    "createdAt": "2026-10-17T15:01:15Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 58
+        },
+        {
+          "name": "q2-0.34.0-darwin_amd64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.34.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.34.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.34.0-darwin_arm64.tar.gz",
+          "downloadCount": 12
+        },
+        {
+          "name": "q2-0.34.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.34.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.34.0-linux_amd64.tar.gz",
+          "downloadCount": 210
+        },
+        {
+          "name": "q2-0.34.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.34.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 147
+        },
+        {
+          "name": "q2-0.34.0-linux_arm64.tar.gz",
+          "downloadCount": 38
+        },
+        {
+          "name": "q2-0.34.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.34.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 39
+        },
+        {
+          "name": "q2-0.34.0-windows_amd64.zip",
+          "downloadCount": 17
+        },
+        {
+          "name": "q2-0.34.0-windows_amd64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.34.0-windows_arm64.zip",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.34.0-windows_arm64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.34.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.34.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.34.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.35.0",
+    "createdAt": "2026-10-21T14:48:17Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.35.0-darwin_amd64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.35.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.35.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.35.0-darwin_arm64.tar.gz",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-0.35.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.35.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.35.0-linux_amd64.tar.gz",
+          "downloadCount": 12
+        },
+        {
+          "name": "q2-0.35.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.35.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.35.0-linux_arm64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.35.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.35.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.35.0-windows_amd64.zip",
+          "downloadCount": 21
+        },
+        {
+          "name": "q2-0.35.0-windows_amd64.zip.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.35.0-windows_arm64.zip",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.35.0-windows_arm64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.35.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.35.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.35.0.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.35.0.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.35.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.35.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.36.0",
+    "createdAt": "2026-10-27T15:08:54Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.36.0-darwin_amd64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.36.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.36.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.36.0-darwin_arm64.tar.gz",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.36.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.36.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.36.0-linux_amd64.tar.gz",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-0.36.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.36.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.36.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.36.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.36.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.36.0-windows_amd64.zip",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.36.0-windows_amd64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.36.0-windows_arm64.zip",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.36.0-windows_arm64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.36.0.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.36.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.36.0.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.36.0.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.36.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.36.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.37.0",
+    "createdAt": "2026-10-28T01:34:33Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.37.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.37.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.37.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.37.0-darwin_arm64.tar.gz",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.37.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.37.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.37.0-linux_amd64.tar.gz",
+          "downloadCount": 15
+        },
+        {
+          "name": "q2-0.37.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.37.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.37.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.37.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.37.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.37.0-windows_amd64.zip",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.37.0-windows_amd64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.37.0-windows_arm64.zip",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.37.0-windows_arm64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.37.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.37.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.37.0.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.37.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.37.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.37.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.38.0",
+    "createdAt": "2026-10-29T14:20:00Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.38.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.38.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.38.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.38.0-darwin_arm64.tar.gz",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.38.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.38.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.38.0-linux_amd64.tar.gz",
+          "downloadCount": 12
+        },
+        {
+          "name": "q2-0.38.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.38.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.38.0-linux_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.38.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.38.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.38.0-windows_amd64.zip",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.38.0-windows_amd64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.38.0-windows_arm64.zip",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.38.0-windows_arm64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.38.0.tar.gz",
+          "downloadCount": 6
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.38.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.38.0.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.38.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.38.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.38.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.39.0",
+    "createdAt": "2026-10-30T02:32:32Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 127
+        },
+        {
+          "name": "q2-0.39.0-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.39.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.39.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.39.0-darwin_arm64.tar.gz",
+          "downloadCount": 18
+        },
+        {
+          "name": "q2-0.39.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.39.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.39.0-linux_amd64.tar.gz",
+          "downloadCount": 153
+        },
+        {
+          "name": "q2-0.39.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.39.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.39.0-linux_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.39.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.39.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.39.0-windows_amd64.zip",
+          "downloadCount": 23
+        },
+        {
+          "name": "q2-0.39.0-windows_amd64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.39.0-windows_arm64.zip",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.39.0-windows_arm64.zip.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.39.0.tar.gz",
+          "downloadCount": 6
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.39.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.39.0.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.39.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.39.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.39.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.4.0",
+    "createdAt": "2026-06-19T01:04:50Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.4.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.4.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.4.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.4.0-darwin_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.4.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.4.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.4.0-linux_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.4.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.4.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.4.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.4.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.4.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.4.0-windows_amd64.zip",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.4.0-windows_amd64.zip.sha256",
+          "downloadCount": 2
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.4.1",
+    "createdAt": "2026-06-19T19:53:40Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.4.1-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.4.1-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.4.1-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.4.1-darwin_arm64.tar.gz",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.4.1-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.4.1-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.4.1-linux_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.4.1-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.4.1-linux_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.4.1-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.4.1-linux_arm64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.4.1-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.4.1-windows_amd64.zip",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.4.1-windows_amd64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.4.1.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "quarto-hub-mcp-0.4.1.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.4.1.tar.gz.sha256",
+          "downloadCount": 2
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.40.0",
+    "createdAt": "2026-11-04T23:10:15Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.40.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.40.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.40.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.40.0-darwin_arm64.tar.gz",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.40.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.40.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.40.0-linux_amd64.tar.gz",
+          "downloadCount": 12
+        },
+        {
+          "name": "q2-0.40.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.40.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.40.0-linux_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.40.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.40.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.40.0-windows_amd64.zip",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.40.0-windows_amd64.zip.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.40.0-windows_arm64.zip",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.40.0-windows_arm64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.40.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.40.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.40.0.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.40.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.40.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.40.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.41.0",
+    "createdAt": "2026-11-05T20:45:28Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.41.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.41.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.41.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.41.0-darwin_arm64.tar.gz",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.41.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.41.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.41.0-linux_amd64.tar.gz",
+          "downloadCount": 15
+        },
+        {
+          "name": "q2-0.41.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.41.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.41.0-linux_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.41.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.41.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.41.0-windows_amd64.zip",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.41.0-windows_amd64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.41.0-windows_arm64.zip",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.41.0-windows_arm64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.41.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.41.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.41.0.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.41.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.41.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.41.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.42.0",
+    "createdAt": "2026-11-07T02:59:20Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.42.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.42.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.42.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.42.0-darwin_arm64.tar.gz",
+          "downloadCount": 32
+        },
+        {
+          "name": "q2-0.42.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 11
+        },
+        {
+          "name": "q2-0.42.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 22
+        },
+        {
+          "name": "q2-0.42.0-linux_amd64.tar.gz",
+          "downloadCount": 27
+        },
+        {
+          "name": "q2-0.42.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.42.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.42.0-linux_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.42.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.42.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.42.0-windows_amd64.zip",
+          "downloadCount": 23
+        },
+        {
+          "name": "q2-0.42.0-windows_amd64.zip.sha256",
+          "downloadCount": 16
+        },
+        {
+          "name": "q2-0.42.0-windows_arm64.zip",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.42.0-windows_arm64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.42.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.42.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.42.0.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.42.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.42.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.42.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.43.0",
+    "createdAt": "2026-11-09T21:37:26Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.43.0-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.43.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.43.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.43.0-darwin_arm64.tar.gz",
+          "downloadCount": 14
+        },
+        {
+          "name": "q2-0.43.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 12
+        },
+        {
+          "name": "q2-0.43.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-0.43.0-linux_amd64.tar.gz",
+          "downloadCount": 31
+        },
+        {
+          "name": "q2-0.43.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.43.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-0.43.0-linux_arm64.tar.gz",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-0.43.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.43.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.43.0-windows_amd64.zip",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-0.43.0-windows_amd64.zip.sha256",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-0.43.0-windows_arm64.zip",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.43.0-windows_arm64.zip.sha256",
+          "downloadCount": 6
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.43.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.43.0.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.43.0.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.43.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.43.0.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.43.0.tar.gz.sha256",
+          "downloadCount": 3
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.44.0",
+    "createdAt": "2026-11-12T00:26:04Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 12
+        },
+        {
+          "name": "q2-0.44.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.44.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.44.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.44.0-darwin_arm64.tar.gz",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.44.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.44.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.44.0-linux_amd64.tar.gz",
+          "downloadCount": 29
+        },
+        {
+          "name": "q2-0.44.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.44.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.44.0-linux_arm64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.44.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.44.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.44.0-windows_amd64.zip",
+          "downloadCount": 11
+        },
+        {
+          "name": "q2-0.44.0-windows_amd64.zip.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.44.0-windows_arm64.zip",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.44.0-windows_arm64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.44.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.44.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.44.0.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.44.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.44.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.44.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.45.0",
+    "createdAt": "2026-11-13T01:59:36Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 25
+        },
+        {
+          "name": "q2-0.45.0-darwin_amd64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.45.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.45.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.45.0-darwin_arm64.tar.gz",
+          "downloadCount": 31
+        },
+        {
+          "name": "q2-0.45.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-0.45.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 15
+        },
+        {
+          "name": "q2-0.45.0-linux_amd64.tar.gz",
+          "downloadCount": 63
+        },
+        {
+          "name": "q2-0.45.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.45.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 14
+        },
+        {
+          "name": "q2-0.45.0-linux_arm64.tar.gz",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.45.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.45.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.45.0-windows_amd64.zip",
+          "downloadCount": 24
+        },
+        {
+          "name": "q2-0.45.0-windows_amd64.zip.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.45.0-windows_arm64.zip",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.45.0-windows_arm64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.45.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.45.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.45.0.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.45.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.45.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.45.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.46.0",
+    "createdAt": "2026-11-17T01:07:09Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.46.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.46.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.46.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.46.0-darwin_arm64.tar.gz",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-0.46.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.46.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.46.0-linux_amd64.tar.gz",
+          "downloadCount": 77
+        },
+        {
+          "name": "q2-0.46.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.46.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 47
+        },
+        {
+          "name": "q2-0.46.0-linux_arm64.tar.gz",
+          "downloadCount": 14
+        },
+        {
+          "name": "q2-0.46.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.46.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 11
+        },
+        {
+          "name": "q2-0.46.0-windows_amd64.zip",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-0.46.0-windows_amd64.zip.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.46.0-windows_arm64.zip",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.46.0-windows_arm64.zip.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.46.0.tar.gz",
+          "downloadCount": 16
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.46.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.46.0.tar.gz.sha256",
+          "downloadCount": 14
+        },
+        {
+          "name": "quarto-hub-mcp-0.46.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.46.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.46.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.47.0",
+    "createdAt": "2026-11-17T21:46:28Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 312
+        },
+        {
+          "name": "q2-0.47.0-darwin_amd64.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.47.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.47.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.47.0-darwin_arm64.tar.gz",
+          "downloadCount": 43
+        },
+        {
+          "name": "q2-0.47.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 22
+        },
+        {
+          "name": "q2-0.47.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 23
+        },
+        {
+          "name": "q2-0.47.0-linux_amd64.tar.gz",
+          "downloadCount": 651
+        },
+        {
+          "name": "q2-0.47.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 306
+        },
+        {
+          "name": "q2-0.47.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 288
+        },
+        {
+          "name": "q2-0.47.0-linux_arm64.tar.gz",
+          "downloadCount": 77
+        },
+        {
+          "name": "q2-0.47.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.47.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 67
+        },
+        {
+          "name": "q2-0.47.0-windows_amd64.zip",
+          "downloadCount": 60
+        },
+        {
+          "name": "q2-0.47.0-windows_amd64.zip.sha256",
+          "downloadCount": 17
+        },
+        {
+          "name": "q2-0.47.0-windows_arm64.zip",
+          "downloadCount": 11
+        },
+        {
+          "name": "q2-0.47.0-windows_arm64.zip.sha256",
+          "downloadCount": 10
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.47.0.tar.gz",
+          "downloadCount": 317
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.47.0.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.47.0.tar.gz.sha256",
+          "downloadCount": 316
+        },
+        {
+          "name": "quarto-hub-mcp-0.47.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.47.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.47.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.48.0",
+    "createdAt": "2026-12-01T01:16:04Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.48.0-darwin_amd64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.48.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.48.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.48.0-darwin_arm64.tar.gz",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-0.48.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.48.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.48.0-linux_amd64.tar.gz",
+          "downloadCount": 35
+        },
+        {
+          "name": "q2-0.48.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.48.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.48.0-linux_arm64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.48.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.48.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.48.0-windows_amd64.zip",
+          "downloadCount": 14
+        },
+        {
+          "name": "q2-0.48.0-windows_amd64.zip.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.48.0-windows_arm64.zip",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.48.0-windows_arm64.zip.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.48.0.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.48.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-0.48.0.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.48.0.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.48.0.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.48.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.5.0",
+    "createdAt": "2026-06-22T17:45:08Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.5.0-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.5.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.5.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.5.0-darwin_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.5.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.5.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.5.0-linux_amd64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.5.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.5.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.5.0-linux_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.5.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.5.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.5.0-windows_amd64.zip",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.5.0-windows_amd64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.5.0.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "quarto-hub-mcp-0.5.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.5.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.6.0",
+    "createdAt": "2026-06-22T23:05:25Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.6.0-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.6.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.6.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.6.0-darwin_arm64.tar.gz",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.6.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.6.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.6.0-linux_amd64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.6.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.6.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.6.0-linux_arm64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.6.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.6.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.6.0-windows_amd64.zip",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-0.6.0-windows_amd64.zip.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.6.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.6.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.6.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.7.0",
+    "createdAt": "2026-06-24T22:25:01Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.7.0-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.7.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.7.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.7.0-darwin_arm64.tar.gz",
+          "downloadCount": 17
+        },
+        {
+          "name": "q2-0.7.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-0.7.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-0.7.0-linux_amd64.tar.gz",
+          "downloadCount": 20
+        },
+        {
+          "name": "q2-0.7.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.7.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.7.0-linux_arm64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.7.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.7.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.7.0-windows_amd64.zip",
+          "downloadCount": 48
+        },
+        {
+          "name": "q2-0.7.0-windows_amd64.zip.sha256",
+          "downloadCount": 6
+        },
+        {
+          "name": "quarto-hub-mcp-0.7.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.7.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.7.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.8.0",
+    "createdAt": "2026-07-08T16:10:13Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.8.0-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.8.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.8.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.8.0-darwin_arm64.tar.gz",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.8.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.8.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.8.0-linux_amd64.tar.gz",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-0.8.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.8.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.8.0-linux_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.8.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.8.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.8.0-windows_amd64.zip",
+          "downloadCount": 22
+        },
+        {
+          "name": "q2-0.8.0-windows_amd64.zip.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-0.8.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.8.0.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-0.8.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v0.9.0",
+    "createdAt": "2026-07-17T16:45:45Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.9.0-darwin_amd64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-0.9.0-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.9.0-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-0.9.0-darwin_arm64.tar.gz",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-0.9.0-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-0.9.0-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.9.0-linux_amd64.tar.gz",
+          "downloadCount": 12
+        },
+        {
+          "name": "q2-0.9.0-linux_amd64.tar.gz.minisig",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-0.9.0-linux_amd64.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-0.9.0-linux_arm64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-0.9.0-linux_arm64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.9.0-linux_arm64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-0.9.0-windows_amd64.zip",
+          "downloadCount": 17
+        },
+        {
+          "name": "q2-0.9.0-windows_amd64.zip.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "quarto-hub-mcp-0.9.0.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.9.0.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-0.9.0.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v2.0.49",
+    "createdAt": "2026-12-01T20:07:03Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-2.0.49-darwin_amd64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.49-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.49-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.49-darwin_arm64.tar.gz",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-2.0.49-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-2.0.49-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-2.0.49-linux_amd64.tar.gz",
+          "downloadCount": 296
+        },
+        {
+          "name": "q2-2.0.49-linux_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-2.0.49-linux_amd64.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-2.0.49-linux_arm64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-2.0.49-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.49-linux_arm64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-2.0.49-windows_amd64.zip",
+          "downloadCount": 12
+        },
+        {
+          "name": "q2-2.0.49-windows_amd64.zip.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-2.0.49-windows_arm64.zip",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-2.0.49-windows_arm64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.49.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.49.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.49.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.49.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.49.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.49.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v2.0.50",
+    "createdAt": "2026-12-02T19:30:01Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 35
+        },
+        {
+          "name": "q2-2.0.50-darwin_amd64.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.50-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-2.0.50-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.50-darwin_arm64.tar.gz",
+          "downloadCount": 46
+        },
+        {
+          "name": "q2-2.0.50-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 17
+        },
+        {
+          "name": "q2-2.0.50-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 17
+        },
+        {
+          "name": "q2-2.0.50-linux_amd64.tar.gz",
+          "downloadCount": 160
+        },
+        {
+          "name": "q2-2.0.50-linux_amd64.tar.gz.minisig",
+          "downloadCount": 25
+        },
+        {
+          "name": "q2-2.0.50-linux_amd64.tar.gz.sha256",
+          "downloadCount": 105
+        },
+        {
+          "name": "q2-2.0.50-linux_arm64.tar.gz",
+          "downloadCount": 16
+        },
+        {
+          "name": "q2-2.0.50-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.50-linux_arm64.tar.gz.sha256",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-2.0.50-windows_amd64.zip",
+          "downloadCount": 62
+        },
+        {
+          "name": "q2-2.0.50-windows_amd64.zip.sha256",
+          "downloadCount": 17
+        },
+        {
+          "name": "q2-2.0.50-windows_arm64.zip",
+          "downloadCount": 14
+        },
+        {
+          "name": "q2-2.0.50-windows_arm64.zip.sha256",
+          "downloadCount": 7
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.50.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.50.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.50.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.50.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.50.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.50.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v2.0.51",
+    "createdAt": "2026-12-09T15:47:54Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 18
+        },
+        {
+          "name": "q2-2.0.51-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-2.0.51-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.51-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-2.0.51-darwin_arm64.tar.gz",
+          "downloadCount": 38
+        },
+        {
+          "name": "q2-2.0.51-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-2.0.51-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 15
+        },
+        {
+          "name": "q2-2.0.51-linux_amd64.tar.gz",
+          "downloadCount": 190
+        },
+        {
+          "name": "q2-2.0.51-linux_amd64.tar.gz.minisig",
+          "downloadCount": 17
+        },
+        {
+          "name": "q2-2.0.51-linux_amd64.tar.gz.sha256",
+          "downloadCount": 151
+        },
+        {
+          "name": "q2-2.0.51-linux_arm64.tar.gz",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-2.0.51-linux_arm64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-2.0.51-linux_arm64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-2.0.51-windows_amd64.zip",
+          "downloadCount": 27
+        },
+        {
+          "name": "q2-2.0.51-windows_amd64.zip.sha256",
+          "downloadCount": 14
+        },
+        {
+          "name": "q2-2.0.51-windows_arm64.zip",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-2.0.51-windows_arm64.zip.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.51.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.51.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.51.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.51.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.51.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.51.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v2.0.52",
+    "createdAt": "2026-12-11T12:55:28Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-2.0.52-darwin_amd64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-2.0.52-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-2.0.52-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-2.0.52-darwin_arm64.tar.gz",
+          "downloadCount": 47
+        },
+        {
+          "name": "q2-2.0.52-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-2.0.52-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 10
+        },
+        {
+          "name": "q2-2.0.52-linux_amd64.tar.gz",
+          "downloadCount": 118
+        },
+        {
+          "name": "q2-2.0.52-linux_amd64.tar.gz.minisig",
+          "downloadCount": 23
+        },
+        {
+          "name": "q2-2.0.52-linux_amd64.tar.gz.sha256",
+          "downloadCount": 62
+        },
+        {
+          "name": "q2-2.0.52-linux_arm64.tar.gz",
+          "downloadCount": 16
+        },
+        {
+          "name": "q2-2.0.52-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.52-linux_arm64.tar.gz.sha256",
+          "downloadCount": 14
+        },
+        {
+          "name": "q2-2.0.52-windows_amd64.zip",
+          "downloadCount": 38
+        },
+        {
+          "name": "q2-2.0.52-windows_amd64.zip.sha256",
+          "downloadCount": 15
+        },
+        {
+          "name": "q2-2.0.52-windows_arm64.zip",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-2.0.52-windows_arm64.zip.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.52.tar.gz",
+          "downloadCount": 383
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.52.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.52.tar.gz.sha256",
+          "downloadCount": 50
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.52.tar.gz",
+          "downloadCount": 2
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.52.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.52.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v2.0.53",
+    "createdAt": "2026-12-15T22:38:57Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "q2-2.0.53-darwin_amd64.tar.gz",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-2.0.53-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-2.0.53-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-2.0.53-darwin_arm64.tar.gz",
+          "downloadCount": 34
+        },
+        {
+          "name": "q2-2.0.53-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-2.0.53-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 9
+        },
+        {
+          "name": "q2-2.0.53-linux_amd64.tar.gz",
+          "downloadCount": 121
+        },
+        {
+          "name": "q2-2.0.53-linux_amd64.tar.gz.minisig",
+          "downloadCount": 11
+        },
+        {
+          "name": "q2-2.0.53-linux_amd64.tar.gz.sha256",
+          "downloadCount": 86
+        },
+        {
+          "name": "q2-2.0.53-linux_arm64.tar.gz",
+          "downloadCount": 39
+        },
+        {
+          "name": "q2-2.0.53-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.53-linux_arm64.tar.gz.sha256",
+          "downloadCount": 38
+        },
+        {
+          "name": "q2-2.0.53-windows_amd64.zip",
+          "downloadCount": 23
+        },
+        {
+          "name": "q2-2.0.53-windows_amd64.zip.sha256",
+          "downloadCount": 8
+        },
+        {
+          "name": "q2-2.0.53-windows_arm64.zip",
+          "downloadCount": 3
+        },
+        {
+          "name": "q2-2.0.53-windows_arm64.zip.sha256",
+          "downloadCount": 3
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.53.tar.gz",
+          "downloadCount": 103
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.53.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.53.tar.gz.sha256",
+          "downloadCount": 102
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.53.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.53.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.53.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  },
+  {
+    "tagName": "v2.0.54",
+    "createdAt": "2026-12-16T23:10:26Z",
+    "isPrerelease": false,
+    "releaseAssets": {
+      "nodes": [
+        {
+          "name": "checksums.sha256",
+          "downloadCount": 13
+        },
+        {
+          "name": "q2-2.0.54-darwin_amd64.tar.gz",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-2.0.54-darwin_amd64.tar.gz.minisig",
+          "downloadCount": 2
+        },
+        {
+          "name": "q2-2.0.54-darwin_amd64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-2.0.54-darwin_arm64.tar.gz",
+          "downloadCount": 72
+        },
+        {
+          "name": "q2-2.0.54-darwin_arm64.tar.gz.minisig",
+          "downloadCount": 20
+        },
+        {
+          "name": "q2-2.0.54-darwin_arm64.tar.gz.sha256",
+          "downloadCount": 26
+        },
+        {
+          "name": "q2-2.0.54-linux_amd64.tar.gz",
+          "downloadCount": 164
+        },
+        {
+          "name": "q2-2.0.54-linux_amd64.tar.gz.minisig",
+          "downloadCount": 24
+        },
+        {
+          "name": "q2-2.0.54-linux_amd64.tar.gz.sha256",
+          "downloadCount": 89
+        },
+        {
+          "name": "q2-2.0.54-linux_arm64.tar.gz",
+          "downloadCount": 6
+        },
+        {
+          "name": "q2-2.0.54-linux_arm64.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "q2-2.0.54-linux_arm64.tar.gz.sha256",
+          "downloadCount": 4
+        },
+        {
+          "name": "q2-2.0.54-windows_amd64.zip",
+          "downloadCount": 52
+        },
+        {
+          "name": "q2-2.0.54-windows_amd64.zip.sha256",
+          "downloadCount": 20
+        },
+        {
+          "name": "q2-2.0.54-windows_arm64.zip",
+          "downloadCount": 7
+        },
+        {
+          "name": "q2-2.0.54-windows_arm64.zip.sha256",
+          "downloadCount": 8
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.54.tar.gz",
+          "downloadCount": 8
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.54.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-client-wasm-2.0.54.tar.gz.sha256",
+          "downloadCount": 5
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.54.tar.gz",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.54.tar.gz.minisig",
+          "downloadCount": 1
+        },
+        {
+          "name": "quarto-hub-mcp-2.0.54.tar.gz.sha256",
+          "downloadCount": 1
+        }
+      ]
+    }
+  }
+]

@@ -1,4 +1,14 @@
 number,created,closed,state,label,milestone,reactions
+15568,2026-12-22t17:16:58z,null,open,bug,none,0
+15568,2026-12-22t17:16:58z,null,open,crossref,none,0
+15568,2026-12-22t17:16:58z,null,open,tables,none,0
+15568,2026-12-22t17:16:58z,null,open,latex,none,0
+15566,2026-12-22t16:48:07z,null,open,bug,none,0
+15566,2026-12-22t16:48:07z,null,open,diagrams-mermaid,none,0
+15566,2026-12-22t16:48:07z,null,open,chromium,none,0
+15564,2026-12-22t14:17:50z,null,open,enhancement,none,0
+15564,2026-12-22t14:17:50z,null,open,accessibility,none,0
+15564,2026-12-22t14:17:50z,null,open,website-navigation,none,0
 15562,2026-12-21t22:43:41z,null,open,bug,v1.12,0
 15562,2026-12-21t22:43:41z,null,open,accessibility,v1.12,0
 15562,2026-12-21t22:43:41z,null,open,html,v1.12,0
@@ -23,6 +33,7 @@ number,created,closed,state,label,milestone,reactions
 15550,2026-12-21t11:46:57z,2026-12-21t15:15:33z,closed,bug,v1.12,0
 15550,2026-12-21t11:46:57z,2026-12-21t15:15:33z,closed,preview,v1.12,0
 15548,2026-12-20t19:36:27z,null,open,bug,none,0
+15548,2026-12-20t19:36:27z,null,open,preview,none,0
 15545,2026-12-18t20:30:41z,null,open,bug,none,0
 15545,2026-12-18t20:30:41z,null,open,includes,none,0
 15542,2026-12-18t16:09:51z,null,open,accessibility,none,0
@@ -1212,7 +1223,7 @@ number,created,closed,state,label,milestone,reactions
 14284,2026-03-30t13:40:11z,null,open,bug,none,1
 14284,2026-03-30t13:40:11z,null,open,revealjs,none,1
 14284,2026-03-30t13:40:11z,null,open,brand,none,1
-14283,2026-03-30t13:23:35z,null,open,documentation,v1.12,2
+14283,2026-03-30t13:23:35z,2026-12-22t14:46:47z,closed,documentation,v1.12,2
 14281,2026-03-29t23:18:43z,2026-03-31t13:46:19z,closed,bug,v1.10,1
 14281,2026-03-29t23:18:43z,2026-03-31t13:46:19z,closed,engines-jupyter,v1.10,1
 14278,2026-03-27t16:08:59z,null,open,bug,v1.12,0
@@ -1931,7 +1942,7 @@ number,created,closed,state,label,milestone,reactions
 13501,2025-10-05t13:28:30z,null,open,diagrams-mermaid,v1.12,0
 13500,2025-10-05t13:21:32z,2025-10-05t21:18:28z,closed,support,none,0
 13499,2025-10-04t14:57:07z,2025-10-05t18:10:19z,closed,support,none,0
-13498,2025-10-04t06:53:44z,null,open,documentation,v1.12,0
+13498,2025-10-04t06:53:44z,2026-12-22t15:31:06z,closed,documentation,v1.12,0
 13493,2025-10-02t13:25:11z,2025-10-02t13:25:57z,closed,none,none,0
 13490,2025-10-02t00:24:25z,2025-10-02t12:34:22z,closed,documentation,none,0
 13489,2025-10-01t19:53:43z,2026-02-20t21:04:19z,closed,enhancement,v1.9,0

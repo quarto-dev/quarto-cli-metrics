@@ -4,7 +4,9 @@ number,created,closed,state,label,milestone,reactions
 15594,2026-12-29t17:08:57z,null,open,bug,none,0
 15593,2026-12-29t17:08:47z,2026-12-29t18:33:01z,closed,bug,none,0
 15574,2026-12-24t10:12:10z,null,open,bug,none,0
+15574,2026-12-24t10:12:10z,null,open,epub,none,0
 15573,2026-12-24t10:12:06z,null,open,bug,none,0
+15573,2026-12-24t10:12:06z,null,open,epub,none,0
 15571,2026-12-24t03:10:53z,2026-12-24t03:29:45z,closed,support,none,0
 15569,2026-12-23t14:43:10z,2026-12-24t00:56:22z,closed,support,none,0
 15568,2026-12-22t17:16:58z,null,open,bug,none,0
@@ -5467,7 +5469,7 @@ number,created,closed,state,label,milestone,reactions
 9515,2024-04-28t10:27:12z,null,open,needs-discussion,future,0
 9515,2024-04-28t10:27:12z,null,open,extensions,future,0
 9515,2024-04-28t10:27:12z,null,open,needs-design,future,0
-9513,2024-04-28t03:50:35z,null,open,documentation,future,2
+9513,2024-04-28t03:50:35z,null,open,documentation,future,3
 9512,2024-04-28t03:46:28z,null,open,enhancement,future,0
 9512,2024-04-28t03:46:28z,null,open,revealjs,future,0
 9512,2024-04-28t03:46:28z,null,open,lint,future,0
@@ -10883,8 +10885,8 @@ number,created,closed,state,label,milestone,reactions
 3157,2022-11-03t17:19:57z,null,open,projects,future,6
 3157,2022-11-03t17:19:57z,null,open,computations,future,6
 3157,2022-11-03t17:19:57z,null,open,q2,future,6
-3155,2022-11-03t12:51:05z,null,open,enhancement,future,4
-3155,2022-11-03t12:51:05z,null,open,engines-jupyter,future,4
+3155,2022-11-03t12:51:05z,null,open,enhancement,future,5
+3155,2022-11-03t12:51:05z,null,open,engines-jupyter,future,5
 3152,2022-11-03t08:50:05z,2023-03-25t12:16:55z,closed,bug,v1.3,0
 3147,2022-11-02t10:29:43z,2022-11-02t11:22:04z,closed,bug,none,0
 3131,2022-11-01t15:13:50z,2023-03-20t13:57:19z,closed,bug,v1.4,0
